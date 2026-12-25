@@ -1876,22 +1876,33 @@ def build_literature_kg_html(classic_records: list[dict[str, Any]]) -> str:
         lang = str(r.get("language", "")).strip()
         raw_aw = str(r.get("author_and_work", "")).strip()
         period = str(r.get("period", "")).strip()
-        organ = str(r.get("body_concept", "")).strip().upper()
-        if lang == "Mandarin":
-            organ = {
-                "HEART": "HEART (心)",
-                "HEAD": "HEAD (頭)",
-                "HEAD (頭/首)": "HEAD (頭)",
-                "BRAIN": "BRAIN (腦)",
-                "LIVER": "LIVER (肝)",
-                "BELLY": "BELLY (肚/腹)",
-                "GALLBLADDER": "GALLBLADDER (膽)",
-                "LUNG": "LUNG (肺)",
-                "STOMACH": "STOMACH (胃)",
-                "SPLEEN": "SPLEEN (脾)",
-                "KIDNEY": "KIDNEY (腎)",
-                "INTESTINES": "INTESTINES (腸)",
-            }.get(organ, organ)
+        raw_organ = str(r.get("body_concept", "")).strip().upper()
+        _CONCEPT_MAP = {
+            "HEART": "HEART", "HEART (心)": "HEART", "LÒNG (HEART/FEELINGS)": "HEART",
+            "TIM (HEART)": "HEART", "TÂM (HEART/MIND)": "HEART", "TÂM (HEART/MIND SINO-VI)": "HEART",
+            "GÖNÜL (HEART/INNER SELF)": "HEART", "YÜREK (HEART)": "HEART",
+            "HEAD": "HEAD", "HEAD (頭)": "HEAD", "HEAD (頭/首)": "HEAD",
+            "ĐẦU (HEAD)": "HEAD", "BAŞ (HEAD)": "HEAD", "KEPALA (HEAD)": "HEAD",
+            "BRAIN": "BRAIN", "BRAIN (腦)": "BRAIN", "ÓC (BRAIN)": "BRAIN",
+            "LIVER": "LIVER", "LIVER (肝)": "LIVER", "GAN (LIVER)": "LIVER",
+            "HATI (LIVER→EMOTION/SELF)": "LIVER", "CİĞER (LIVER/LUNG)": "LIVER",
+            "GALLBLADDER": "GALLBLADDER / BILE", "GALLBLADDER (膽)": "GALLBLADDER / BILE",
+            "BILE": "GALLBLADDER / BILE", "BILE/GALL": "GALLBLADDER / BILE",
+            "GALL": "GALLBLADDER / BILE", "MẬT (GALLBLADDER)": "GALLBLADDER / BILE",
+            "STOMACH": "STOMACH", "STOMACH (胃)": "STOMACH",
+            "DẠ (STOMACH/INNER SELF)": "STOMACH", "DẠ (STOMACH/SELF)": "STOMACH",
+            "BELLY": "BELLY", "BELLY (肚/腹)": "BELLY", "BỤNG (BELLY)": "BELLY", "PERUT (BELLY)": "BELLY",
+            "INTESTINES": "INTESTINES", "INTESTINES (腸)": "INTESTINES", "RUỘT (INTESTINES/GUTS)": "INTESTINES",
+            "LUNG": "LUNG", "LUNG (肺)": "LUNG", "PHỔI (LUNG)": "LUNG",
+            "SPLEEN": "SPLEEN", "SPLEEN (脾)": "SPLEEN",
+            "KIDNEY": "KIDNEY", "KIDNEY (腎)": "KIDNEY",
+            "BLOOD": "BLOOD", "MÁU (BLOOD)": "BLOOD",
+            "MIND": "MIND / SOUL", "SOUL": "MIND / SOUL", "AKAL/BUDI (MIND/REASON)": "MIND / SOUL",
+            "AKIL (MIND/REASON)": "MIND / SOUL", "BATIN (INNER SELF)": "MIND / SOUL",
+            "CAN (SOUL/LIFE)": "MIND / SOUL", "JIWA/NYAWA (SOUL)": "MIND / SOUL",
+            "XƯƠNG (BONE)": "BONE", "GÖZ (EYE)": "EYE",
+        }
+        organ = _CONCEPT_MAP.get(raw_organ, raw_organ.split("(")[0].strip())
         if not lang or not organ:
             continue
         grp = _canonicalize_author_group(lang, raw_aw, period)
@@ -1917,6 +1928,7 @@ def build_literature_kg_html(classic_records: list[dict[str, Any]]) -> str:
             "raw_work": trace_primary_source(raw_aw, lang),
             "period": period,
             "organ": organ,
+            "orig_label": raw_organ,
             "term": str(r.get("matched_term", "")).strip(),
             "line": str(r.get("verbatim_line", "")).strip(),
             "url": str(r.get("source_url", "")).strip(),
@@ -2284,12 +2296,30 @@ function lockAndOpen(target) {{
     tr.appendChild(fl); const val = document.createElement("div"); val.className = "bar-val"; val.textContent = String(v);
     row.appendChild(l); row.appendChild(tr); row.appendChild(val); dBody.appendChild(row);
   }});
+  const byLangTerms = {{}};
+  rows.forEach(r => {{
+    const lg = r.language || "Other";
+    const tlabel = (r.term && r.term.trim()) ? r.term.trim() : (r.orig_label || r.organ);
+    if (!byLangTerms[lg]) byLangTerms[lg] = {{}};
+    byLangTerms[lg][tlabel] = (byLangTerms[lg][tlabel] || 0) + 1;
+  }});
+  const tlbl = document.createElement("div"); tlbl.className = "sec-lbl"; tlbl.textContent = "Original-Language Terms Included"; dBody.appendChild(tlbl);
+  const tBox = document.createElement("div"); tBox.style.cssText = "background:#FCF9F4;border:1px solid #E2D9C8;border-radius:8px;padding:8px 10px;margin-bottom:10px;font-size:12px;line-height:1.6;";
+  Object.entries(byLangTerms).forEach(([lg, tmap]) => {{
+    const line = document.createElement("div");
+    const b = document.createElement("b"); b.style.color = DATA.langColors[lg] || "{MOC}"; b.textContent = lg + ": ";
+    line.appendChild(b);
+    const items = Object.entries(tmap).sort((a, b) => b[1] - a[1]).map(([tm, cnt]) => tm + " (" + cnt + ")").join(" · ");
+    line.appendChild(document.createTextNode(items));
+    tBox.appendChild(line);
+  }});
+  dBody.appendChild(tBox);
   const qlbl = document.createElement("div"); qlbl.className = "sec-lbl"; qlbl.textContent = "Original-Language Passages (" + rows.length + ")"; dBody.appendChild(qlbl);
   rows.slice(0, 60).forEach(r => {{
     const c = document.createElement("div"); c.className = "quote-card"; c.style.borderLeftColor = DATA.langColors[r.language] || "{HOA}";
     const meta = document.createElement("div"); meta.className = "q-meta";
     const leftM = document.createElement("span"); leftM.textContent = r.author_name + " (" + r.language + ")";
-    const badge = document.createElement("span"); badge.className = "q-badge"; badge.textContent = r.organ + (r.term ? " · " + r.term : "");
+    const badge = document.createElement("span"); badge.className = "q-badge"; badge.textContent = (r.orig_label || r.organ) + (r.term ? " · " + r.term : "");
     meta.appendChild(leftM); meta.appendChild(badge); c.appendChild(meta);
     c.appendChild(highlightTermNode(r.line, r.term));
     const ft = document.createElement("div"); ft.className = "q-foot";
