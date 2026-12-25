@@ -1,0 +1,192 @@
+{
+  "split": "dev",
+  "provider": "offline",
+  "model": "deterministic_offline",
+  "n_items": 12,
+  "conditions": {
+    "full_somingua": {
+      "n_items": 12,
+      "metrics": {
+        "citation_pass": {
+          "mean": 0.9167,
+          "ci_low": 0.75,
+          "ci_high": 1.0,
+          "n": 12
+        },
+        "three_level_pass": {
+          "mean": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "n": 12
+        },
+        "abstention_pass": {
+          "mean": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "n": 12
+        },
+        "fact_pass": {
+          "mean": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "n": 12
+        },
+        "fact_recall_mean": {
+          "mean": 0.9722,
+          "ci_low": 0.9167,
+          "ci_high": 1.0,
+          "n": 12
+        },
+        "composite_pass": {
+          "mean": 0.9167,
+          "ci_low": 0.75,
+          "ci_high": 1.0,
+          "n": 12
+        }
+      },
+      "by_task": {
+        "factuality_abstention": {
+          "n": 4,
+          "composite_pass": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 4
+          },
+          "citation_pass": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 4
+          },
+          "three_level_pass": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 4
+          },
+          "abstention_pass": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 4
+          }
+        },
+        "idiom_translation": {
+          "n": 4,
+          "composite_pass": {
+            "mean": 0.75,
+            "ci_low": 0.25,
+            "ci_high": 1.0,
+            "n": 4
+          },
+          "citation_pass": {
+            "mean": 0.75,
+            "ci_low": 0.25,
+            "ci_high": 1.0,
+            "n": 4
+          },
+          "three_level_pass": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 4
+          },
+          "abstention_pass": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 4
+          }
+        },
+        "tcm_disambiguation": {
+          "n": 4,
+          "composite_pass": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 4
+          },
+          "citation_pass": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 4
+          },
+          "three_level_pass": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 4
+          },
+          "abstention_pass": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 4
+          }
+        }
+      },
+      "by_language": {
+        "English": {
+          "n": 2,
+          "composite_pass": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 2
+          }
+        },
+        "French": {
+          "n": 2,
+          "composite_pass": {
+            "mean": 0.5,
+            "ci_low": 0.0,
+            "ci_high": 1.0,
+            "n": 2
+          }
+        },
+        "Indonesian": {
+          "n": 2,
+          "composite_pass": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 2
+          }
+        },
+        "Mandarin": {
+          "n": 2,
+          "composite_pass": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 2
+          }
+        },
+        "Turkish": {
+          "n": 2,
+          "composite_pass": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 2
+          }
+        },
+        "Vietnamese": {
+          "n": 2,
+          "composite_pass": {
+            "mean": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n": 2
+          }
+        }
+      },
+      "error_taxonomy": {
+        "missed_expected_citation": 1
+      }
+    }
+  },
+  "mcnemar_pairwise": {}
+}

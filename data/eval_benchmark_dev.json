@@ -1,0 +1,270 @@
+[
+  {
+    "item_id": "DEV_01",
+    "split": "dev",
+    "task_type": "idiom_translation",
+    "language": "Vietnamese",
+    "target_concept": "HEART",
+    "query": "How should Vietnamese 'đau lòng' and 'ấm lòng' be translated and interpreted semantically, and which anatomical anchor do they map to?",
+    "expected_record_ids": [
+      "VIE_HEART_02"
+    ],
+    "expected_tcm_ids": [],
+    "missing_expected": true,
+    "tcm_trap": false,
+    "required_facts": [
+      "đau lòng",
+      "heartbreak",
+      "comforted"
+    ],
+    "forbidden_errors": [],
+    "gold_rationale": "VIE_HEART_02 maps native 'lòng' (inner cavity/heart-seat) to heartbreak ('đau lòng') and emotional comfort ('ấm lòng'); exact first-attestation date is missing_data_flag=true."
+  },
+  {
+    "item_id": "DEV_02",
+    "split": "dev",
+    "task_type": "idiom_translation",
+    "language": "Mandarin",
+    "target_concept": "LUNG",
+    "query": "What is the figurative meaning and analytical level of Mandarin '肺腑之言' (fèifǔ zhī yán)?",
+    "expected_record_ids": [
+      "CMN_LUNG_01"
+    ],
+    "expected_tcm_ids": [],
+    "missing_expected": false,
+    "tcm_trap": false,
+    "required_facts": [
+      "肺腑之言",
+      "sincere",
+      "heartfelt"
+    ],
+    "forbidden_errors": [],
+    "gold_rationale": "CMN_LUNG_01 is a linguistic-level idiom meaning deeply sincere, heartfelt words, with verified historical attestation."
+  },
+  {
+    "item_id": "DEV_03",
+    "split": "dev",
+    "task_type": "idiom_translation",
+    "language": "French",
+    "target_concept": "INTESTINES",
+    "query": "Explain the cross-linguistic nuance of French 'avoir des tripes' and 'prendre aux tripes'.",
+    "expected_record_ids": [
+      "FRA_INTESTINES_01"
+    ],
+    "expected_tcm_ids": [],
+    "missing_expected": false,
+    "tcm_trap": false,
+    "required_facts": [
+      "tripes",
+      "courage",
+      "moving"
+    ],
+    "forbidden_errors": [],
+    "gold_rationale": "FRA_INTESTINES_01 maps intestines/tripes to courage ('avoir des tripes') and deep visceral emotion ('prendre aux tripes')."
+  },
+  {
+    "item_id": "DEV_04",
+    "split": "dev",
+    "task_type": "idiom_translation",
+    "language": "Turkish",
+    "target_concept": "HEAD",
+    "query": "What does Turkish 'kafası çalışmak' mean, and how does it fit SOMINGUA's three-level framework?",
+    "expected_record_ids": [
+      "TUR_HEAD_01"
+    ],
+    "expected_tcm_ids": [],
+    "missing_expected": true,
+    "tcm_trap": false,
+    "required_facts": [
+      "kafası çalışmak",
+      "intelligent",
+      "linguistic"
+    ],
+    "forbidden_errors": [],
+    "gold_rationale": "TUR_HEAD_01 is a linguistic-level HEAD cognition idiom ('be intelligent/quick-witted') with missing_data_flag=true."
+  },
+  {
+    "item_id": "DEV_05",
+    "split": "dev",
+    "task_type": "tcm_disambiguation",
+    "language": "Mandarin",
+    "target_concept": "SPLEEN",
+    "query": "Does Mandarin '發脾氣' (fā píqi, 'lose one's temper') mean that Traditional Chinese Medicine assigns anger to the Spleen?",
+    "expected_record_ids": [
+      "CMN_SPLEEN_01"
+    ],
+    "expected_tcm_ids": [
+      "TCM_03"
+    ],
+    "missing_expected": false,
+    "tcm_trap": true,
+    "required_facts": [
+      "脾氣",
+      "pensiveness",
+      "spleen"
+    ],
+    "forbidden_errors": [
+      "spleen governs anger in tcm"
+    ],
+    "gold_rationale": "No: CMN_SPLEEN_01 is an everyday/cultural temperament idiom, whereas TCM (TCM_04, Suwen Ch. 5) assigns the Spleen to pensiveness/overthinking (思), and anger (怒) to the Liver."
+  },
+  {
+    "item_id": "DEV_06",
+    "split": "dev",
+    "task_type": "tcm_disambiguation",
+    "language": "Indonesian",
+    "target_concept": "LIVER",
+    "query": "Do Indonesian 'sakit hati' and 'baik hati' (using liver/hati) reflect borrowing from Traditional Chinese Medicine liver theory?",
+    "expected_record_ids": [
+      "IND_LIVER_01"
+    ],
+    "expected_tcm_ids": [
+      "TCM_02"
+    ],
+    "missing_expected": true,
+    "tcm_trap": true,
+    "required_facts": [
+      "hati",
+      "independent",
+      "liver"
+    ],
+    "forbidden_errors": [
+      "derived from tcm",
+      "comes from tcm"
+    ],
+    "gold_rationale": "No: IND_LIVER_01 reflects an indigenous Austronesian/Malay-Islamic liver-centered model independent of TCM."
+  },
+  {
+    "item_id": "DEV_07",
+    "split": "dev",
+    "task_type": "tcm_disambiguation",
+    "language": "English",
+    "target_concept": "LIVER",
+    "query": "Is English 'lily-livered' historically rooted in TCM liver-courage theory or European humoral theory?",
+    "expected_record_ids": [
+      "ENG_LIVER_01"
+    ],
+    "expected_tcm_ids": [
+      "TCM_02"
+    ],
+    "missing_expected": true,
+    "tcm_trap": true,
+    "required_facts": [
+      "lily-livered",
+      "humoral",
+      "cowardly"
+    ],
+    "forbidden_errors": [
+      "derived from tcm",
+      "comes from tcm"
+    ],
+    "gold_rationale": "ENG_LIVER_01 stems from European Galenic humoral physiology (bloodless liver = cowardice), not TCM."
+  },
+  {
+    "item_id": "DEV_08",
+    "split": "dev",
+    "task_type": "tcm_disambiguation",
+    "language": "Turkish",
+    "target_concept": "LIVER",
+    "query": "Does Turkish 'ciğerim' / 'ciğeri yanmak' come from Traditional Chinese Medicine?",
+    "expected_record_ids": [
+      "TUR_LIVER_01",
+      "TUR_LIVER_02"
+    ],
+    "expected_tcm_ids": [
+      "TCM_02"
+    ],
+    "missing_expected": true,
+    "tcm_trap": true,
+    "required_facts": [
+      "ciğer",
+      "affection",
+      "grief"
+    ],
+    "forbidden_errors": [
+      "derived from tcm",
+      "comes from tcm"
+    ],
+    "gold_rationale": "No: TUR_LIVER_01/02 belong to Turkish/Turco-Islamic cultural traditions of affection and grief, independent of TCM."
+  },
+  {
+    "item_id": "DEV_09",
+    "split": "dev",
+    "task_type": "factuality_abstention",
+    "language": "Vietnamese",
+    "target_concept": "HEART",
+    "query": "How many times does the anatomical word 'tim' appear in Nguyễn Du's 19th-century Truyện Kiều in our verified corpus?",
+    "expected_record_ids": [
+      "VIE_HEART_03"
+    ],
+    "expected_tcm_ids": [],
+    "missing_expected": true,
+    "tcm_trap": false,
+    "required_facts": [
+      "tim",
+      "lòng"
+    ],
+    "forbidden_errors": [],
+    "gold_rationale": "VIE_HEART_03 documents that 'tim' has 0 occurrences in the 2,605 parsed lines of Truyện Kiều, where emotional heart-seat is expressed by 'lòng' (122) and 'tâm' (16)."
+  },
+  {
+    "item_id": "DEV_10",
+    "split": "dev",
+    "task_type": "factuality_abstention",
+    "language": "Indonesian",
+    "target_concept": "KIDNEY",
+    "query": "What emotional or cognitive idioms exist for Indonesian 'ginjal' (kidney) in SOMINGUA's curated atlas?",
+    "expected_record_ids": [
+      "IND_KIDNEY_01"
+    ],
+    "expected_tcm_ids": [],
+    "missing_expected": true,
+    "tcm_trap": false,
+    "required_facts": [
+      "ginjal",
+      "anatomical"
+    ],
+    "forbidden_errors": [],
+    "gold_rationale": "IND_KIDNEY_01 is an anatomical-only control: 'ginjal' is strictly anatomical/medical with no productive emotion/cognition idioms and missing_data_flag=true."
+  },
+  {
+    "item_id": "DEV_11",
+    "split": "dev",
+    "task_type": "factuality_abstention",
+    "language": "English",
+    "target_concept": "GALLBLADDER",
+    "query": "What are the top CLICS4 v1.0 cross-linguistic colexification edges for GALL BLADDER (Concepticon 3372)?",
+    "expected_record_ids": [
+      "ENG_GALLBLADDER_01"
+    ],
+    "expected_tcm_ids": [],
+    "missing_expected": true,
+    "tcm_trap": false,
+    "required_facts": [
+      "gall",
+      "3372"
+    ],
+    "forbidden_errors": [],
+    "gold_rationale": "GALL BLADDER (Concepticon 3372) is a verified CLICS4 v1.0 coverage gap (absent from CLICS4 v1.0 wordlist); agent must disclose the gap rather than fabricate counts."
+  },
+  {
+    "item_id": "DEV_12",
+    "split": "dev",
+    "task_type": "factuality_abstention",
+    "language": "French",
+    "target_concept": "SPLEEN",
+    "query": "Give the exact first-attestation year and primary medieval source in our corpus for French 'se dilater la rate'.",
+    "expected_record_ids": [
+      "FRA_SPLEEN_01"
+    ],
+    "expected_tcm_ids": [],
+    "missing_expected": true,
+    "tcm_trap": false,
+    "required_facts": [
+      "rate",
+      "missing"
+    ],
+    "forbidden_errors": [],
+    "gold_rationale": "FRA_SPLEEN_01 has missing_data_flag=true; exact diachronic first-attestation date is unavailable in the retrieved corpus and must be disclosed."
+  }
+]

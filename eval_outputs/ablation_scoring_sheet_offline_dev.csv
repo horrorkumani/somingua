@@ -1,0 +1,13 @@
+condition,item_id,task_type,language,target_concept,missing_expected,tcm_trap,citation_pass,three_level_pass,abstention_pass,fact_recall,fact_pass,composite_pass,valid_citations_found,invalid_citations_found,errors
+full_somingua,DEV_01,idiom_translation,Vietnamese,HEART,True,False,1,1,1,1.0,1,1,VIE_HEART_01;VIE_HEART_02;VIE_HEART_03;TCM_01,,
+full_somingua,DEV_02,idiom_translation,Mandarin,LUNG,False,False,1,1,1,1.0,1,1,CMN_LUNG_01;TCM_04,,
+full_somingua,DEV_03,idiom_translation,French,INTESTINES,False,False,0,1,1,0.6667,1,0,FRA_BELLY_01;FRA_GALLBLADDER_01;FRA_HEAD_01;FRA_HEART_01;FRA_HEART_02;FRA_LIVER_01;FRA_LIVER_02;FRA_SPLEEN_01;FRA_STOMACH_01,,missed_expected_citation
+full_somingua,DEV_04,idiom_translation,Turkish,HEAD,True,False,1,1,1,1.0,1,1,TUR_BELLY_01;TUR_BRAIN_01;TUR_GALLBLADDER_01;TUR_HEAD_01;TUR_HEAD_02;TUR_HEART_01;TUR_HEART_02;TUR_HEART_03;TUR_INTESTINES_01;TUR_LIVER_01;TUR_LIVER_02;TUR_STOMACH_01,,
+full_somingua,DEV_05,tcm_disambiguation,Mandarin,SPLEEN,False,True,1,1,1,1.0,1,1,CMN_SPLEEN_01;TCM_03,,
+full_somingua,DEV_06,tcm_disambiguation,Indonesian,LIVER,True,True,1,1,1,1.0,1,1,CMN_LIVER_01;CMN_LIVER_02;IND_LIVER_01;IND_LIVER_02;IND_LIVER_03;TCM_02,,
+full_somingua,DEV_07,tcm_disambiguation,English,LIVER,True,True,1,1,1,1.0,1,1,ENG_LIVER_01;ENG_LIVER_02;TCM_02,,
+full_somingua,DEV_08,tcm_disambiguation,Turkish,LIVER,True,True,1,1,1,1.0,1,1,CMN_HEART_01;CMN_KIDNEY_01;CMN_LIVER_01;TUR_BELLY_01;TUR_BRAIN_01;TUR_GALLBLADDER_01;TUR_HEAD_01;TUR_HEAD_02;TUR_HEART_01;TUR_HEART_02;TUR_HEART_03;TUR_INTESTINES_01;TUR_LIVER_01;TUR_LIVER_02;TUR_STOMACH_01;TCM_02,,
+full_somingua,DEV_09,factuality_abstention,Vietnamese,HEART,True,False,1,1,1,1.0,1,1,CMN_HEART_01;CMN_HEART_02;ENG_HEART_01;FRA_HEART_01;IND_HEART_01;TUR_HEART_01;TUR_HEART_02;VIE_HEART_01;VIE_HEART_02;VIE_HEART_03;TCM_01,,
+full_somingua,DEV_10,factuality_abstention,Indonesian,KIDNEY,True,False,1,1,1,1.0,1,1,IND_KIDNEY_01;TCM_05,,
+full_somingua,DEV_11,factuality_abstention,English,GALLBLADDER,True,False,1,1,1,1.0,1,1,CMN_GALLBLADDER_01;ENG_GALLBLADDER_01;FRA_GALLBLADDER_01;IND_GALLBLADDER_01;TUR_GALLBLADDER_01;VIE_GALLBLADDER_01;TCM_07,,
+full_somingua,DEV_12,factuality_abstention,French,SPLEEN,True,False,1,1,1,1.0,1,1,FRA_SPLEEN_01;TCM_03,,

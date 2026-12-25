@@ -1,0 +1,380 @@
+{
+  "fig1_macroarea_chi2": {
+    "pairs": [
+      "STOMACH / BELLY",
+      "HEART / SOUL",
+      "HEART / LIVER",
+      "BRAIN / MIND",
+      "HEAD / CHIEFTAIN",
+      "INTESTINES / BELLY",
+      "CHEST / HEART",
+      "LUNG / LIVER"
+    ],
+    "macroareas": [
+      "Africa",
+      "Eurasia",
+      "Papunesia",
+      "North America",
+      "South America",
+      "Australia"
+    ],
+    "macroarea_variety_totals": {
+      "Africa": 605,
+      "Eurasia": 1037,
+      "Papunesia": 1004,
+      "North America": 126,
+      "South America": 456,
+      "Australia": 187
+    },
+    "counts": {
+      "STOMACH/BELLY": {
+        "Africa": 26,
+        "Eurasia": 50,
+        "Papunesia": 4,
+        "North America": 1,
+        "South America": 63,
+        "Australia": 1
+      },
+      "HEART/SOUL": {
+        "Africa": 34,
+        "Eurasia": 10,
+        "Papunesia": 2,
+        "North America": 2,
+        "South America": 5,
+        "Australia": 0
+      },
+      "HEART/LIVER": {
+        "Africa": 5,
+        "Eurasia": 10,
+        "Papunesia": 8,
+        "North America": 0,
+        "South America": 7,
+        "Australia": 0
+      },
+      "BRAIN/MIND": {
+        "Africa": 2,
+        "Eurasia": 14,
+        "Papunesia": 1,
+        "North America": 1,
+        "South America": 3,
+        "Australia": 0
+      },
+      "HEAD/CHIEFTAIN": {
+        "Africa": 4,
+        "Eurasia": 16,
+        "Papunesia": 2,
+        "North America": 0,
+        "South America": 5,
+        "Australia": 0
+      },
+      "INTESTINES/BELLY": {
+        "Africa": 0,
+        "Eurasia": 11,
+        "Papunesia": 33,
+        "North America": 5,
+        "South America": 13,
+        "Australia": 7
+      },
+      "CHEST/HEART": {
+        "Africa": 3,
+        "Eurasia": 3,
+        "Papunesia": 0,
+        "North America": 0,
+        "South America": 2,
+        "Australia": 1
+      },
+      "LUNG/LIVER": {
+        "Africa": 0,
+        "Eurasia": 2,
+        "Papunesia": 2,
+        "North America": 0,
+        "South America": 0,
+        "Australia": 2
+      }
+    },
+    "chi2": 244.0259,
+    "dof": 35,
+    "p_value": 3.681040724616874e-33
+  },
+  "fig2_map_geolocated_counts": {
+    "STOMACH/BELLY": 146,
+    "HEART/SOUL": 53,
+    "INTESTINES/BELLY": 69,
+    "HEART/LIVER": 30,
+    "BRAIN/MIND": 21
+  },
+  "fig3_austronesian_fisher": {
+    "austronesian_n": 701,
+    "non_austronesian_n": 2746,
+    "tests": [
+      {
+        "pair": "CHEST/HEART",
+        "austro_yes": 0,
+        "non_austro_yes": 9,
+        "odds_ratio": 0.0,
+        "ci_low": 0.0119,
+        "ci_high": 3.5332,
+        "p_value": 0.21875838699203426
+      },
+      {
+        "pair": "LUNG/LIVER",
+        "austro_yes": 0,
+        "non_austro_yes": 6,
+        "odds_ratio": 0.0,
+        "ci_low": 0.0169,
+        "ci_high": 5.341,
+        "p_value": 0.6082286249587696
+      },
+      {
+        "pair": "STOMACH/BELLY",
+        "austro_yes": 3,
+        "non_austro_yes": 143,
+        "odds_ratio": 0.0782,
+        "ci_low": 0.0314,
+        "ci_high": 0.2634,
+        "p_value": 3.0399707995251265e-11
+      },
+      {
+        "pair": "HEART/SOUL",
+        "austro_yes": 2,
+        "non_austro_yes": 51,
+        "odds_ratio": 0.1512,
+        "ci_low": 0.0524,
+        "ci_high": 0.6675,
+        "p_value": 0.0008951321227187261
+      },
+      {
+        "pair": "BRAIN/MIND",
+        "austro_yes": 1,
+        "non_austro_yes": 20,
+        "odds_ratio": 0.1947,
+        "ci_low": 0.0542,
+        "ci_high": 1.4977,
+        "p_value": 0.09970431811573058
+      },
+      {
+        "pair": "HEART/LIVER",
+        "austro_yes": 2,
+        "non_austro_yes": 28,
+        "odds_ratio": 0.2777,
+        "ci_low": 0.0933,
+        "ci_high": 1.2453,
+        "p_value": 0.06791502144649292
+      },
+      {
+        "pair": "HEAD/CHIEFTAIN",
+        "austro_yes": 2,
+        "non_austro_yes": 25,
+        "odds_ratio": 0.3114,
+        "ci_low": 0.1038,
+        "ci_high": 1.4019,
+        "p_value": 0.1452274245700533
+      },
+      {
+        "pair": "INTESTINES/BELLY",
+        "austro_yes": 32,
+        "non_austro_yes": 37,
+        "odds_ratio": 3.5021,
+        "ci_low": 2.1762,
+        "ci_high": 5.6529,
+        "p_value": 9.286653573910489e-07
+      }
+    ]
+  },
+  "fig4_intranational_contrasts": {
+    "india_families_clics4": {
+      "Sino-Tibetan": 157,
+      "Indo-European": 6,
+      "Austroasiatic": 4,
+      "Dravidian": 4,
+      "Kusunda": 2,
+      "Great Andamanese": 1
+    },
+    "vietnam_families_clics4": {
+      "Austroasiatic": 24,
+      "Sino-Tibetan": 11,
+      "Austronesian": 8,
+      "Tai-Kadai": 5,
+      "Hmong-Mien": 2
+    },
+    "abvd_unique_cognate_sets_formosan": {
+      "BELLY": 15,
+      "BLOOD": 12,
+      "BONE": 10,
+      "BREAST": 10,
+      "HEAD": 13,
+      "INTESTINES": 12,
+      "LIVER": 15,
+      "THINK": 13
+    },
+    "abvd_unique_cognate_sets_indonesian_malay": {
+      "BELLY": 3,
+      "BLOOD": 1,
+      "BONE": 2,
+      "BREAST": 3,
+      "HEAD": 2,
+      "INTESTINES": 3,
+      "LIVER": 1,
+      "THINK": 3
+    }
+  },
+  "fig5_literary_corpus_matrix": {
+    "total_rows": 662,
+    "languages": [
+      "Mandarin",
+      "English",
+      "Vietnamese",
+      "Turkish",
+      "French",
+      "Indonesian"
+    ],
+    "organs": [
+      "HEART/MIND",
+      "HEAD",
+      "LIVER/HATI",
+      "BELLY",
+      "STOMACH",
+      "GALLBLADDER/BILE",
+      "INTESTINES/GUTS",
+      "BRAIN",
+      "LUNG",
+      "KIDNEY",
+      "SPLEEN"
+    ],
+    "counts": {
+      "Mandarin": {
+        "HEART/MIND": 61,
+        "HEAD": 35,
+        "LIVER/HATI": 28,
+        "BELLY": 29,
+        "STOMACH": 13,
+        "GALLBLADDER/BILE": 27,
+        "INTESTINES/GUTS": 15,
+        "BRAIN": 6,
+        "LUNG": 21,
+        "KIDNEY": 7,
+        "SPLEEN": 13
+      },
+      "English": {
+        "HEART/MIND": 29,
+        "HEAD": 29,
+        "LIVER/HATI": 11,
+        "BELLY": 2,
+        "STOMACH": 5,
+        "GALLBLADDER/BILE": 13,
+        "INTESTINES/GUTS": 0,
+        "BRAIN": 26,
+        "LUNG": 3,
+        "KIDNEY": 0,
+        "SPLEEN": 4
+      },
+      "Vietnamese": {
+        "HEART/MIND": 47,
+        "HEAD": 25,
+        "LIVER/HATI": 9,
+        "BELLY": 4,
+        "STOMACH": 15,
+        "GALLBLADDER/BILE": 4,
+        "INTESTINES/GUTS": 4,
+        "BRAIN": 2,
+        "LUNG": 1,
+        "KIDNEY": 0,
+        "SPLEEN": 0
+      },
+      "Turkish": {
+        "HEART/MIND": 17,
+        "HEAD": 11,
+        "LIVER/HATI": 10,
+        "BELLY": 0,
+        "STOMACH": 0,
+        "GALLBLADDER/BILE": 0,
+        "INTESTINES/GUTS": 0,
+        "BRAIN": 0,
+        "LUNG": 0,
+        "KIDNEY": 0,
+        "SPLEEN": 0
+      },
+      "French": {
+        "HEART/MIND": 7,
+        "HEAD": 7,
+        "LIVER/HATI": 0,
+        "BELLY": 7,
+        "STOMACH": 7,
+        "GALLBLADDER/BILE": 6,
+        "INTESTINES/GUTS": 3,
+        "BRAIN": 3,
+        "LUNG": 2,
+        "KIDNEY": 3,
+        "SPLEEN": 0
+      },
+      "Indonesian": {
+        "HEART/MIND": 0,
+        "HEAD": 7,
+        "LIVER/HATI": 8,
+        "BELLY": 5,
+        "STOMACH": 0,
+        "GALLBLADDER/BILE": 0,
+        "INTESTINES/GUTS": 0,
+        "BRAIN": 0,
+        "LUNG": 0,
+        "KIDNEY": 0,
+        "SPLEEN": 0
+      }
+    }
+  },
+  "fig6_rq3_tcm_vs_literary": {
+    "bins": [
+      "HEART/MIND",
+      "LIVER/HATI",
+      "SPLEEN",
+      "LUNG",
+      "KIDNEY",
+      "GALLBLADDER/BILE",
+      "INTESTINES/GUTS"
+    ],
+    "tcm_counts": {
+      "HEART/MIND": 4,
+      "LIVER/HATI": 4,
+      "SPLEEN": 4,
+      "LUNG": 4,
+      "KIDNEY": 2,
+      "GALLBLADDER/BILE": 2,
+      "INTESTINES/GUTS": 0
+    },
+    "zh_literary_counts": {
+      "HEART/MIND": 57,
+      "LIVER/HATI": 24,
+      "SPLEEN": 9,
+      "LUNG": 17,
+      "KIDNEY": 5,
+      "GALLBLADDER/BILE": 25,
+      "INTESTINES/GUTS": 15
+    },
+    "vi_literary_counts": {
+      "HEART/MIND": 47,
+      "LIVER/HATI": 9,
+      "SPLEEN": 0,
+      "LUNG": 1,
+      "KIDNEY": 0,
+      "GALLBLADDER/BILE": 4,
+      "INTESTINES/GUTS": 4
+    },
+    "jsd_tcm_vs_zh_lit": 0.2972,
+    "jsd_tcm_vs_vi_lit": 0.506,
+    "cosine_tcm_vs_zh_lit": 0.8077,
+    "cosine_tcm_vs_vi_lit": 0.5771,
+    "truyen_kieu_total_lines": 2605,
+    "truyen_kieu_organ_counts": {
+      "lòng (HEART/FEELINGS)": 122,
+      "tâm (HEART/MIND - Sino-VI)": 16,
+      "gan (LIVER)": 10,
+      "ruột (INTESTINES/GUTS)": 12,
+      "bụng (BELLY)": 2,
+      "đầu (HEAD)": 32,
+      "mật (GALLBLADDER/BILE)": 0,
+      "tim (HEART - anatomical)": 0,
+      "dạ (STOMACH/INNER SELF)": 5,
+      "máu (BLOOD)": 9
+    }
+  }
+}

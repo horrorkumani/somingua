@@ -1,0 +1,59 @@
+{
+  "source": "Truyện Kiều (Nguyễn Du, early 19th c., Vietnamese Wikisource pageid=7350)",
+  "total_verse_lines_parsed": 2605,
+  "organ_line_counts": {
+    "lòng (HEART/FEELINGS)": 122,
+    "tâm (HEART/MIND - Sino-VI)": 16,
+    "gan (LIVER)": 10,
+    "ruột (INTESTINES/GUTS)": 12,
+    "bụng (BELLY)": 2,
+    "đầu (HEAD)": 32,
+    "mật (GALLBLADDER/BILE)": 0,
+    "tim (HEART - anatomical)": 0,
+    "dạ (STOMACH/INNER SELF)": 5,
+    "máu (BLOOD)": 9
+  },
+  "sample_lines": {
+    "lòng (HEART/FEELINGS)": [
+      "Những điều trông thấy mà đau đớn lòng.",
+      "Một trai con thứ rốt lòng,",
+      "Lòng đâu sẵn mối thương tâm,"
+    ],
+    "tâm (HEART/MIND - Sino-VI)": [
+      "Lòng đâu sẵn mối thương tâm,",
+      "Lại càng mê mẩn tâm thần",
+      "Giá đành tú khẩu cẩm tâm khác thường"
+    ],
+    "gan (LIVER)": [
+      "Dẫu là đá cũng nát gan, lọ người.",
+      "Sợ gan nát ngọc liều hoa!",
+      "Tức gan riêng giận trời già,"
+    ],
+    "ruột (INTESTINES/GUTS)": [
+      "Tai nghe ruột rối bời bời,",
+      "Nhìn nàng ông những máu sa ruột dàu:",
+      "Tơ tình đứt ruột lửa phiền cháy gan!"
+    ],
+    "bụng (BELLY)": [
+      "Thiếp dù bụng chẳng hay suy,",
+      "Đã dơ bụng nghĩ lại bia miệng cười!"
+    ],
+    "đầu (HEAD)": [
+      "Rút trâm sẵn giắt mái đầu,",
+      "Kẻ nhìn rõ mặt, người e cúi đầu",
+      "Bên trông đầu nọ, bên chờ cuối kia"
+    ],
+    "mật (GALLBLADDER/BILE)": [],
+    "tim (HEART - anatomical)": [],
+    "dạ (STOMACH/INNER SELF)": [
+      "Dạ đài cách mặt khuất lời,",
+      "A hoàn trên dưới dạ ran,",
+      "Giận dầu ra dạ thế thường,"
+    ],
+    "máu (BLOOD)": [
+      "Nhìn nàng ông những máu sa ruột dàu:",
+      "Xót tình máu mủ, thay lời nước non.",
+      "Cạn lời hồn ngất máu say,"
+    ]
+  }
+}

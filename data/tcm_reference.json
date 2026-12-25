@@ -1,0 +1,203 @@
+[
+  {
+    "tcm_id": "TCM_01",
+    "body_concept": "HEART",
+    "concept_id": "1223",
+    "chinese_term": "心",
+    "pinyin": "xīn",
+    "category": "Five Zàng (五臟)",
+    "associated_functions": [
+      "mental activity",
+      "consciousness",
+      "joy"
+    ],
+    "tcm_doctrine_note": "Sovereign organ housing Shén (神, mind/spirit); governs mental activity and consciousness.",
+    "source_anchor": "Huangdi Neijing Suwen (黃帝內經·素問), Ch. 8 (Linglan Midian Lun)",
+    "five_phase": "Fire (火, Huǒ)",
+    "paired_organ": "SMALL INTESTINE (小腸) / TRIPLE BURNER (三焦)",
+    "classical_emotion": "Joy (喜, xǐ)",
+    "suwen_wuxing_source": "Huangdi Neijing Suwen, Ch. 5 (Yinyang Yingxiang Dalun)"
+  },
+  {
+    "tcm_id": "TCM_02",
+    "body_concept": "LIVER",
+    "concept_id": "1224",
+    "chinese_term": "肝",
+    "pinyin": "gān",
+    "category": "Five Zàng (五臟)",
+    "associated_functions": [
+      "anger",
+      "planning/deliberation",
+      "flow of qì"
+    ],
+    "tcm_doctrine_note": "General of the body; associated with anger (怒 nù) and smooth flow of qì.",
+    "source_anchor": "Huangdi Neijing Suwen (黃帝內經·素問), Ch. 8 & Five-Element correspondences",
+    "five_phase": "Wood (木, Mù)",
+    "paired_organ": "GALLBLADDER (膽)",
+    "classical_emotion": "Anger (怒, nù)",
+    "suwen_wuxing_source": "Huangdi Neijing Suwen, Ch. 5 (Yinyang Yingxiang Dalun)"
+  },
+  {
+    "tcm_id": "TCM_03",
+    "body_concept": "SPLEEN",
+    "concept_id": "1226",
+    "chinese_term": "脾",
+    "pinyin": "pí",
+    "category": "Five Zàng (五臟)",
+    "associated_functions": [
+      "thought",
+      "intention",
+      "pensive reflection"
+    ],
+    "tcm_doctrine_note": "Paired with Stomach (Earth); associated with thought (思 sī) and intention (意 yì).",
+    "source_anchor": "Huangdi Neijing Suwen (黃帝內經·素問), Five-Element correspondences",
+    "five_phase": "Earth (土, Tǔ)",
+    "paired_organ": "STOMACH (胃)",
+    "classical_emotion": "Pensiveness / Overthinking (思, sī)",
+    "suwen_wuxing_source": "Huangdi Neijing Suwen, Ch. 5 (Yinyang Yingxiang Dalun)"
+  },
+  {
+    "tcm_id": "TCM_04",
+    "body_concept": "LUNG",
+    "concept_id": "1225",
+    "chinese_term": "肺",
+    "pinyin": "fèi",
+    "category": "Five Zàng (五臟)",
+    "associated_functions": [
+      "grief",
+      "sadness"
+    ],
+    "tcm_doctrine_note": "Associated with grief/sorrow (悲 bēi / 憂 yōu) under Metal element.",
+    "source_anchor": "Huangdi Neijing Suwen (黃帝內經·素問), Five-Element correspondences",
+    "five_phase": "Metal (金, Jīn)",
+    "paired_organ": "LARGE INTESTINE (大腸)",
+    "classical_emotion": "Grief / Sadness (憂·悲, yōu / bēi)",
+    "suwen_wuxing_source": "Huangdi Neijing Suwen, Ch. 5 (Yinyang Yingxiang Dalun)"
+  },
+  {
+    "tcm_id": "TCM_05",
+    "body_concept": "KIDNEY",
+    "concept_id": "1227",
+    "chinese_term": "腎",
+    "pinyin": "shèn",
+    "category": "Five Zàng (五臟)",
+    "associated_functions": [
+      "fear",
+      "will",
+      "constitutional essence"
+    ],
+    "tcm_doctrine_note": "Associated with fear (恐 kǒng) and will (志 zhì) under Water element.",
+    "source_anchor": "Huangdi Neijing Suwen (黃帝內經·素問), Five-Element correspondences",
+    "five_phase": "Water (水, Shuǐ)",
+    "paired_organ": "BLADDER (膀胱)",
+    "classical_emotion": "Fear / Fright (恐, kǒng)",
+    "suwen_wuxing_source": "Huangdi Neijing Suwen, Ch. 5 (Yinyang Yingxiang Dalun)"
+  },
+  {
+    "tcm_id": "TCM_06",
+    "body_concept": "STOMACH",
+    "concept_id": "819",
+    "chinese_term": "胃",
+    "pinyin": "wèi",
+    "category": "Selected Fǔ (六腑)",
+    "associated_functions": [
+      "digestion",
+      "appetite",
+      "receptivity"
+    ],
+    "tcm_doctrine_note": "Paired Fǔ organ with Spleen; primarily digestive/physiological in TCM doctrine.",
+    "source_anchor": "Huangdi Neijing Suwen (黃帝內經·素問), Five-Element correspondences",
+    "five_phase": "Earth (土, Tǔ)",
+    "paired_organ": "SPLEEN (脾)",
+    "classical_emotion": "Earth-paired Fǔ (Zàng seat: Spleen / pensiveness 思)",
+    "suwen_wuxing_source": "Huangdi Neijing Suwen, Ch. 5 & Ch. 8"
+  },
+  {
+    "tcm_id": "TCM_07",
+    "body_concept": "GALLBLADDER",
+    "concept_id": "1228",
+    "chinese_term": "膽",
+    "pinyin": "dǎn",
+    "category": "Selected Fǔ (六腑)",
+    "associated_functions": [
+      "courage",
+      "decisiveness",
+      "judgment"
+    ],
+    "tcm_doctrine_note": "Paired Fǔ organ with Liver; governs decision-making and courage (決斷).",
+    "source_anchor": "Huangdi Neijing Suwen (黃帝內經·素問), Ch. 8",
+    "five_phase": "Wood (木, Mù)",
+    "paired_organ": "LIVER (肝)",
+    "classical_emotion": "Decisiveness / Courage (決斷); Wood-paired Fǔ with Liver (anger 怒)",
+    "suwen_wuxing_source": "Huangdi Neijing Suwen, Ch. 5 & Ch. 8"
+  },
+  {
+    "tcm_id": "TCM_08",
+    "body_concept": "INTESTINES (SMALL)",
+    "concept_id": "1991",
+    "chinese_term": "小腸",
+    "pinyin": "xiǎocháng",
+    "category": "Six Fǔ (六腑)",
+    "associated_functions": [
+      "receiving and transforming food",
+      "separating clear from turbid (受盛之官，化物出焉)"
+    ],
+    "tcm_doctrine_note": "Paired with Heart (心與小腸相表裡) in Zàng-Fǔ exterior-interior pairing; governs separation of pure and impure, not directly a primary emotion seat in Suwen.",
+    "source_anchor": "Huangdi Neijing Suwen Ch. 8 (靈蘭秘典論)",
+    "five_phase": "Fire (火, Huǒ)",
+    "paired_organ": "HEART (心)",
+    "classical_emotion": "Fire-paired Fǔ (Zàng seat: Heart / joy 喜)",
+    "suwen_wuxing_source": "Huangdi Neijing Suwen, Ch. 5 & Ch. 8"
+  },
+  {
+    "tcm_id": "TCM_09",
+    "body_concept": "INTESTINES (LARGE)",
+    "concept_id": "1991",
+    "chinese_term": "大腸",
+    "pinyin": "dàcháng",
+    "category": "Six Fǔ (六腑)",
+    "associated_functions": [
+      "conduction and transmission of waste (傳導之官，變化出焉)"
+    ],
+    "tcm_doctrine_note": "Paired with Lung (肺與大腸相表裡); everyday idioms using 腸 (cháng, e.g., 斷腸, 鐵石心腸) express grief or temperament independently of TCM conduction physiology.",
+    "source_anchor": "Huangdi Neijing Suwen Ch. 8 (靈蘭秘典論)",
+    "five_phase": "Metal (金, Jīn)",
+    "paired_organ": "LUNG (肺)",
+    "classical_emotion": "Metal-paired Fǔ (Zàng seat: Lung / grief 憂·悲)",
+    "suwen_wuxing_source": "Huangdi Neijing Suwen, Ch. 5 & Ch. 8"
+  },
+  {
+    "tcm_id": "TCM_10",
+    "body_concept": "BLADDER",
+    "concept_id": "1241",
+    "chinese_term": "膀胱",
+    "pinyin": "pángguāng",
+    "category": "Six Fǔ (六腑)",
+    "associated_functions": [
+      "fluid storage and qi-transformation (州都之官，津液藏焉)"
+    ],
+    "tcm_doctrine_note": "Paired with Kidney (腎與膀胱相表裡); rarely appears in everyday Mandarin emotion/cognition idioms.",
+    "source_anchor": "Huangdi Neijing Suwen Ch. 8 (靈蘭秘典論)",
+    "five_phase": "Water (水, Shuǐ)",
+    "paired_organ": "KIDNEY (腎)",
+    "classical_emotion": "Water-paired Fǔ (Zàng seat: Kidney / fear 恐)",
+    "suwen_wuxing_source": "Huangdi Neijing Suwen, Ch. 5 & Ch. 8"
+  },
+  {
+    "tcm_id": "TCM_11",
+    "body_concept": "TRIPLE BURNER (SANJIAO)",
+    "concept_id": "missing_in_concepticon",
+    "chinese_term": "三焦",
+    "pinyin": "sānjiāo",
+    "category": "Six Fǔ (六腑)",
+    "associated_functions": [
+      "waterway regulation and qi passage (決瀆之官，水道出焉)"
+    ],
+    "tcm_doctrine_note": "A TCM-specific functional Fǔ with no direct Western anatomical organ counterpart or Concepticon ID; demonstrates why TCM ontology cannot be mapped 1-to-1 onto anatomical lexical typology.",
+    "source_anchor": "Huangdi Neijing Suwen Ch. 8 (靈蘭秘典論)",
+    "five_phase": "Fire (火, Huǒ, Ministerial Fire 相火)",
+    "paired_organ": "PERICARDIUM / HEART-FIRE SYSTEM (心包)",
+    "classical_emotion": "Fire-paired Fǔ (waterway and qì passage; no primary Wǔ Zhì seat)",
+    "suwen_wuxing_source": "Huangdi Neijing Suwen, Ch. 8 & Lingshu"
+  }
+]

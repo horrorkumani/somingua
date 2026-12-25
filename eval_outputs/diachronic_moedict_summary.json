@@ -1,0 +1,66 @@
+{
+  "timeline_milestones_count": 21,
+  "moedict_total_terms": 50,
+  "moedict_tcm_marked_terms": 7,
+  "moedict_tcm_marked_pct": 14.0,
+  "moedict_with_classical_quotes_terms": 24,
+  "moedict_with_classical_quotes_pct": 48.0,
+  "moedict_by_organ": {
+    "HEART (心)": {
+      "terms": 16,
+      "tcm_marked": 1,
+      "with_classical_quote": 5,
+      "total_defs": 28,
+      "total_quotes": 20
+    },
+    "LIVER (肝)": {
+      "terms": 5,
+      "tcm_marked": 2,
+      "with_classical_quote": 3,
+      "total_defs": 7,
+      "total_quotes": 5
+    },
+    "BELLY / STOMACH": {
+      "terms": 9,
+      "tcm_marked": 0,
+      "with_classical_quote": 4,
+      "total_defs": 21,
+      "total_quotes": 16
+    },
+    "HEAD / BRAIN": {
+      "terms": 7,
+      "tcm_marked": 0,
+      "with_classical_quote": 6,
+      "total_defs": 34,
+      "total_quotes": 27
+    },
+    "LUNG (肺)": {
+      "terms": 4,
+      "tcm_marked": 2,
+      "with_classical_quote": 2,
+      "total_defs": 8,
+      "total_quotes": 3
+    },
+    "KIDNEY (腎)": {
+      "terms": 1,
+      "tcm_marked": 1,
+      "with_classical_quote": 0,
+      "total_defs": 1,
+      "total_quotes": 0
+    },
+    "GALLBLADDER (膽)": {
+      "terms": 6,
+      "tcm_marked": 1,
+      "with_classical_quote": 2,
+      "total_defs": 10,
+      "total_quotes": 4
+    },
+    "SPLEEN (脾)": {
+      "terms": 2,
+      "tcm_marked": 0,
+      "with_classical_quote": 2,
+      "total_defs": 3,
+      "total_quotes": 3
+    }
+  }
+}

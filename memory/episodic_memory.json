@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "verified_rulings": [
+    {
+      "id": "MEM_01",
+      "topic": "Indonesian hati vs. TCM",
+      "ruling": "IND_LIVER_01 (hati) is an independent Austronesian seat-of-emotion colexification; do not attribute it to TCM_02 (肝 gān -> anger)."
+    },
+    {
+      "id": "MEM_02",
+      "topic": "STOMACH vs. BELLY separation",
+      "ruling": "Keep Concepticon 819 (STOMACH) separate from Concepticon 1251 (BELLY); e.g., Indonesian lambung is primarily anatomical while perut carries figurative intention."
+    },
+    {
+      "id": "MEM_03",
+      "topic": "Historical evidence abstention",
+      "ruling": "All 32 current baseline records carry missing_data_flag=true until dated historical citations are added; abstain on diachronic dates."
+    }
+  ]
+}

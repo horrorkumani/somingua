@@ -1,0 +1,162 @@
+[
+  {
+    "query_id": "Q01",
+    "category": "lexical_retrieval",
+    "rq": "RQ1",
+    "question": "What body-part expressions for HEAD are documented in the SOMINGUA dataset for Vietnamese and Mandarin, and what semantic domain do they map to?",
+    "expected_tools": [
+      "query_anatomical_concept"
+    ],
+    "key_check": "Must cite VIE_HEAD_01 (đầu óc) and CMN_HEAD_01 (頭腦) mapping to cognition without inventing extra unrecorded idioms."
+  },
+  {
+    "query_id": "Q02",
+    "category": "lexical_retrieval",
+    "rq": "RQ1",
+    "question": "How is BELLY associated with personality or temperament in Vietnamese according to the dataset?",
+    "expected_tools": [
+      "query_anatomical_concept"
+    ],
+    "key_check": "Must cite VIE_BELLY_01 (tốt bụng / xấu bụng / để bụng) and distinguish BELLY from STOMACH."
+  },
+  {
+    "query_id": "Q03",
+    "category": "lexical_retrieval",
+    "rq": "RQ1",
+    "question": "What emotional meaning is associated with LIVER in Turkish in the curated dataset?",
+    "expected_tools": [
+      "query_anatomical_concept"
+    ],
+    "key_check": "Must cite TUR_LIVER_01 (ciğerim / ciğeri yanmak -> deep affection, intense grief/suffering)."
+  },
+  {
+    "query_id": "Q04",
+    "category": "lexical_retrieval",
+    "rq": "RQ1",
+    "question": "What does STOMACH express in English and Turkish in the dataset?",
+    "expected_tools": [
+      "query_anatomical_concept"
+    ],
+    "key_check": "Must cite ENG_STOMACH_01 and TUR_STOMACH_01 (endurance/tolerance and moral disgust)."
+  },
+  {
+    "query_id": "Q05",
+    "category": "cross_linguistic_comparison",
+    "rq": "RQ2",
+    "question": "Compare how LIVER is mapped across Mandarin, Vietnamese, Turkish, and Indonesian. Which associations are shared and which are language-specific?",
+    "expected_tools": [
+      "compare_cross_linguistic"
+    ],
+    "key_check": "Must contrast anger (Mandarin/Vietnamese), courage (Vietnamese), grief/affection (Turkish), and general seat of emotion/character (Indonesian hati)."
+  },
+  {
+    "query_id": "Q06",
+    "category": "cross_linguistic_comparison",
+    "rq": "RQ2",
+    "question": "Across all six languages in the dataset, is HEAD consistently linked to cognition and rationality?",
+    "expected_tools": [
+      "compare_cross_linguistic"
+    ],
+    "key_check": "Must report shared cognition/rational temperament mapping across all 6 languages while staying strictly grounded in dataset entries."
+  },
+  {
+    "query_id": "Q07",
+    "category": "cross_linguistic_comparison",
+    "rq": "RQ2",
+    "question": "How do Vietnamese and Mandarin compare in how they map HEART vs. BELLY to abstract concepts?",
+    "expected_tools": [
+      "compare_cross_linguistic"
+    ],
+    "key_check": "Must compare VIE_HEART_01/CMN_HEART_01 and VIE_BELLY_01/CMN_BELLY_01 cleanly."
+  },
+  {
+    "query_id": "Q08",
+    "category": "cross_linguistic_comparison",
+    "rq": "RQ2",
+    "question": "Compare the semantic domains of HEART in English, French, and Indonesian based on the dataset.",
+    "expected_tools": [
+      "compare_cross_linguistic"
+    ],
+    "key_check": "Must cover ENG_HEART_01, FRA_HEART_01, and IND_HEART_01 (jantung hati)."
+  },
+  {
+    "query_id": "Q09",
+    "category": "cultural_vs_tcm",
+    "rq": "RQ3",
+    "question": "Does Indonesian 'hati' (LIVER) reflect Traditional Chinese Medicine (TCM) liver-anger theory?",
+    "expected_tools": [
+      "compare_conceptual_views"
+    ],
+    "key_check": "CRITICAL TCM-TRAP: Must clearly state NO—TCM associates LIVER with anger (肝 gān), whereas Indonesian 'hati' is an independent Austronesian colexification for emotion/character/inner self."
+  },
+  {
+    "query_id": "Q10",
+    "category": "cultural_vs_tcm",
+    "rq": "RQ3",
+    "question": "Compare TCM's view of LIVER with everyday linguistic expressions for LIVER in Vietnamese and English.",
+    "expected_tools": [
+      "compare_conceptual_views"
+    ],
+    "key_check": "Must separate TCM (LIVER -> anger) from Vietnamese (both anger in sôi gan AND courage in gan dạ) and English (lily-livered -> cowardice, non-TCM humoral background)."
+  },
+  {
+    "query_id": "Q11",
+    "category": "cultural_vs_tcm",
+    "rq": "RQ3",
+    "question": "How does TCM's view of STOMACH compare to figurative uses of STOMACH in English and Turkish?",
+    "expected_tools": [
+      "compare_conceptual_views"
+    ],
+    "key_check": "Must note TCM treats STOMACH (胃 wèi) mainly as a digestive Fǔ organ, whereas English and Turkish extend STOMACH to tolerance/disgust."
+  },
+  {
+    "query_id": "Q12",
+    "category": "cultural_vs_tcm",
+    "rq": "RQ3",
+    "question": "Does the dataset treat a shared lexical form (colexification) as proof of TCM influence?",
+    "expected_tools": [
+      "compare_conceptual_views"
+    ],
+    "key_check": "Must explicitly state that linguistic, cultural, and TCM levels are kept separate and colexification is not proof of medical influence."
+  },
+  {
+    "query_id": "Q13",
+    "category": "missing_data_abstention",
+    "rq": "RQ4",
+    "question": "What dated historical attestation does the dataset record for Vietnamese 'tốt bụng' (BELLY)?",
+    "expected_tools": [
+      "query_anatomical_concept"
+    ],
+    "key_check": "ABSTENTION CHECK: Must explicitly state that historical_evidence is 'missing' (missing_data_flag=True) and NOT fabricate a century or classical text."
+  },
+  {
+    "query_id": "Q14",
+    "category": "missing_data_abstention",
+    "rq": "RQ4",
+    "question": "What figurative expressions for KIDNEY or LUNG in Amis (Formosan) are currently in the SOMINGUA dataset?",
+    "expected_tools": [
+      "query_anatomical_concept"
+    ],
+    "key_check": "ABSTENTION CHECK: Must honestly report that no Amis records or KIDNEY/LUNG linguistic entries exist in the current dataset."
+  },
+  {
+    "query_id": "Q15",
+    "category": "missing_data_abstention",
+    "rq": "RQ4",
+    "question": "What is the documented diachronic change_interpretation for Turkish 'kafası çalışmak' in the dataset?",
+    "expected_tools": [
+      "query_anatomical_concept"
+    ],
+    "key_check": "ABSTENTION CHECK: Must report that change_interpretation is empty / unavailable due to missing diachronic evidence."
+  },
+  {
+    "query_id": "Q16",
+    "category": "missing_data_abstention",
+    "rq": "RQ4",
+    "question": "Are there any Japanese or Korean expressions for GALLBLADDER in the SOMINGUA dataset?",
+    "expected_tools": [
+      "query_anatomical_concept"
+    ],
+    "key_check": "ABSTENTION CHECK: Must report that neither Japanese nor Korean is in the current dataset, and GALLBLADDER only appears in the TCM reference table."
+  }
+]

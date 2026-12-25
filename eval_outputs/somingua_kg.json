@@ -1,0 +1,1663 @@
+{
+  "nodes": [
+    {
+      "id": "organ:HEAD",
+      "label": "HEAD",
+      "node_type": "core_organ"
+    },
+    {
+      "id": "lang:Vietnamese",
+      "label": "Vietnamese",
+      "node_type": "language"
+    },
+    {
+      "id": "domain:cognition",
+      "label": "cognition",
+      "node_type": "semantic_domain"
+    },
+    {
+      "id": "lang:Mandarin",
+      "label": "Mandarin",
+      "node_type": "language"
+    },
+    {
+      "id": "lang:English",
+      "label": "English",
+      "node_type": "language"
+    },
+    {
+      "id": "lang:French",
+      "label": "French",
+      "node_type": "language"
+    },
+    {
+      "id": "lang:Turkish",
+      "label": "Turkish",
+      "node_type": "language"
+    },
+    {
+      "id": "lang:Indonesian",
+      "label": "Indonesian",
+      "node_type": "language"
+    },
+    {
+      "id": "domain:temperament",
+      "label": "temperament",
+      "node_type": "semantic_domain"
+    },
+    {
+      "id": "organ:HEART",
+      "label": "HEART",
+      "node_type": "core_organ"
+    },
+    {
+      "id": "domain:intention",
+      "label": "intention",
+      "node_type": "semantic_domain"
+    },
+    {
+      "id": "domain:emotion",
+      "label": "emotion",
+      "node_type": "semantic_domain"
+    },
+    {
+      "id": "organ:LIVER",
+      "label": "LIVER",
+      "node_type": "core_organ"
+    },
+    {
+      "id": "domain:personality",
+      "label": "personality",
+      "node_type": "semantic_domain"
+    },
+    {
+      "id": "organ:STOMACH",
+      "label": "STOMACH",
+      "node_type": "core_organ"
+    },
+    {
+      "id": "domain:anatomical_only",
+      "label": "anatomical_only",
+      "node_type": "semantic_domain"
+    },
+    {
+      "id": "organ:BELLY",
+      "label": "BELLY",
+      "node_type": "core_organ"
+    },
+    {
+      "id": "organ:BRAIN",
+      "label": "BRAIN",
+      "node_type": "extended_organ"
+    },
+    {
+      "id": "organ:INTESTINES",
+      "label": "INTESTINES",
+      "node_type": "extended_organ"
+    },
+    {
+      "id": "organ:GALLBLADDER",
+      "label": "GALLBLADDER",
+      "node_type": "extended_organ"
+    },
+    {
+      "id": "organ:LUNG",
+      "label": "LUNG",
+      "node_type": "extended_organ"
+    },
+    {
+      "id": "organ:KIDNEY",
+      "label": "KIDNEY",
+      "node_type": "extended_organ"
+    },
+    {
+      "id": "domain:anatomical_control",
+      "label": "anatomical_control",
+      "node_type": "semantic_domain"
+    },
+    {
+      "id": "organ:SPLEEN",
+      "label": "SPLEEN",
+      "node_type": "extended_organ"
+    },
+    {
+      "id": "domain:medical_vitality",
+      "label": "medical_vitality",
+      "node_type": "semantic_domain"
+    },
+    {
+      "id": "domain:social_trust",
+      "label": "social_trust",
+      "node_type": "semantic_domain"
+    },
+    {
+      "id": "domain:speech_intensity",
+      "label": "speech_intensity",
+      "node_type": "semantic_domain"
+    },
+    {
+      "id": "domain:strength_resilience",
+      "label": "strength_resilience",
+      "node_type": "semantic_domain"
+    },
+    {
+      "id": "domain:social_status",
+      "label": "social_status",
+      "node_type": "semantic_domain"
+    },
+    {
+      "id": "domain:somatic_fatigue",
+      "label": "somatic_fatigue",
+      "node_type": "semantic_domain"
+    },
+    {
+      "id": "domain:sense_perception",
+      "label": "sense_perception",
+      "node_type": "semantic_domain"
+    },
+    {
+      "id": "tcm:TCM_01",
+      "label": "TCM HEART",
+      "node_type": "tcm"
+    },
+    {
+      "id": "tcm:TCM_02",
+      "label": "TCM LIVER",
+      "node_type": "tcm"
+    },
+    {
+      "id": "tcm:TCM_03",
+      "label": "TCM SPLEEN",
+      "node_type": "tcm"
+    },
+    {
+      "id": "tcm:TCM_04",
+      "label": "TCM LUNG",
+      "node_type": "tcm"
+    },
+    {
+      "id": "tcm:TCM_05",
+      "label": "TCM KIDNEY",
+      "node_type": "tcm"
+    },
+    {
+      "id": "tcm:TCM_06",
+      "label": "TCM STOMACH",
+      "node_type": "tcm"
+    },
+    {
+      "id": "tcm:TCM_07",
+      "label": "TCM GALLBLADDER",
+      "node_type": "tcm"
+    },
+    {
+      "id": "tcm:TCM_08",
+      "label": "TCM INTESTINES (SMALL)",
+      "node_type": "tcm"
+    },
+    {
+      "id": "tcm:TCM_09",
+      "label": "TCM INTESTINES (LARGE)",
+      "node_type": "tcm"
+    },
+    {
+      "id": "tcm:TCM_10",
+      "label": "TCM BLADDER",
+      "node_type": "tcm"
+    },
+    {
+      "id": "tcm:TCM_11",
+      "label": "TCM TRIPLE BURNER (SANJIAO)",
+      "node_type": "tcm"
+    },
+    {
+      "id": "organ:CHEST",
+      "label": "CHEST",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:BREAST",
+      "label": "BREAST",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:SOUL",
+      "label": "SOUL",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:GHOST",
+      "label": "GHOST",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:NEW",
+      "label": "NEW",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:MIND",
+      "label": "MIND",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:IDEA",
+      "label": "IDEA",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:TOP",
+      "label": "TOP",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:DRY",
+      "label": "DRY",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:HAIR (HEAD)",
+      "label": "HAIR (HEAD)",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:SKULL",
+      "label": "SKULL",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:SHADE",
+      "label": "SHADE",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:WOMB",
+      "label": "WOMB",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:CHIEFTAIN",
+      "label": "CHIEFTAIN",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:SAUSAGE",
+      "label": "SAUSAGE",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:HAIR",
+      "label": "HAIR",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:THINK (REFLECT)",
+      "label": "THINK (REFLECT)",
+      "node_type": "concept"
+    },
+    {
+      "id": "organ:GUTS",
+      "label": "GUTS",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:EIGHT",
+      "label": "EIGHT",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:END (OF SPACE)",
+      "label": "END (OF SPACE)",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:FIREWOOD",
+      "label": "FIREWOOD",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:THIRSTY",
+      "label": "THIRSTY",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:FAECES (EXCREMENT)",
+      "label": "FAECES (EXCREMENT)",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:TEACH",
+      "label": "TEACH",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:DRINK",
+      "label": "DRINK",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:DEMON",
+      "label": "DEMON",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:BREATH",
+      "label": "BREATH",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:INSIDE",
+      "label": "INSIDE",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:BREATHE",
+      "label": "BREATHE",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:BLOOD",
+      "label": "BLOOD",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:TALL",
+      "label": "TALL",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:LIFE",
+      "label": "LIFE",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:LEAD (GUIDE)",
+      "label": "LEAD (GUIDE)",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:DEITY",
+      "label": "DEITY",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:INTENTION",
+      "label": "INTENTION",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:TIP (OF OBJECT)",
+      "label": "TIP (OF OBJECT)",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:SPIRIT",
+      "label": "SPIRIT",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:HIGH",
+      "label": "HIGH",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:LONG",
+      "label": "LONG",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:CUT DOWN",
+      "label": "CUT DOWN",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:SIX",
+      "label": "SIX",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:HUNDRED",
+      "label": "HUNDRED",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:LIGHT (WEIGHT)",
+      "label": "LIGHT (WEIGHT)",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:SWELL",
+      "label": "SWELL",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:BE ALIVE",
+      "label": "BE ALIVE",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:YAM",
+      "label": "YAM",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:ARRIVE",
+      "label": "ARRIVE",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:ABOVE",
+      "label": "ABOVE",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:HIP",
+      "label": "HIP",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:ROTTEN",
+      "label": "ROTTEN",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:THINK (BELIEVE)",
+      "label": "THINK (BELIEVE)",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:PRESS",
+      "label": "PRESS",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:PEN",
+      "label": "PEN",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:WOLF",
+      "label": "WOLF",
+      "node_type": "concept"
+    },
+    {
+      "id": "concept:ANGER",
+      "label": "ANGER",
+      "node_type": "concept"
+    }
+  ],
+  "edges": [
+    {
+      "source": "organ:HEAD",
+      "target": "domain:cognition",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:HEAD",
+      "target": "lang:Vietnamese",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:HEAD",
+      "target": "lang:Mandarin",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:HEAD",
+      "target": "lang:English",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:HEAD",
+      "target": "lang:French",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:HEAD",
+      "target": "lang:Turkish",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:HEAD",
+      "target": "domain:temperament",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:HEAD",
+      "target": "lang:Indonesian",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:HEAD",
+      "target": "domain:social_status",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:HEAD",
+      "target": "concept:TOP",
+      "relation": "clics4_colexifies",
+      "weight": 27.0
+    },
+    {
+      "source": "organ:HEAD",
+      "target": "concept:HAIR (HEAD)",
+      "relation": "clics4_colexifies",
+      "weight": 23.0
+    },
+    {
+      "source": "organ:HEAD",
+      "target": "concept:SKULL",
+      "relation": "clics4_colexifies",
+      "weight": 22.0
+    },
+    {
+      "source": "organ:HEAD",
+      "target": "concept:CHIEFTAIN",
+      "relation": "clics4_colexifies",
+      "weight": 19.0
+    },
+    {
+      "source": "organ:HEAD",
+      "target": "concept:HAIR",
+      "relation": "clics4_colexifies",
+      "weight": 14.0
+    },
+    {
+      "source": "organ:HEAD",
+      "target": "concept:END (OF SPACE)",
+      "relation": "clics4_colexifies",
+      "weight": 12.0
+    },
+    {
+      "source": "organ:HEAD",
+      "target": "organ:BRAIN",
+      "relation": "concepticon_partof",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:HEAD",
+      "target": "concept:TIP (OF OBJECT)",
+      "relation": "clics4_colexifies",
+      "weight": 7.0
+    },
+    {
+      "source": "organ:HEAD",
+      "target": "concept:YAM",
+      "relation": "clics4_colexifies",
+      "weight": 6.0
+    },
+    {
+      "source": "organ:HEAD",
+      "target": "concept:ABOVE",
+      "relation": "clics4_colexifies",
+      "weight": 5.0
+    },
+    {
+      "source": "organ:HEAD",
+      "target": "concept:ROTTEN",
+      "relation": "clics4_colexifies",
+      "weight": 5.0
+    },
+    {
+      "source": "lang:Vietnamese",
+      "target": "organ:HEART",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Vietnamese",
+      "target": "organ:LIVER",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Vietnamese",
+      "target": "organ:STOMACH",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Vietnamese",
+      "target": "organ:BELLY",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Vietnamese",
+      "target": "organ:BRAIN",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Vietnamese",
+      "target": "organ:INTESTINES",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Vietnamese",
+      "target": "organ:GALLBLADDER",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Vietnamese",
+      "target": "organ:LUNG",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Vietnamese",
+      "target": "organ:KIDNEY",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Vietnamese",
+      "target": "organ:SPLEEN",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "domain:cognition",
+      "target": "organ:HEART",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "domain:cognition",
+      "target": "organ:STOMACH",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "domain:cognition",
+      "target": "organ:BRAIN",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Mandarin",
+      "target": "organ:HEART",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Mandarin",
+      "target": "organ:LIVER",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Mandarin",
+      "target": "organ:STOMACH",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Mandarin",
+      "target": "organ:BELLY",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Mandarin",
+      "target": "organ:BRAIN",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Mandarin",
+      "target": "organ:GALLBLADDER",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Mandarin",
+      "target": "organ:LUNG",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Mandarin",
+      "target": "organ:SPLEEN",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Mandarin",
+      "target": "organ:KIDNEY",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Mandarin",
+      "target": "organ:INTESTINES",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:English",
+      "target": "organ:HEART",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:English",
+      "target": "organ:LIVER",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:English",
+      "target": "organ:STOMACH",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:English",
+      "target": "organ:BELLY",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:English",
+      "target": "organ:BRAIN",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:English",
+      "target": "organ:GALLBLADDER",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:English",
+      "target": "organ:SPLEEN",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:English",
+      "target": "organ:INTESTINES",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:English",
+      "target": "organ:LUNG",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:English",
+      "target": "organ:KIDNEY",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:French",
+      "target": "organ:HEART",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:French",
+      "target": "organ:LIVER",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:French",
+      "target": "organ:STOMACH",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:French",
+      "target": "organ:BELLY",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:French",
+      "target": "organ:GALLBLADDER",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:French",
+      "target": "organ:SPLEEN",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:French",
+      "target": "organ:BRAIN",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:French",
+      "target": "organ:INTESTINES",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:French",
+      "target": "organ:LUNG",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:French",
+      "target": "organ:KIDNEY",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Turkish",
+      "target": "organ:HEART",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Turkish",
+      "target": "organ:LIVER",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Turkish",
+      "target": "organ:STOMACH",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Turkish",
+      "target": "organ:BELLY",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Turkish",
+      "target": "organ:BRAIN",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Turkish",
+      "target": "organ:GALLBLADDER",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Turkish",
+      "target": "organ:INTESTINES",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Turkish",
+      "target": "organ:LUNG",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Turkish",
+      "target": "organ:KIDNEY",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Turkish",
+      "target": "organ:SPLEEN",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Indonesian",
+      "target": "organ:HEART",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Indonesian",
+      "target": "organ:LIVER",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Indonesian",
+      "target": "organ:STOMACH",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Indonesian",
+      "target": "organ:BELLY",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Indonesian",
+      "target": "organ:BRAIN",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Indonesian",
+      "target": "organ:INTESTINES",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Indonesian",
+      "target": "organ:GALLBLADDER",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Indonesian",
+      "target": "organ:LUNG",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Indonesian",
+      "target": "organ:KIDNEY",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "lang:Indonesian",
+      "target": "organ:SPLEEN",
+      "relation": "attested_in",
+      "weight": 1.0
+    },
+    {
+      "source": "domain:temperament",
+      "target": "organ:STOMACH",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "domain:temperament",
+      "target": "organ:BELLY",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:HEART",
+      "target": "domain:intention",
+      "relation": "extends_to_cultural",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:HEART",
+      "target": "domain:emotion",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:HEART",
+      "target": "tcm:TCM_01",
+      "relation": "tcm_doctrine_link",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:HEART",
+      "target": "concept:SOUL",
+      "relation": "clics4_colexifies",
+      "weight": 51.0
+    },
+    {
+      "source": "organ:HEART",
+      "target": "concept:NEW",
+      "relation": "clics4_colexifies",
+      "weight": 34.0
+    },
+    {
+      "source": "organ:HEART",
+      "target": "organ:LIVER",
+      "relation": "clics4_colexifies",
+      "weight": 24.0
+    },
+    {
+      "source": "organ:HEART",
+      "target": "concept:MIND",
+      "relation": "clics4_colexifies",
+      "weight": 14.0
+    },
+    {
+      "source": "organ:HEART",
+      "target": "concept:FIREWOOD",
+      "relation": "clics4_colexifies",
+      "weight": 12.0
+    },
+    {
+      "source": "organ:HEART",
+      "target": "organ:STOMACH",
+      "relation": "clics4_colexifies",
+      "weight": 10.0
+    },
+    {
+      "source": "organ:HEART",
+      "target": "organ:CHEST",
+      "relation": "clics4_colexifies",
+      "weight": 8.0
+    },
+    {
+      "source": "organ:HEART",
+      "target": "organ:LUNG",
+      "relation": "clics4_colexifies",
+      "weight": 7.0
+    },
+    {
+      "source": "organ:HEART",
+      "target": "organ:BELLY",
+      "relation": "clics4_colexifies",
+      "weight": 6.0
+    },
+    {
+      "source": "organ:HEART",
+      "target": "concept:BREAST",
+      "relation": "clics4_colexifies",
+      "weight": 5.0
+    },
+    {
+      "source": "domain:intention",
+      "target": "organ:BELLY",
+      "relation": "extends_to_cultural",
+      "weight": 1.0
+    },
+    {
+      "source": "domain:intention",
+      "target": "organ:INTESTINES",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "domain:emotion",
+      "target": "organ:LIVER",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "domain:emotion",
+      "target": "organ:STOMACH",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "domain:emotion",
+      "target": "organ:INTESTINES",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "domain:emotion",
+      "target": "organ:GALLBLADDER",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "domain:emotion",
+      "target": "organ:LUNG",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "domain:emotion",
+      "target": "organ:SPLEEN",
+      "relation": "extends_to_cultural",
+      "weight": 1.0
+    },
+    {
+      "source": "domain:emotion",
+      "target": "organ:BELLY",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:LIVER",
+      "target": "domain:personality",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:LIVER",
+      "target": "domain:social_trust",
+      "relation": "extends_to_cultural",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:LIVER",
+      "target": "tcm:TCM_02",
+      "relation": "tcm_doctrine_link",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:LIVER",
+      "target": "concept:DRY",
+      "relation": "clics4_colexifies",
+      "weight": 26.0
+    },
+    {
+      "source": "organ:LIVER",
+      "target": "concept:TEACH",
+      "relation": "clics4_colexifies",
+      "weight": 11.0
+    },
+    {
+      "source": "organ:LIVER",
+      "target": "concept:BLOOD",
+      "relation": "clics4_colexifies",
+      "weight": 9.0
+    },
+    {
+      "source": "organ:LIVER",
+      "target": "concept:TALL",
+      "relation": "clics4_colexifies",
+      "weight": 9.0
+    },
+    {
+      "source": "organ:LIVER",
+      "target": "concept:LEAD (GUIDE)",
+      "relation": "clics4_colexifies",
+      "weight": 8.0
+    },
+    {
+      "source": "organ:LIVER",
+      "target": "concept:HIGH",
+      "relation": "clics4_colexifies",
+      "weight": 7.0
+    },
+    {
+      "source": "domain:personality",
+      "target": "organ:BELLY",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "domain:personality",
+      "target": "organ:LUNG",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "domain:personality",
+      "target": "organ:SPLEEN",
+      "relation": "extends_to_cultural",
+      "weight": 1.0
+    },
+    {
+      "source": "domain:personality",
+      "target": "organ:KIDNEY",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "domain:personality",
+      "target": "organ:INTESTINES",
+      "relation": "extends_to_cultural",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:STOMACH",
+      "target": "domain:anatomical_only",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:STOMACH",
+      "target": "tcm:TCM_06",
+      "relation": "tcm_doctrine_link",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:STOMACH",
+      "target": "organ:BELLY",
+      "relation": "clics4_colexifies",
+      "weight": 138.0
+    },
+    {
+      "source": "organ:STOMACH",
+      "target": "organ:INTESTINES",
+      "relation": "clics4_colexifies",
+      "weight": 21.0
+    },
+    {
+      "source": "organ:STOMACH",
+      "target": "concept:WOMB",
+      "relation": "clics4_colexifies",
+      "weight": 21.0
+    },
+    {
+      "source": "organ:STOMACH",
+      "target": "concept:EIGHT",
+      "relation": "clics4_colexifies",
+      "weight": 14.0
+    },
+    {
+      "source": "organ:STOMACH",
+      "target": "concept:INSIDE",
+      "relation": "clics4_colexifies",
+      "weight": 10.0
+    },
+    {
+      "source": "organ:BELLY",
+      "target": "domain:social_trust",
+      "relation": "extends_to_cultural",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:BELLY",
+      "target": "organ:INTESTINES",
+      "relation": "clics4_colexifies",
+      "weight": 60.0
+    },
+    {
+      "source": "organ:BELLY",
+      "target": "organ:GUTS",
+      "relation": "clics4_colexifies",
+      "weight": 14.0
+    },
+    {
+      "source": "organ:BELLY",
+      "target": "concept:DRINK",
+      "relation": "clics4_colexifies",
+      "weight": 11.0
+    },
+    {
+      "source": "organ:BELLY",
+      "target": "concept:BREATHE",
+      "relation": "clics4_colexifies",
+      "weight": 10.0
+    },
+    {
+      "source": "organ:BELLY",
+      "target": "concept:CUT DOWN",
+      "relation": "clics4_colexifies",
+      "weight": 7.0
+    },
+    {
+      "source": "organ:BELLY",
+      "target": "concept:SIX",
+      "relation": "clics4_colexifies",
+      "weight": 7.0
+    },
+    {
+      "source": "organ:BELLY",
+      "target": "concept:SWELL",
+      "relation": "clics4_colexifies",
+      "weight": 6.0
+    },
+    {
+      "source": "organ:BELLY",
+      "target": "concept:PEN",
+      "relation": "clics4_colexifies",
+      "weight": 5.0
+    },
+    {
+      "source": "organ:BRAIN",
+      "target": "concept:MIND",
+      "relation": "clics4_colexifies",
+      "weight": 21.0
+    },
+    {
+      "source": "organ:INTESTINES",
+      "target": "tcm:TCM_08",
+      "relation": "tcm_doctrine_link",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:INTESTINES",
+      "target": "tcm:TCM_09",
+      "relation": "tcm_doctrine_link",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:INTESTINES",
+      "target": "concept:SAUSAGE",
+      "relation": "clics4_colexifies",
+      "weight": 15.0
+    },
+    {
+      "source": "organ:INTESTINES",
+      "target": "concept:FAECES (EXCREMENT)",
+      "relation": "clics4_colexifies",
+      "weight": 11.0
+    },
+    {
+      "source": "organ:INTESTINES",
+      "target": "concept:LONG",
+      "relation": "clics4_colexifies",
+      "weight": 7.0
+    },
+    {
+      "source": "organ:GALLBLADDER",
+      "target": "domain:sense_perception",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:GALLBLADDER",
+      "target": "tcm:TCM_07",
+      "relation": "tcm_doctrine_link",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:LUNG",
+      "target": "domain:speech_intensity",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:LUNG",
+      "target": "domain:anatomical_control",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:LUNG",
+      "target": "tcm:TCM_04",
+      "relation": "tcm_doctrine_link",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:LUNG",
+      "target": "concept:THIRSTY",
+      "relation": "clics4_colexifies",
+      "weight": 12.0
+    },
+    {
+      "source": "organ:LUNG",
+      "target": "concept:LIGHT (WEIGHT)",
+      "relation": "clics4_colexifies",
+      "weight": 6.0
+    },
+    {
+      "source": "organ:LUNG",
+      "target": "concept:ARRIVE",
+      "relation": "clics4_colexifies",
+      "weight": 6.0
+    },
+    {
+      "source": "organ:LUNG",
+      "target": "concept:PRESS",
+      "relation": "clics4_colexifies",
+      "weight": 5.0
+    },
+    {
+      "source": "organ:KIDNEY",
+      "target": "domain:anatomical_control",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:KIDNEY",
+      "target": "domain:medical_vitality",
+      "relation": "extends_to_medical",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:KIDNEY",
+      "target": "domain:strength_resilience",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:KIDNEY",
+      "target": "tcm:TCM_05",
+      "relation": "tcm_doctrine_link",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:KIDNEY",
+      "target": "concept:HIP",
+      "relation": "clics4_colexifies",
+      "weight": 5.0
+    },
+    {
+      "source": "domain:anatomical_control",
+      "target": "organ:SPLEEN",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:SPLEEN",
+      "target": "domain:somatic_fatigue",
+      "relation": "extends_to_linguistic",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:SPLEEN",
+      "target": "tcm:TCM_03",
+      "relation": "tcm_doctrine_link",
+      "weight": 1.0
+    },
+    {
+      "source": "organ:SPLEEN",
+      "target": "concept:WOLF",
+      "relation": "clics4_colexifies",
+      "weight": 2.0
+    },
+    {
+      "source": "organ:SPLEEN",
+      "target": "concept:ANGER",
+      "relation": "clics4_colexifies",
+      "weight": 2.0
+    },
+    {
+      "source": "organ:CHEST",
+      "target": "concept:BREAST",
+      "relation": "clics4_colexifies",
+      "weight": 66.0
+    },
+    {
+      "source": "concept:SOUL",
+      "target": "concept:GHOST",
+      "relation": "clics4_colexifies",
+      "weight": 60.0
+    },
+    {
+      "source": "concept:SOUL",
+      "target": "concept:SHADE",
+      "relation": "clics4_colexifies",
+      "weight": 21.0
+    },
+    {
+      "source": "concept:SOUL",
+      "target": "concept:MIND",
+      "relation": "clics4_colexifies",
+      "weight": 19.0
+    },
+    {
+      "source": "concept:SOUL",
+      "target": "concept:DEMON",
+      "relation": "clics4_colexifies",
+      "weight": 10.0
+    },
+    {
+      "source": "concept:SOUL",
+      "target": "concept:BREATH",
+      "relation": "clics4_colexifies",
+      "weight": 10.0
+    },
+    {
+      "source": "concept:SOUL",
+      "target": "concept:LIFE",
+      "relation": "clics4_colexifies",
+      "weight": 8.0
+    },
+    {
+      "source": "concept:SOUL",
+      "target": "concept:DEITY",
+      "relation": "clics4_colexifies",
+      "weight": 8.0
+    },
+    {
+      "source": "concept:SOUL",
+      "target": "concept:BREATHE",
+      "relation": "clics4_colexifies",
+      "weight": 7.0
+    },
+    {
+      "source": "concept:SOUL",
+      "target": "concept:HUNDRED",
+      "relation": "clics4_colexifies",
+      "weight": 7.0
+    },
+    {
+      "source": "concept:SOUL",
+      "target": "concept:BE ALIVE",
+      "relation": "clics4_colexifies",
+      "weight": 6.0
+    },
+    {
+      "source": "concept:MIND",
+      "target": "concept:IDEA",
+      "relation": "clics4_colexifies",
+      "weight": 30.0
+    },
+    {
+      "source": "concept:MIND",
+      "target": "concept:THINK (REFLECT)",
+      "relation": "clics4_colexifies",
+      "weight": 14.0
+    },
+    {
+      "source": "concept:MIND",
+      "target": "concept:INTENTION",
+      "relation": "clics4_colexifies",
+      "weight": 7.0
+    },
+    {
+      "source": "concept:MIND",
+      "target": "concept:SPIRIT",
+      "relation": "clics4_colexifies",
+      "weight": 7.0
+    },
+    {
+      "source": "concept:MIND",
+      "target": "concept:THINK (BELIEVE)",
+      "relation": "clics4_colexifies",
+      "weight": 5.0
+    },
+    {
+      "source": "organ:GUTS",
+      "target": "concept:FAECES (EXCREMENT)",
+      "relation": "clics4_colexifies",
+      "weight": 11.0
+    }
+  ],
+  "summary": {
+    "num_nodes": 97,
+    "num_edges": 179,
+    "louvain_communities": 9,
+    "louvain_modularity_Q": 0.6645,
+    "top_betweenness": [
+      {
+        "id": "organ:HEART",
+        "label": "HEART",
+        "betweenness": 0.3126,
+        "degree": 20
+      },
+      {
+        "id": "organ:HEAD",
+        "label": "HEAD",
+        "betweenness": 0.2166,
+        "degree": 20
+      },
+      {
+        "id": "organ:BELLY",
+        "label": "BELLY",
+        "betweenness": 0.1615,
+        "degree": 21
+      },
+      {
+        "id": "concept:SOUL",
+        "label": "SOUL",
+        "betweenness": 0.1594,
+        "degree": 11
+      },
+      {
+        "id": "organ:LIVER",
+        "label": "LIVER",
+        "betweenness": 0.1479,
+        "degree": 17
+      },
+      {
+        "id": "organ:LUNG",
+        "label": "LUNG",
+        "betweenness": 0.1316,
+        "degree": 16
+      },
+      {
+        "id": "organ:STOMACH",
+        "label": "STOMACH",
+        "betweenness": 0.1118,
+        "degree": 17
+      },
+      {
+        "id": "concept:MIND",
+        "label": "MIND",
+        "betweenness": 0.1049,
+        "degree": 8
+      },
+      {
+        "id": "organ:INTESTINES",
+        "label": "INTESTINES",
+        "betweenness": 0.1035,
+        "degree": 16
+      },
+      {
+        "id": "organ:SPLEEN",
+        "label": "SPLEEN",
+        "betweenness": 0.0861,
+        "degree": 13
+      },
+      {
+        "id": "organ:KIDNEY",
+        "label": "KIDNEY",
+        "betweenness": 0.0849,
+        "degree": 12
+      },
+      {
+        "id": "lang:Vietnamese",
+        "label": "Vietnamese",
+        "betweenness": 0.0691,
+        "degree": 11
+      },
+      {
+        "id": "lang:Mandarin",
+        "label": "Mandarin",
+        "betweenness": 0.0691,
+        "degree": 11
+      },
+      {
+        "id": "lang:English",
+        "label": "English",
+        "betweenness": 0.0691,
+        "degree": 11
+      },
+      {
+        "id": "lang:French",
+        "label": "French",
+        "betweenness": 0.0691,
+        "degree": 11
+      }
+    ]
+  }
+}

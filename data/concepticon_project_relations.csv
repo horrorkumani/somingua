@@ -1,0 +1,265 @@
+Source_ID,Source_Gloss,Source_Field,Relation,Target_ID,Target_Gloss,Target_Field,Both_In_Project_Scope
+1346,THROAT,The body,partof,802,ADAM'S APPLE,The body,yes
+1673,ARM,The body,partof,1886,ARMPIT,The body,yes
+1256,HEAD,The body,partof,523,BACK OF HEAD,The body,yes
+1560,FACE,The body,partof,73,BEAK,The body,yes
+1560,FACE,The body,partof,678,BEARD,The body,yes
+525,BLOOD VESSEL,The body,instanceof,1925,ARTERY,The body,yes
+525,BLOOD VESSEL,The body,instanceof,1924,VEIN,The body,yes
+1256,HEAD,The body,partof,1583,BRAIN,The body,yes
+1592,CHEST,The body,partof,1402,BREAST,The body,yes
+1402,BREAST,The body,partof,2810,BREASTBONE,The body,yes
+1560,FACE,The body,partof,1730,CHEEK,The body,yes
+1560,FACE,The body,partof,1510,CHIN,The body,yes
+1837,VULVA,The body,partof,3257,CLITORIS,The body,yes
+1256,HEAD,The body,partof,1247,EAR,The body,yes
+1247,EAR,The body,partof,18,EARLOBE,The body,yes
+1673,ARM,The body,partof,981,ELBOW,The body,yes
+1560,FACE,The body,partof,1248,EYE,The body,yes
+1248,EYE,The body,partof,3807,EYEBALL,The body,yes
+1560,FACE,The body,partof,1173,EYEBROW,The body,yes
+1248,EYE,The body,partof,1540,EYELASH,The body,yes
+1248,EYE,The body,partof,17,EYELID,The body,yes
+1277,HAND,The body,partof,1303,FINGER,The body,yes
+1303,FINGER,The body,partof,1258,FINGERNAIL,The body,yes
+1303,FINGER,The body,partof,2773,FINGERTIP,The body,yes
+1303,FINGER,The body,instanceof,577,FOREFINGER,The body,yes
+1560,FACE,The body,partof,123,FOREHEAD,The body,yes
+674,MOUTH,The body,partof,139,GUMS,The body,yes
+1256,HEAD,The body,partof,1040,HAIR,The body,yes
+1277,HAND,The body,instanceof,2182,LEFT HAND,The body,yes
+1277,HAND,The body,instanceof,2183,RIGHT HAND,The body,yes
+1301,FOOT,The body,partof,980,HEEL,The body,yes
+1745,HIP,The body,partof,2820,HIP BONE,The body,yes
+1256,HEAD,The body,partof,1393,HORN (ANATOMY),The body,yes
+1291,BACK,The body,partof,534,HUMP,The body,yes
+1301,FOOT,The body,partof,3736,INSTEP,The body,yes
+674,MOUTH,The body,partof,798,JAW,The body,yes
+1297,LEG,The body,partof,1371,KNEE,The body,yes
+1277,HAND,The body,partof,2824,KNUCKLE,The body,yes
+1297,LEG,The body,partof,3263,LAP,The body,yes
+1346,THROAT,The body,partof,3714,LARYNX,The body,yes
+674,MOUTH,The body,partof,478,LIP,The body,yes
+1303,FINGER,The body,instanceof,2774,LITTLE FINGER,The body,yes
+1673,ARM,The body,partof,446,LOWER ARM,The body,yes
+1291,BACK,The body,partof,3613,LOWER BACK,The body,yes
+1303,FINGER,The body,instanceof,3387,MIDDLE FINGER,The body,yes
+1560,FACE,The body,partof,1165,MOUSTACHE,The body,yes
+1560,FACE,The body,partof,674,MOUTH,The body,yes
+1251,BELLY,The body,partof,1838,NAVEL,The body,yes
+1592,CHEST,The body,partof,796,NIPPLE,The body,yes
+1560,FACE,The body,partof,1221,NOSE,The body,yes
+1221,NOSE,The body,partof,1178,NOSTRIL,The body,yes
+674,MOUTH,The body,partof,2674,ORAL CAVITY,The body,yes
+804,WOMB,The body,partof,3716,OVARY,The body,yes
+674,MOUTH,The body,partof,540,PALATE,The body,yes
+1277,HAND,The body,partof,1183,PALM OF HAND,The body,yes
+1248,EYE,The body,partof,1658,PUPIL,The body,yes
+198,GENITALIA,The body,instanceof,2834,SCROTUM,The body,yes
+198,GENITALIA,The body,instanceof,1837,VULVA,The body,yes
+198,GENITALIA,The body,instanceof,1222,PENIS,The body,yes
+447,LOWER LEG,The body,partof,186,SHIN,The body,yes
+1482,SHOULDER,The body,partof,172,SHOULDERBLADE,The body,yes
+763,SKIN,The body,instanceof,2613,SKIN (HUMAN),The body,yes
+1256,HEAD,The body,partof,1605,SKULL,The body,yes
+1301,FOOT,The body,partof,2666,SOLE (FOOT),The body,yes
+1256,HEAD,The body,partof,1604,TEMPLES,The body,yes
+2834,SCROTUM,The body,partof,797,TESTICLES,The body,yes
+1303,FINGER,The body,instanceof,1781,THUMB,The body,yes
+1205,TONGUE,The body,partof,443,TIP (OF TONGUE),The body,yes
+1301,FOOT,The body,partof,1389,TOE,The body,yes
+1389,TOE,The body,partof,2662,TOENAIL,The body,yes
+674,MOUTH,The body,partof,1205,TONGUE,The body,yes
+674,MOUTH,The body,partof,1380,TOOTH,The body,yes
+1673,ARM,The body,partof,431,UPPER ARM,The body,yes
+674,MOUTH,The body,partof,2293,UVULA,The body,yes
+763,SKIN,The body,instanceof,2614,SKIN (ANIMAL),Animals,no
+674,MOUTH,The body,partof,3280,TUSK,Animals,no
+1560,FACE,The body,partof,2200,SNOUT,Animals,no
+1256,HEAD,The body,partof,1560,FACE,The body,yes
+822,HOW MANY,Cognition,narrower,3450,HOW MANY PIECES,Cognition,yes
+822,HOW MANY,Cognition,narrower,531,HOW MUCH,Cognition,yes
+1242,FEW,Quantity,narrower,3451,FEW PIECES,Cognition,no
+1198,MANY,Quantity,narrower,3453,MANY PIECES,Cognition,no
+1198,MANY,Quantity,narrower,3452,MUCH,Cognition,no
+911,TEMPLE,Religion and belief,instanceof,1349,CHURCH,Religion and belief,yes
+911,TEMPLE,Religion and belief,instanceof,1603,MOSQUE,Religion and belief,yes
+189,HAIR (BODY),The body,instanceof,36,PUBIC HAIR,The body,yes
+1586,SMELL (PERCEIVE),Sense perception,instanceof,375,SNIFF,Sense perception,yes
+51,SORE,The body,instanceof,1109,WOUND,The body,yes
+1380,TOOTH,The body,instanceof,1049,MOLAR TOOTH,The body,yes
+1380,TOOTH,The body,instanceof,442,FRONT TOOTH (INCISOR),The body,yes
+1040,HAIR,The body,instanceof,189,HAIR (BODY),The body,yes
+1409,SEE,Sense perception,instanceof,1819,LOOK,Sense perception,yes
+763,SKIN,The body,narrower,2614,SKIN (ANIMAL),Animals,no
+763,SKIN,The body,narrower,2613,SKIN (HUMAN),The body,yes
+40,ENVY,Emotions and values,instanceof,2016,JEALOUSY,Emotions and values,yes
+504,LEARN,Cognition,instanceof,1929,STUDY,Cognition,yes
+2138,LEGENDARY CREATURE,Religion and belief,instanceof,3206,ELF OR FAIRY,Religion and belief,yes
+1101,SUFFER,The body,instanceof,2561,HURT (SENSE PAIN),Sense perception,yes
+2138,LEGENDARY CREATURE,Religion and belief,instanceof,1037,ELF,Religion and belief,yes
+2138,LEGENDARY CREATURE,Religion and belief,instanceof,2038,DRAGON,Animals,no
+1040,HAIR,The body,instanceof,2648,HAIR (HEAD),The body,yes
+1224,LIVER,The body,instanceof,2778,PIG LIVER,The body,yes
+1205,TONGUE,The body,instanceof,2777,PIG TONGUE,The body,yes
+1945,IDOL,Religion and belief,instanceof,3205,GRAVEN IMAGE,Religion and belief,yes
+2124,SMELL,Sense perception,narrower,1586,SMELL (PERCEIVE),Sense perception,yes
+2147,WHO OR WHAT,Cognition,narrower,1236,WHAT,Cognition,yes
+2147,WHO OR WHAT,Cognition,narrower,1235,WHO,Cognition,yes
+2615,FLESH OR MEAT,The body,narrower,2259,FLESH,The body,yes
+1402,BREAST,The body,producedby,635,MILK,Food and drink,no
+2129,BREAST OR MILK,The body,narrower,635,MILK,Food and drink,no
+2103,PAINFUL OR SICK,Emotions and values,narrower,1129,PAINFUL,Sense perception,yes
+2096,ANIMAL OR MEAT,Food and drink,narrower,2615,FLESH OR MEAT,The body,no
+2615,FLESH OR MEAT,The body,narrower,634,MEAT,Food and drink,no
+2124,SMELL,Sense perception,narrower,1587,SMELL (STINK),Sense perception,yes
+1826,ANGRY,Emotions and values,resultsin,2215,BECOME ANGRY,Emotions and values,yes
+1906,SOUR,Sense perception,resultsin,2229,BECOME SOUR,Food and drink,no
+2279,NO OR NOT,Cognition,narrower,1269,NO,Cognition,yes
+2117,DESIRE,Emotions and values,narrower,923,LOVE,Emotions and values,yes
+2117,DESIRE,Emotions and values,narrower,1784,WANT,Emotions and values,yes
+2381,FEATHER OR FUR OR HAIR,The body,narrower,1201,FEATHER,The body,yes
+2450,FOOT OR WALK,The body,narrower,1443,WALK,Motion,no
+2107,HAIR OR FOREHEAD,The body,narrower,123,FOREHEAD,The body,yes
+2114,BELLY OR STOMACH,The body,narrower,1251,BELLY,The body,yes
+1657,TRUE,Emotions and values,similar,1725,CORRECT (RIGHT),Emotions and values,yes
+2128,CLAW OR NAIL,The body,narrower,72,CLAW,Animals,no
+2109,FEAR OR FRIGHTEN,Emotions and values,narrower,1419,FEAR (BE AFRAID),Emotions and values,yes
+244,LEFT,Spatial relations,similar,2182,LEFT HAND,The body,no
+2381,FEATHER OR FUR OR HAIR,The body,narrower,1040,HAIR,The body,yes
+2107,HAIR OR FOREHEAD,The body,narrower,1040,HAIR,The body,yes
+1495,HAPPY,Emotions and values,resultsin,2192,REJOICE,Emotions and values,yes
+2382,BLUE OR GREEN,Sense perception,narrower,837,BLUE,Sense perception,yes
+2300,GREEN OR UNRIPE,Sense perception,narrower,1425,GREEN,Sense perception,yes
+2382,BLUE OR GREEN,Sense perception,narrower,1425,GREEN,Sense perception,yes
+2137,MAGICIAN,Religion and belief,narrower,824,WITCH,Religion and belief,yes
+2381,FEATHER OR FUR OR HAIR,The body,narrower,580,FUR,The body,yes
+2101,BE DEAD OR DIE,Time,narrower,1625,DEAD,The body,no
+2101,BE DEAD OR DIE,Time,narrower,1494,DIE,The body,no
+126,SWEAT (PERSPIRE),The body,producedby,125,SWEAT (SUBSTANCE),The body,yes
+2458,PERSPIRE OR SWEAT,The body,narrower,126,SWEAT (PERSPIRE),The body,yes
+2120,FINGER OR TOE,The body,narrower,1389,TOE,The body,yes
+2269,BREATH OR LIFE,Basic actions and technology,narrower,870,BREATH,The body,no
+2103,PAINFUL OR SICK,Emotions and values,narrower,1847,SICK,The body,yes
+2129,BREAST OR MILK,The body,narrower,1402,BREAST,The body,yes
+2127,BARK OR SKIN,The body,narrower,763,SKIN,The body,yes
+447,LOWER LEG,The body,partof,498,CALF OF LEG,The body,yes
+2098,FOOT OR LEG,The body,narrower,1297,LEG,The body,yes
+2098,FOOT OR LEG,The body,narrower,1301,FOOT,The body,yes
+2450,FOOT OR WALK,The body,narrower,2098,FOOT OR LEG,The body,yes
+2455,DREAMING OR DREAM,The body,narrower,2374,DREAM,The body,yes
+2455,DREAMING OR DREAM,The body,narrower,1920,DREAM (SOMETHING),The body,yes
+323,FAT (ORGANIC SUBSTANCE),The body,narrower,2095,FAT (FOR NOURISHMENT),Food and drink,no
+2269,BREATH OR LIFE,Basic actions and technology,narrower,210,LIFE,The body,no
+2272,HOT OR WARM,Sense perception,narrower,1286,HOT,Sense perception,yes
+2121,ARM OR HAND,The body,narrower,1277,HAND,The body,yes
+2271,THINK,Cognition,narrower,1415,THINK (REFLECT),Cognition,yes
+1019,RIGHT,Spatial relations,similar,2183,RIGHT HAND,The body,no
+525,BLOOD VESSEL,The body,narrower,1925,ARTERY,The body,yes
+28,MOISTEN,Basic actions and technology,producedby,1726,WET,Sense perception,no
+1920,DREAM (SOMETHING),The body,producedby,2374,DREAM,The body,yes
+2279,NO OR NOT,Cognition,narrower,1240,NOT,Miscellaneous function words,no
+2268,POTION,Food and drink,narrower,1372,MEDICINE,The body,no
+2300,GREEN OR UNRIPE,Sense perception,narrower,1958,UNRIPE,Agriculture and vegetation,no
+2128,CLAW OR NAIL,The body,narrower,1896,FINGERNAIL OR TOENAIL,The body,yes
+1297,LEG,The body,partof,447,LOWER LEG,The body,yes
+2114,BELLY OR STOMACH,The body,narrower,819,STOMACH,The body,yes
+2551,ORGANIC FAT OR OIL,Food and drink,narrower,323,FAT (ORGANIC SUBSTANCE),The body,no
+1287,COLD,Sense perception,narrower,2483,COLD (OF WEATHER),Sense perception,yes
+1333,NECK,The body,partof,1346,THROAT,The body,yes
+1811,SOUND OR NOISE,Sense perception,narrower,1182,NOISE,Sense perception,yes
+2121,ARM OR HAND,The body,narrower,1673,ARM,The body,yes
+2116,REST OR SLEEP,Basic actions and technology,narrower,1585,SLEEP,The body,no
+2436,GUTS OR HEART,The body,narrower,1223,HEART,The body,yes
+1232,WARM,Sense perception,narrower,2110,WARM (OF WEATHER),The physical world,no
+2272,HOT OR WARM,Sense perception,narrower,1232,WARM,Sense perception,yes
+2271,THINK,Cognition,narrower,1513,THINK (BELIEVE),Cognition,yes
+1297,LEG,The body,partof,471,UPPER LEG (THIGH),The body,yes
+2137,MAGICIAN,Religion and belief,narrower,823,SORCERER,Religion and belief,yes
+1334,GUTS,The body,instanceof,1991,INTESTINES,The body,yes
+2436,GUTS OR HEART,The body,narrower,1334,GUTS,The body,yes
+2126,EAR OR HEAR,The body,narrower,1408,HEAR,Sense perception,yes
+2126,EAR OR HEAR,The body,narrower,1247,EAR,The body,yes
+2120,FINGER OR TOE,The body,narrower,1303,FINGER,The body,yes
+1333,NECK,The body,partof,1347,NAPE (OF NECK),The body,yes
+2127,BARK OR SKIN,The body,narrower,1204,BARK,Agriculture and vegetation,no
+525,BLOOD VESSEL,The body,narrower,1924,VEIN,The body,yes
+2458,PERSPIRE OR SWEAT,The body,narrower,125,SWEAT (SUBSTANCE),The body,yes
+2633,BLACK OR DARK,Sense perception,narrower,163,BLACK,Sense perception,yes
+2633,BLACK OR DARK,Sense perception,narrower,706,DARK,Sense perception,yes
+1896,FINGERNAIL OR TOENAIL,The body,narrower,2662,TOENAIL,The body,yes
+1896,FINGERNAIL OR TOENAIL,The body,narrower,1258,FINGERNAIL,The body,yes
+2678,HAIR OR FUR,The body,narrower,580,FUR,The body,yes
+2678,HAIR OR FUR,The body,narrower,1040,HAIR,The body,yes
+2381,FEATHER OR FUR OR HAIR,The body,narrower,2678,HAIR OR FUR,The body,yes
+51,SORE,The body,instanceof,3171,RINGWORM,The body,yes
+51,SORE,The body,instanceof,3172,SCABIES,The body,yes
+51,SORE,The body,instanceof,3173,TINEA,The body,yes
+138,BATHE,The body,transitiveof,3170,BATHE (SOMEONE),The body,yes
+1602,WAKE UP,The body,transitiveof,3174,WAKE UP (SOMEONE),The body,yes
+3171,RINGWORM,The body,similar,3173,TINEA,The body,yes
+2678,HAIR OR FUR,The body,narrower,189,HAIR (BODY),The body,yes
+3183,BREATH OR BREATHE,The body,narrower,1407,BREATHE,The body,yes
+3183,BREATH OR BREATHE,The body,narrower,870,BREATH,The body,yes
+3184,BE ALIVE OR LIFE,The body,narrower,1422,BE ALIVE,The body,yes
+3184,BE ALIVE OR LIFE,The body,narrower,210,LIFE,The body,yes
+3185,BE DEAD OR DIE OR KILL,The body,narrower,2101,BE DEAD OR DIE,Time,no
+3185,BE DEAD OR DIE OR KILL,The body,narrower,1494,DIE,The body,yes
+3185,BE DEAD OR DIE OR KILL,The body,narrower,1625,DEAD,The body,yes
+3185,BE DEAD OR DIE OR KILL,The body,narrower,1417,KILL,The body,yes
+3186,BE DEAD OR DEATH OR DIE,The body,narrower,2101,BE DEAD OR DIE,Time,no
+3186,BE DEAD OR DEATH OR DIE,The body,narrower,1494,DIE,The body,yes
+3186,BE DEAD OR DEATH OR DIE,The body,narrower,1625,DEAD,The body,yes
+3186,BE DEAD OR DEATH OR DIE,The body,narrower,910,DEATH,The body,yes
+3187,DROWNED,The body,resultsin,1904,DROWN,The body,yes
+3188,MIGHTY OR POWERFUL OR STRONG,Emotions and values,narrower,785,STRONG,The body,yes
+3188,MIGHTY OR POWERFUL OR STRONG,Emotions and values,narrower,3001,POWERFUL,Basic actions and technology,no
+1494,DIE,The body,narrower,2865,DIE (FROM ACCIDENT),Basic actions and technology,no
+3195,DAMAGE OR INJURE,Possession,narrower,44,INJURE,The body,no
+3206,ELF OR FAIRY,Religion and belief,narrower,1138,FAIRY,Religion and belief,yes
+3206,ELF OR FAIRY,Religion and belief,narrower,1037,ELF,Religion and belief,yes
+1092,HOPE,Emotions and values,narrower,3211,HOPE (FAITH),Emotions and values,yes
+1092,HOPE,Emotions and values,narrower,3212,HOPE (SOMETHING),Emotions and values,yes
+3231,DEITY,Religion and belief,narrower,1944,GOD,Religion and belief,yes
+580,FUR,The body,narrower,3232,PELT,Clothing and grooming,no
+583,KIND OR POLITE,Emotions and values,narrower,3299,KIND,Emotions and values,yes
+583,KIND OR POLITE,Emotions and values,narrower,3300,POLITE,Emotions and values,yes
+3332,PRIEST OR SHAMAN,Religion and belief,narrower,852,PRIEST,Religion and belief,yes
+3332,PRIEST OR SHAMAN,Religion and belief,narrower,394,SHAMAN (FOLK HEALER),Religion and belief,yes
+1291,BACK,The body,partof,445,UPPER BACK,The body,yes
+682,SIDE,Spatial relations,narrower,3344,SIDE (BODY),The body,no
+2109,FEAR OR FRIGHTEN,Emotions and values,narrower,252,FRIGHTEN,Sense perception,yes
+1918,MANE,The body,instanceof,3546,HORSE MANE,Animals,no
+3626,KNOW,Cognition,narrower,1410,KNOW (SOMETHING),Cognition,yes
+3626,KNOW,Cognition,narrower,2248,KNOW (SOMEBODY),Cognition,yes
+3620,SLEEPY,The body,narrower,1757,TIRED,The body,yes
+3764,BAD OR EVIL,Emotions and values,narrower,1292,BAD,Emotions and values,yes
+3764,BAD OR EVIL,Emotions and values,narrower,45,EVIL,Emotions and values,yes
+3805,SHY OR ASHAMED,Emotions and values,narrower,487,SHY,Emotions and values,yes
+3805,SHY OR ASHAMED,Emotions and values,narrower,1894,ASHAMED,Emotions and values,yes
+1123,PREGNANT,The body,narrower,3827,PREGNANT (OF ANIMALS),Animals,no
+3856,ITCH OR ITCHY OR ITCHING,The body,narrower,148,ITCH,The body,yes
+3856,ITCH OR ITCHY OR ITCHING,The body,narrower,149,ITCHY,Sense perception,yes
+3856,ITCH OR ITCHY OR ITCHING,The body,narrower,3855,ITCH (CAUSE ITCHING OR FEEL ITCHY),The body,yes
+635,MILK,Food and drink,narrower,3912,BREAST MILK,The body,no
+1427,BEAUTIFUL,Emotions and values,instanceof,4051,BEAUTY,Emotions and values,yes
+3814,HANDSOME,Emotions and values,instanceof,4051,BEAUTY,Emotions and values,yes
+1548,UGLY,Emotions and values,antonymof,4051,BEAUTY,Emotions and values,yes
+3963,SCENERY,The physical world,instanceof,4051,BEAUTY,Emotions and values,no
+4052,INDIFFERENT,Emotions and values,antonymof,2758,CAREFUL,Basic actions and technology,no
+4052,INDIFFERENT,Emotions and values,antonymof,253,CARE FOR,Social and political relations,no
+4052,INDIFFERENT,Emotions and values,antonymof,3847,INTEREST (FEELING),Emotions and values,yes
+4053,MODEST,Emotions and values,similar,487,SHY,Emotions and values,yes
+1688,FATE,Religion and belief,resultsin,4053,MODEST,Emotions and values,yes
+4053,MODEST,Emotions and values,antonymof,174,PROUD,Emotions and values,yes
+4053,MODEST,Emotions and values,antonymof,101,BOAST,Speech and language,no
+4054,MELODY,The physical world,narrower,2995,TONE (MUSIC),Sense perception,no
+4056,CHAOS,Emotions and values,antonymof,1128,ORDER,Basic actions and technology,no
+4056,CHAOS,Emotions and values,antonymof,1998,COMMAND,Social and political relations,no
+1083,MESS,The physical world,instanceof,4056,CHAOS,Emotions and values,no
+4056,CHAOS,Emotions and values,resultsin,3853,CONFUSION,Emotions and values,yes
+4056,CHAOS,Emotions and values,resultsin,781,FEAR (FRIGHT),Emotions and values,yes
+4058,ACCIDENT,Basic actions and technology,similar,1293,MISTAKE,Emotions and values,no
+4060,PASSION,Emotions and values,instanceof,923,LOVE,Emotions and values,yes
+4069,HUMBLE,Emotions and values,similar,4053,MODEST,Emotions and values,yes
+4181,NEED OR NECESSITY,Cognition,narrower,643,NEED (NOUN),Cognition,yes

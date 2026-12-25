@@ -1,0 +1,502 @@
+[
+  {
+    "term": "心",
+    "body_concept": "HEART",
+    "is_tcm_marked_in_moedict": true,
+    "definition_count": 10,
+    "primary_definition": "內臟之一。參見「心臟」條。",
+    "classical_quote_count": 10,
+    "sample_classical_quote": "《孟子．告子上》：「心之官則思。」",
+    "source_url": "https://www.moedict.tw/%E5%BF%83"
+  },
+  {
+    "term": "肝",
+    "body_concept": "LIVER",
+    "is_tcm_marked_in_moedict": true,
+    "definition_count": 1,
+    "primary_definition": "高等動物的消化器官之一。參見「肝臟」條。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E8%82%9D"
+  },
+  {
+    "term": "胃",
+    "body_concept": "STOMACH",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 2,
+    "primary_definition": "動物的消化器官之一。形狀像口袋，上端與食道相連，下端與十二指腸相連。能分泌胃液，消化食物。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E8%83%83"
+  },
+  {
+    "term": "肚",
+    "body_concept": "BELLY",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 2,
+    "primary_definition": "腹部。",
+    "classical_quote_count": 3,
+    "sample_classical_quote": "《玉篇．肉部》：「肚，腹肚。」",
+    "source_url": "https://www.moedict.tw/%E8%82%9A"
+  },
+  {
+    "term": "腹",
+    "body_concept": "BELLY",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 7,
+    "primary_definition": "厚。",
+    "classical_quote_count": 5,
+    "sample_classical_quote": "《說文解字．肉部》：「腹，厚也。」",
+    "source_url": "https://www.moedict.tw/%E8%85%B9"
+  },
+  {
+    "term": "頭",
+    "body_concept": "HEAD",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 13,
+    "primary_definition": "人或動物脖子以上的部分。",
+    "classical_quote_count": 2,
+    "sample_classical_quote": "唐．韓愈〈論淮西事宜狀〉：「或被分割隊伍，隸屬諸頭。」",
+    "source_url": "https://www.moedict.tw/%E9%A0%AD"
+  },
+  {
+    "term": "腦",
+    "body_concept": "BRAIN",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 4,
+    "primary_definition": "頭髓，為高等動物神經系統的主要部分，掌管知覺、運動、思維、判斷、記憶等的器官。",
+    "classical_quote_count": 3,
+    "sample_classical_quote": "《淮南子．俶真》：「雲臺之高，墮者折脊碎腦。」",
+    "source_url": "https://www.moedict.tw/%E8%85%A6"
+  },
+  {
+    "term": "肺",
+    "body_concept": "LUNG",
+    "is_tcm_marked_in_moedict": true,
+    "definition_count": 2,
+    "primary_definition": "位於動物胸腔左右兩側負責氣體交換（吸入氧並供應至血液中及排出二氧化碳）的器官。由於人類心臟占據胸腔左側的部分空間，因此左肺較小，分為上、下二葉；右肺則較大，分為上、中、下三葉。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E8%82%BA"
+  },
+  {
+    "term": "腎",
+    "body_concept": "KIDNEY",
+    "is_tcm_marked_in_moedict": true,
+    "definition_count": 1,
+    "primary_definition": "人體的內臟之一。位於腰部，在腰椎的兩側，呈蠶豆狀，左右共二枚，左高右低；有過濾血液中的廢料為尿液的功能，是人體中主要的排泄器官之一。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E8%85%8E"
+  },
+  {
+    "term": "膽",
+    "body_concept": "GALLBLADDER",
+    "is_tcm_marked_in_moedict": true,
+    "definition_count": 3,
+    "primary_definition": "內臟器官之一。近肝臟右半葉，所儲膽汁，黃綠色、味苦，助消化。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E8%86%BD"
+  },
+  {
+    "term": "肝火",
+    "body_concept": "LIVER",
+    "is_tcm_marked_in_moedict": true,
+    "definition_count": 2,
+    "primary_definition": "中醫上指肝氣鬱結，化火上逆，所呈現的症狀。有頭痛暈眩、眼紅、面赤、口苦易躁等徵狀。",
+    "classical_quote_count": 1,
+    "sample_classical_quote": "《紅樓夢》第二九回：「若是別人跟前，斷不能動這肝火。」",
+    "source_url": "https://www.moedict.tw/%E8%82%9D%E7%81%AB"
+  },
+  {
+    "term": "肝腸寸斷",
+    "body_concept": "LIVER",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 2,
+    "primary_definition": "比喻悲傷到了極點。",
+    "classical_quote_count": 2,
+    "sample_classical_quote": "《鏡花緣》第三四回：「萬種淒涼，肝腸寸斷。」",
+    "source_url": "https://www.moedict.tw/%E8%82%9D%E8%85%B8%E5%AF%B8%E6%96%B7"
+  },
+  {
+    "term": "心甘情願",
+    "body_concept": "HEART",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "自己願意，沒有半點勉強。如：「求求你救救我兒子！只要你救得了他，就是替你做牛做馬我也心甘情願。」也作「甘心情願」、「心服情願」。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E5%BF%83%E7%94%98%E6%83%85%E9%A1%98"
+  },
+  {
+    "term": "心領神會",
+    "body_concept": "HEART",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "不必經由言行的表達，心裡便已明白。《紅樓夢》第六四回：「只有二姐兒也十分有意，但只是眼目眾多，無從下手。賈璉又怕賈珍吃醋，不敢輕動，只好二人心領神會而已。」也作「心領神悟」。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E5%BF%83%E9%A0%98%E7%A5%9E%E6%9C%83"
+  },
+  {
+    "term": "心驚膽戰",
+    "body_concept": "HEART",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "形容十分害怕。《西遊記》第一〇回：「龍王見說，心驚膽顫，毛骨悚然。」《精忠岳傳》第四三回：「兀朮三人，聽得戰鼓齊鳴，心驚膽戰。」也作「膽戰心驚」。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E5%BF%83%E9%A9%9A%E8%86%BD%E6%88%B0"
+  },
+  {
+    "term": "膽戰心驚",
+    "body_concept": "GALLBLADDER",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "形容十分害怕。元．李文蔚《圯橋進履》第一折：「諕的我膽戰心驚魂魄消。」《通俗常言疏證．心意．膽戰心驚》引《元人神奴兒劇》：「好著我膽戰心驚。」也作「膽驚心顫」、「膽顫心驚」、「心驚膽戰」、「心驚膽顫」。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E8%86%BD%E6%88%B0%E5%BF%83%E9%A9%9A"
+  },
+  {
+    "term": "提心吊膽",
+    "body_concept": "HEART",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "形容心理上、精神上擔憂恐懼，無法平靜下來。《二刻拍案驚奇》卷三一：「眾人又多有笑他忘了父仇的事，已漸冷徑，沒人提起了。怎知世名日夜提心吊膽，時刻不忘！」也作「提心弔膽」。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E6%8F%90%E5%BF%83%E5%90%8A%E8%86%BD"
+  },
+  {
+    "term": "心腹",
+    "body_concept": "HEART",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 4,
+    "primary_definition": "心和腹。",
+    "classical_quote_count": 4,
+    "sample_classical_quote": "《戰國策．秦策三》：「秦韓之地形，相錯如繡，秦之有韓，若木之有蠹，人之病心腹。」",
+    "source_url": "https://www.moedict.tw/%E5%BF%83%E8%85%B9"
+  },
+  {
+    "term": "腹心",
+    "body_concept": "BELLY",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 3,
+    "primary_definition": "腹與胸。比喻切近的關係。",
+    "classical_quote_count": 6,
+    "sample_classical_quote": "《孟子．離婁下》：「君之視臣如手足，則臣視君如腹心。」",
+    "source_url": "https://www.moedict.tw/%E8%85%B9%E5%BF%83"
+  },
+  {
+    "term": "肺腑",
+    "body_concept": "LUNG",
+    "is_tcm_marked_in_moedict": true,
+    "definition_count": 3,
+    "primary_definition": "五臟六腑。",
+    "classical_quote_count": 2,
+    "sample_classical_quote": "唐．白居易〈代書詩一百韻寄微之〉詩：「肺腑都無隔，形骸兩不羈。」",
+    "source_url": "https://www.moedict.tw/%E8%82%BA%E8%85%91"
+  },
+  {
+    "term": "肺腑之言",
+    "body_concept": "LUNG",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "發自內心的真話。",
+    "classical_quote_count": 1,
+    "sample_classical_quote": "《三國演義》第八回：「允曰：『汝無所私，何夜深於此長歎？』蟬曰：『容妾伸肺腑之言。』」",
+    "source_url": "https://www.moedict.tw/%E8%82%BA%E8%85%91%E4%B9%8B%E8%A8%80"
+  },
+  {
+    "term": "刻骨銘心",
+    "body_concept": "HEART",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "形容感激在心，永難忘懷。元．劉時中〈端正好．眾生靈遭磨障套．三煞〉：「萬萬人感恩知德，刻骨銘心，恨不得展草垂韁。」《幼學瓊林．卷二．身體類》：「感佩不忘，曰刻骨銘心。」也作「銘心刻骨」、「銘肌鏤骨」、「銘心鏤骨」、「鏤骨銘肌」、「鏤骨銘心」、「鏤心刻骨」、「刻骨鏤心」。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E5%88%BB%E9%AA%A8%E9%8A%98%E5%BF%83"
+  },
+  {
+    "term": "掏心",
+    "body_concept": "HEART",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "掏出心肝。比喻誠懇。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E6%8E%8F%E5%BF%83"
+  },
+  {
+    "term": "心血",
+    "body_concept": "HEART",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "心思、精神氣力。",
+    "classical_quote_count": 2,
+    "sample_classical_quote": "《聊齋志異．卷九．張鴻漸》：「流離數年，兒已成立，不謂能繼書香，卿心血殆盡矣。」",
+    "source_url": "https://www.moedict.tw/%E5%BF%83%E8%A1%80"
+  },
+  {
+    "term": "心神",
+    "body_concept": "HEART",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "精神狀態。",
+    "classical_quote_count": 2,
+    "sample_classical_quote": "《三國演義》第八回：「吾前日病中，心神恍惚，誤言傷汝，汝勿記心。」",
+    "source_url": "https://www.moedict.tw/%E5%BF%83%E7%A5%9E"
+  },
+  {
+    "term": "心機",
+    "body_concept": "HEART",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "心思、計謀。",
+    "classical_quote_count": 2,
+    "sample_classical_quote": "《初刻拍案驚奇》卷一：「枉使心機閒計較，兒孫自有兒孫福。」",
+    "source_url": "https://www.moedict.tw/%E5%BF%83%E6%A9%9F"
+  },
+  {
+    "term": "頭腦",
+    "body_concept": "HEAD",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 8,
+    "primary_definition": "頭顱。",
+    "classical_quote_count": 13,
+    "sample_classical_quote": "《後漢書．卷七七．酷吏列傳．序》：「若其揣挫彊埶，摧勒公卿，碎裂頭腦而不顧，亦為壯也。」",
+    "source_url": "https://www.moedict.tw/%E9%A0%AD%E8%85%A6"
+  },
+  {
+    "term": "頭緒",
+    "body_concept": "HEAD",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 3,
+    "primary_definition": "端緒、線索。",
+    "classical_quote_count": 3,
+    "sample_classical_quote": "《紅樓夢》第一三回：「太太只管請回去。我須得先理出一個頭緒來，纔回去得呢。」",
+    "source_url": "https://www.moedict.tw/%E9%A0%AD%E7%B7%92"
+  },
+  {
+    "term": "肚量",
+    "body_concept": "BELLY",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 2,
+    "primary_definition": "修養氣度。如：「他是個肚量極佳的人，從不與人一般見識。」元．宮大用《范張雞黍》第一折：「烹雞方味美，炊黍恰嘗新。我做了個急喉嚨陳仲子，你便是大肚量孟嘗君。」也作「度量」。",
+    "classical_quote_count": 2,
+    "sample_classical_quote": "《西遊記》第九五回：「那國王那裡肯放，大設佳宴，一連吃了五六日，著實好了獃子，盡力放開肚量受用。」",
+    "source_url": "https://www.moedict.tw/%E8%82%9A%E9%87%8F"
+  },
+  {
+    "term": "小肚雞腸",
+    "body_concept": "BELLY",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "比喻度量狹小，不顧大局。如：「你如此小肚雞腸，怎能成大事呢？」也作「鼠腹雞腸」、「鼠肚雞腸」。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E5%B0%8F%E8%82%9A%E9%9B%9E%E8%85%B8"
+  },
+  {
+    "term": "滿腹經綸",
+    "body_concept": "BELLY",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "經綸，原是處理過的蠶絲，引申人的才能、學識。滿腹經綸形容人才識豐富，具有處理大事的才能。《三俠五義》第三二回：「顏生素有大志，總要克紹書香，學得滿腹經綸，屢欲赴京考試。」也作「經綸滿腹」。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E6%BB%BF%E8%85%B9%E7%B6%93%E7%B6%B8"
+  },
+  {
+    "term": "膽量",
+    "body_concept": "GALLBLADDER",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "勇氣。",
+    "classical_quote_count": 2,
+    "sample_classical_quote": "《三國演義》第一〇九回：「生二子：長曰司馬炎，人性魁偉，立髮垂地，兩手過膝，聰明英武，膽量過人。」",
+    "source_url": "https://www.moedict.tw/%E8%86%BD%E9%87%8F"
+  },
+  {
+    "term": "膽小",
+    "body_concept": "GALLBLADDER",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "膽量小、缺乏勇氣。《儒林外史》第一八回：「這位胡三先生雖然好客，卻是個膽小不過的人」。《文明小史》第二二回：「那撫院是膽小的人，誠恐風聲大了，弄成一個無私有弊。」也作「膽子小」。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E8%86%BD%E5%B0%8F"
+  },
+  {
+    "term": "大膽",
+    "body_concept": "GALLBLADDER",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 3,
+    "primary_definition": "不畏怯。",
+    "classical_quote_count": 2,
+    "sample_classical_quote": "《儒林外史》第四二回：「虧大爺、二爺好大膽還敢進去！若是我們，就殺了也不敢進去。」",
+    "source_url": "https://www.moedict.tw/%E5%A4%A7%E8%86%BD"
+  },
+  {
+    "term": "膽大包天",
+    "body_concept": "GALLBLADDER",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "膽量非常大，能把天包下。形容不顧一切，任意橫行。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E8%86%BD%E5%A4%A7%E5%8C%85%E5%A4%A9"
+  },
+  {
+    "term": "開胃",
+    "body_concept": "STOMACH",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 2,
+    "primary_definition": "增進食慾。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E9%96%8B%E8%83%83"
+  },
+  {
+    "term": "倒胃口",
+    "body_concept": "STOMACH",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "本指吃多了、吃膩了或看到噁心的東西而沒有食慾。後用來比喻對事情沒有興趣而排斥。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E5%80%92%E8%83%83%E5%8F%A3"
+  },
+  {
+    "term": "脾氣",
+    "body_concept": "SPLEEN",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 2,
+    "primary_definition": "人的習性。",
+    "classical_quote_count": 2,
+    "sample_classical_quote": "《紅樓夢》第一六回：「我們二爺那脾氣，油鍋裡的錢還要找出來花呢，聽見奶奶有了這個體己，他還不放心的花了呢。」",
+    "source_url": "https://www.moedict.tw/%E8%84%BE%E6%B0%A3"
+  },
+  {
+    "term": "發脾氣",
+    "body_concept": "SPLEEN",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "因事情不如意而生氣發怒。",
+    "classical_quote_count": 1,
+    "sample_classical_quote": "《文明小史》第二五回：「吃他發起脾氣來，少不了一頓拳腳。」",
+    "source_url": "https://www.moedict.tw/%E7%99%BC%E8%84%BE%E6%B0%A3"
+  },
+  {
+    "term": "肝膽相照",
+    "body_concept": "LIVER",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "比喻赤誠相處。《幼學瓊林．卷二．朋友賓主類》：「肝膽相照，斯為腹心之友。」也作「肝膽照人」。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E8%82%9D%E8%86%BD%E7%9B%B8%E7%85%A7"
+  },
+  {
+    "term": "心平氣和",
+    "body_concept": "HEART",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "心氣平和，不急不怒。《宋史．卷四三四．儒林傳四．呂祖謙傳》：「心平氣和，不立崖異，一時英偉卓犖之士皆歸心焉。」《官場現形記》第三三回：「外國人瞧不起我們中國的官，也不自今日為始了。這件事我碰著了，倒還是心平氣和。」也作「心平靜氣」、「心平氣定」、「心和氣平」。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E5%BF%83%E5%B9%B3%E6%B0%A3%E5%92%8C"
+  },
+  {
+    "term": "心煩意亂",
+    "body_concept": "HEART",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "心裡煩躁，思緒凌亂。《三國演義》第三一回：「袁紹回冀州，心煩意亂，不理政事。」也作「心煩慮亂」。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E5%BF%83%E7%85%A9%E6%84%8F%E4%BA%82"
+  },
+  {
+    "term": "腦筋",
+    "body_concept": "BRAIN",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 2,
+    "primary_definition": "腦神經。",
+    "classical_quote_count": 2,
+    "sample_classical_quote": "《文明小史》第四一回：「據外國大夫還說，恐怕囟門碰破，傷及腦筋。」",
+    "source_url": "https://www.moedict.tw/%E8%85%A6%E7%AD%8B"
+  },
+  {
+    "term": "動腦",
+    "body_concept": "BRAIN",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "運用腦力思考。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E5%8B%95%E8%85%A6"
+  },
+  {
+    "term": "沒頭沒腦",
+    "body_concept": "HEAD",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 3,
+    "primary_definition": "蒙頭蓋臉。",
+    "classical_quote_count": 4,
+    "sample_classical_quote": "《醒世恆言．卷一〇．劉小官雌雄兄弟》：「劉公夫妻兩人，親自把藥煎好，將到房中與小廝相幫，扶起喫了，將被沒頭沒腦的蓋下。」",
+    "source_url": "https://www.moedict.tw/%E6%B2%92%E9%A0%AD%E6%B2%92%E8%85%A6"
+  },
+  {
+    "term": "狼心狗肺",
+    "body_concept": "HEART",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "比喻人心腸狠毒，毫無良心。《醒世姻緣傳》第八二回：「那劉振白本是個狼心狗肺的人，與人也沒有久長好的。」也作「狗肺狼心」。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E7%8B%BC%E5%BF%83%E7%8B%97%E8%82%BA"
+  },
+  {
+    "term": "沒心沒肺",
+    "body_concept": "LUNG",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 2,
+    "primary_definition": "比喻不用心、心不在焉。如：「你做事沒心沒肺的怎成？」也作「沒心沒想」。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E6%B2%92%E5%BF%83%E6%B2%92%E8%82%BA"
+  },
+  {
+    "term": "推心置腹",
+    "body_concept": "HEART",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "語本《後漢書．卷一．光武帝紀上》：「蕭王推赤心置人腹中，安得不投死乎！」後以推心置腹比喻真心誠意的待人。明．焦竑《玉堂叢語．卷七．規諷》：「李侍郎紹，江西安福人。與人交，必推心置腹，務盡忠告。」也作「推心致腹」。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E6%8E%A8%E5%BF%83%E7%BD%AE%E8%85%B9"
+  },
+  {
+    "term": "心狠手辣",
+    "body_concept": "HEART",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "心腸狠毒，手段殘忍。如：「綁匪將人質撕票的行徑，心狠手辣，令人髮指！」也作「心毒手辣」。",
+    "classical_quote_count": 0,
+    "sample_classical_quote": "",
+    "source_url": "https://www.moedict.tw/%E5%BF%83%E7%8B%A0%E6%89%8B%E8%BE%A3"
+  },
+  {
+    "term": "忠肝義膽",
+    "body_concept": "LIVER",
+    "is_tcm_marked_in_moedict": false,
+    "definition_count": 1,
+    "primary_definition": "赤膽忠心，見義勇為。",
+    "classical_quote_count": 2,
+    "sample_classical_quote": "宋．辛棄疾〈水調歌頭．白日射金闕〉詞：「千古忠肝義膽，萬里蠻煙瘴雨，往事莫驚猜。」",
+    "source_url": "https://www.moedict.tw/%E5%BF%A0%E8%82%9D%E7%BE%A9%E8%86%BD"
+  }
+]

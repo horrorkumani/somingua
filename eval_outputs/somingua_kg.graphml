@@ -1,0 +1,1110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d2" for="edge" attr.name="relation" attr.type="string"/>
+<key id="d1" for="node" attr.name="node_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="undirected"><node id="organ:HEAD">
+  <data key="d0">HEAD</data>
+  <data key="d1">core_organ</data>
+</node>
+<node id="lang:Vietnamese">
+  <data key="d0">Vietnamese</data>
+  <data key="d1">language</data>
+</node>
+<node id="domain:cognition">
+  <data key="d0">cognition</data>
+  <data key="d1">semantic_domain</data>
+</node>
+<node id="lang:Mandarin">
+  <data key="d0">Mandarin</data>
+  <data key="d1">language</data>
+</node>
+<node id="lang:English">
+  <data key="d0">English</data>
+  <data key="d1">language</data>
+</node>
+<node id="lang:French">
+  <data key="d0">French</data>
+  <data key="d1">language</data>
+</node>
+<node id="lang:Turkish">
+  <data key="d0">Turkish</data>
+  <data key="d1">language</data>
+</node>
+<node id="lang:Indonesian">
+  <data key="d0">Indonesian</data>
+  <data key="d1">language</data>
+</node>
+<node id="domain:temperament">
+  <data key="d0">temperament</data>
+  <data key="d1">semantic_domain</data>
+</node>
+<node id="organ:HEART">
+  <data key="d0">HEART</data>
+  <data key="d1">core_organ</data>
+</node>
+<node id="domain:intention">
+  <data key="d0">intention</data>
+  <data key="d1">semantic_domain</data>
+</node>
+<node id="domain:emotion">
+  <data key="d0">emotion</data>
+  <data key="d1">semantic_domain</data>
+</node>
+<node id="organ:LIVER">
+  <data key="d0">LIVER</data>
+  <data key="d1">core_organ</data>
+</node>
+<node id="domain:personality">
+  <data key="d0">personality</data>
+  <data key="d1">semantic_domain</data>
+</node>
+<node id="organ:STOMACH">
+  <data key="d0">STOMACH</data>
+  <data key="d1">core_organ</data>
+</node>
+<node id="domain:anatomical_only">
+  <data key="d0">anatomical_only</data>
+  <data key="d1">semantic_domain</data>
+</node>
+<node id="organ:BELLY">
+  <data key="d0">BELLY</data>
+  <data key="d1">core_organ</data>
+</node>
+<node id="organ:BRAIN">
+  <data key="d0">BRAIN</data>
+  <data key="d1">extended_organ</data>
+</node>
+<node id="organ:INTESTINES">
+  <data key="d0">INTESTINES</data>
+  <data key="d1">extended_organ</data>
+</node>
+<node id="organ:GALLBLADDER">
+  <data key="d0">GALLBLADDER</data>
+  <data key="d1">extended_organ</data>
+</node>
+<node id="organ:LUNG">
+  <data key="d0">LUNG</data>
+  <data key="d1">extended_organ</data>
+</node>
+<node id="organ:KIDNEY">
+  <data key="d0">KIDNEY</data>
+  <data key="d1">extended_organ</data>
+</node>
+<node id="domain:anatomical_control">
+  <data key="d0">anatomical_control</data>
+  <data key="d1">semantic_domain</data>
+</node>
+<node id="organ:SPLEEN">
+  <data key="d0">SPLEEN</data>
+  <data key="d1">extended_organ</data>
+</node>
+<node id="domain:medical_vitality">
+  <data key="d0">medical_vitality</data>
+  <data key="d1">semantic_domain</data>
+</node>
+<node id="domain:social_trust">
+  <data key="d0">social_trust</data>
+  <data key="d1">semantic_domain</data>
+</node>
+<node id="domain:speech_intensity">
+  <data key="d0">speech_intensity</data>
+  <data key="d1">semantic_domain</data>
+</node>
+<node id="domain:strength_resilience">
+  <data key="d0">strength_resilience</data>
+  <data key="d1">semantic_domain</data>
+</node>
+<node id="domain:social_status">
+  <data key="d0">social_status</data>
+  <data key="d1">semantic_domain</data>
+</node>
+<node id="domain:somatic_fatigue">
+  <data key="d0">somatic_fatigue</data>
+  <data key="d1">semantic_domain</data>
+</node>
+<node id="domain:sense_perception">
+  <data key="d0">sense_perception</data>
+  <data key="d1">semantic_domain</data>
+</node>
+<node id="tcm:TCM_01">
+  <data key="d0">TCM HEART</data>
+  <data key="d1">tcm</data>
+</node>
+<node id="tcm:TCM_02">
+  <data key="d0">TCM LIVER</data>
+  <data key="d1">tcm</data>
+</node>
+<node id="tcm:TCM_03">
+  <data key="d0">TCM SPLEEN</data>
+  <data key="d1">tcm</data>
+</node>
+<node id="tcm:TCM_04">
+  <data key="d0">TCM LUNG</data>
+  <data key="d1">tcm</data>
+</node>
+<node id="tcm:TCM_05">
+  <data key="d0">TCM KIDNEY</data>
+  <data key="d1">tcm</data>
+</node>
+<node id="tcm:TCM_06">
+  <data key="d0">TCM STOMACH</data>
+  <data key="d1">tcm</data>
+</node>
+<node id="tcm:TCM_07">
+  <data key="d0">TCM GALLBLADDER</data>
+  <data key="d1">tcm</data>
+</node>
+<node id="tcm:TCM_08">
+  <data key="d0">TCM INTESTINES (SMALL)</data>
+  <data key="d1">tcm</data>
+</node>
+<node id="tcm:TCM_09">
+  <data key="d0">TCM INTESTINES (LARGE)</data>
+  <data key="d1">tcm</data>
+</node>
+<node id="tcm:TCM_10">
+  <data key="d0">TCM BLADDER</data>
+  <data key="d1">tcm</data>
+</node>
+<node id="tcm:TCM_11">
+  <data key="d0">TCM TRIPLE BURNER (SANJIAO)</data>
+  <data key="d1">tcm</data>
+</node>
+<node id="organ:CHEST">
+  <data key="d0">CHEST</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:BREAST">
+  <data key="d0">BREAST</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:SOUL">
+  <data key="d0">SOUL</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:GHOST">
+  <data key="d0">GHOST</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:NEW">
+  <data key="d0">NEW</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:MIND">
+  <data key="d0">MIND</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:IDEA">
+  <data key="d0">IDEA</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:TOP">
+  <data key="d0">TOP</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:DRY">
+  <data key="d0">DRY</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:HAIR (HEAD)">
+  <data key="d0">HAIR (HEAD)</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:SKULL">
+  <data key="d0">SKULL</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:SHADE">
+  <data key="d0">SHADE</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:WOMB">
+  <data key="d0">WOMB</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:CHIEFTAIN">
+  <data key="d0">CHIEFTAIN</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:SAUSAGE">
+  <data key="d0">SAUSAGE</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:HAIR">
+  <data key="d0">HAIR</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:THINK (REFLECT)">
+  <data key="d0">THINK (REFLECT)</data>
+  <data key="d1">concept</data>
+</node>
+<node id="organ:GUTS">
+  <data key="d0">GUTS</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:EIGHT">
+  <data key="d0">EIGHT</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:END (OF SPACE)">
+  <data key="d0">END (OF SPACE)</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:FIREWOOD">
+  <data key="d0">FIREWOOD</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:THIRSTY">
+  <data key="d0">THIRSTY</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:FAECES (EXCREMENT)">
+  <data key="d0">FAECES (EXCREMENT)</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:TEACH">
+  <data key="d0">TEACH</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:DRINK">
+  <data key="d0">DRINK</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:DEMON">
+  <data key="d0">DEMON</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:BREATH">
+  <data key="d0">BREATH</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:INSIDE">
+  <data key="d0">INSIDE</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:BREATHE">
+  <data key="d0">BREATHE</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:BLOOD">
+  <data key="d0">BLOOD</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:TALL">
+  <data key="d0">TALL</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:LIFE">
+  <data key="d0">LIFE</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:LEAD (GUIDE)">
+  <data key="d0">LEAD (GUIDE)</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:DEITY">
+  <data key="d0">DEITY</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:INTENTION">
+  <data key="d0">INTENTION</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:TIP (OF OBJECT)">
+  <data key="d0">TIP (OF OBJECT)</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:SPIRIT">
+  <data key="d0">SPIRIT</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:HIGH">
+  <data key="d0">HIGH</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:LONG">
+  <data key="d0">LONG</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:CUT DOWN">
+  <data key="d0">CUT DOWN</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:SIX">
+  <data key="d0">SIX</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:HUNDRED">
+  <data key="d0">HUNDRED</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:LIGHT (WEIGHT)">
+  <data key="d0">LIGHT (WEIGHT)</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:SWELL">
+  <data key="d0">SWELL</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:BE ALIVE">
+  <data key="d0">BE ALIVE</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:YAM">
+  <data key="d0">YAM</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:ARRIVE">
+  <data key="d0">ARRIVE</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:ABOVE">
+  <data key="d0">ABOVE</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:HIP">
+  <data key="d0">HIP</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:ROTTEN">
+  <data key="d0">ROTTEN</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:THINK (BELIEVE)">
+  <data key="d0">THINK (BELIEVE)</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:PRESS">
+  <data key="d0">PRESS</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:PEN">
+  <data key="d0">PEN</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:WOLF">
+  <data key="d0">WOLF</data>
+  <data key="d1">concept</data>
+</node>
+<node id="concept:ANGER">
+  <data key="d0">ANGER</data>
+  <data key="d1">concept</data>
+</node>
+<edge source="organ:HEAD" target="domain:cognition">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:HEAD" target="lang:Vietnamese">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:HEAD" target="lang:Mandarin">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:HEAD" target="lang:English">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:HEAD" target="lang:French">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:HEAD" target="lang:Turkish">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:HEAD" target="domain:temperament">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:HEAD" target="lang:Indonesian">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:HEAD" target="domain:social_status">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:HEAD" target="concept:TOP">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">27.0</data>
+</edge>
+<edge source="organ:HEAD" target="concept:HAIR (HEAD)">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">23.0</data>
+</edge>
+<edge source="organ:HEAD" target="concept:SKULL">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">22.0</data>
+</edge>
+<edge source="organ:HEAD" target="concept:CHIEFTAIN">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">19.0</data>
+</edge>
+<edge source="organ:HEAD" target="concept:HAIR">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">14.0</data>
+</edge>
+<edge source="organ:HEAD" target="concept:END (OF SPACE)">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">12.0</data>
+</edge>
+<edge source="organ:HEAD" target="organ:BRAIN">
+  <data key="d2">concepticon_partof</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:HEAD" target="concept:TIP (OF OBJECT)">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">7.0</data>
+</edge>
+<edge source="organ:HEAD" target="concept:YAM">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">6.0</data>
+</edge>
+<edge source="organ:HEAD" target="concept:ABOVE">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">5.0</data>
+</edge>
+<edge source="organ:HEAD" target="concept:ROTTEN">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">5.0</data>
+</edge>
+<edge source="lang:Vietnamese" target="organ:HEART">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Vietnamese" target="organ:LIVER">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Vietnamese" target="organ:STOMACH">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Vietnamese" target="organ:BELLY">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Vietnamese" target="organ:BRAIN">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Vietnamese" target="organ:INTESTINES">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Vietnamese" target="organ:GALLBLADDER">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Vietnamese" target="organ:LUNG">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Vietnamese" target="organ:KIDNEY">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Vietnamese" target="organ:SPLEEN">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="domain:cognition" target="organ:HEART">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="domain:cognition" target="organ:STOMACH">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="domain:cognition" target="organ:BRAIN">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Mandarin" target="organ:HEART">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Mandarin" target="organ:LIVER">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Mandarin" target="organ:STOMACH">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Mandarin" target="organ:BELLY">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Mandarin" target="organ:BRAIN">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Mandarin" target="organ:GALLBLADDER">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Mandarin" target="organ:LUNG">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Mandarin" target="organ:SPLEEN">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Mandarin" target="organ:KIDNEY">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Mandarin" target="organ:INTESTINES">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:English" target="organ:HEART">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:English" target="organ:LIVER">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:English" target="organ:STOMACH">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:English" target="organ:BELLY">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:English" target="organ:BRAIN">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:English" target="organ:GALLBLADDER">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:English" target="organ:SPLEEN">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:English" target="organ:INTESTINES">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:English" target="organ:LUNG">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:English" target="organ:KIDNEY">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:French" target="organ:HEART">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:French" target="organ:LIVER">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:French" target="organ:STOMACH">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:French" target="organ:BELLY">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:French" target="organ:GALLBLADDER">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:French" target="organ:SPLEEN">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:French" target="organ:BRAIN">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:French" target="organ:INTESTINES">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:French" target="organ:LUNG">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:French" target="organ:KIDNEY">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Turkish" target="organ:HEART">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Turkish" target="organ:LIVER">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Turkish" target="organ:STOMACH">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Turkish" target="organ:BELLY">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Turkish" target="organ:BRAIN">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Turkish" target="organ:GALLBLADDER">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Turkish" target="organ:INTESTINES">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Turkish" target="organ:LUNG">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Turkish" target="organ:KIDNEY">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Turkish" target="organ:SPLEEN">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Indonesian" target="organ:HEART">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Indonesian" target="organ:LIVER">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Indonesian" target="organ:STOMACH">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Indonesian" target="organ:BELLY">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Indonesian" target="organ:BRAIN">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Indonesian" target="organ:INTESTINES">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Indonesian" target="organ:GALLBLADDER">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Indonesian" target="organ:LUNG">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Indonesian" target="organ:KIDNEY">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="lang:Indonesian" target="organ:SPLEEN">
+  <data key="d2">attested_in</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="domain:temperament" target="organ:STOMACH">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="domain:temperament" target="organ:BELLY">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:HEART" target="domain:intention">
+  <data key="d2">extends_to_cultural</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:HEART" target="domain:emotion">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:HEART" target="tcm:TCM_01">
+  <data key="d2">tcm_doctrine_link</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:HEART" target="concept:SOUL">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">51.0</data>
+</edge>
+<edge source="organ:HEART" target="concept:NEW">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">34.0</data>
+</edge>
+<edge source="organ:HEART" target="organ:LIVER">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">24.0</data>
+</edge>
+<edge source="organ:HEART" target="concept:MIND">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">14.0</data>
+</edge>
+<edge source="organ:HEART" target="concept:FIREWOOD">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">12.0</data>
+</edge>
+<edge source="organ:HEART" target="organ:STOMACH">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">10.0</data>
+</edge>
+<edge source="organ:HEART" target="organ:CHEST">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">8.0</data>
+</edge>
+<edge source="organ:HEART" target="organ:LUNG">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">7.0</data>
+</edge>
+<edge source="organ:HEART" target="organ:BELLY">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">6.0</data>
+</edge>
+<edge source="organ:HEART" target="concept:BREAST">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">5.0</data>
+</edge>
+<edge source="domain:intention" target="organ:BELLY">
+  <data key="d2">extends_to_cultural</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="domain:intention" target="organ:INTESTINES">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="domain:emotion" target="organ:LIVER">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="domain:emotion" target="organ:STOMACH">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="domain:emotion" target="organ:INTESTINES">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="domain:emotion" target="organ:GALLBLADDER">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="domain:emotion" target="organ:LUNG">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="domain:emotion" target="organ:SPLEEN">
+  <data key="d2">extends_to_cultural</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="domain:emotion" target="organ:BELLY">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:LIVER" target="domain:personality">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:LIVER" target="domain:social_trust">
+  <data key="d2">extends_to_cultural</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:LIVER" target="tcm:TCM_02">
+  <data key="d2">tcm_doctrine_link</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:LIVER" target="concept:DRY">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">26.0</data>
+</edge>
+<edge source="organ:LIVER" target="concept:TEACH">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">11.0</data>
+</edge>
+<edge source="organ:LIVER" target="concept:BLOOD">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">9.0</data>
+</edge>
+<edge source="organ:LIVER" target="concept:TALL">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">9.0</data>
+</edge>
+<edge source="organ:LIVER" target="concept:LEAD (GUIDE)">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">8.0</data>
+</edge>
+<edge source="organ:LIVER" target="concept:HIGH">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">7.0</data>
+</edge>
+<edge source="domain:personality" target="organ:BELLY">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="domain:personality" target="organ:LUNG">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="domain:personality" target="organ:SPLEEN">
+  <data key="d2">extends_to_cultural</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="domain:personality" target="organ:KIDNEY">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="domain:personality" target="organ:INTESTINES">
+  <data key="d2">extends_to_cultural</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:STOMACH" target="domain:anatomical_only">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:STOMACH" target="tcm:TCM_06">
+  <data key="d2">tcm_doctrine_link</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:STOMACH" target="organ:BELLY">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">138.0</data>
+</edge>
+<edge source="organ:STOMACH" target="organ:INTESTINES">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">21.0</data>
+</edge>
+<edge source="organ:STOMACH" target="concept:WOMB">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">21.0</data>
+</edge>
+<edge source="organ:STOMACH" target="concept:EIGHT">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">14.0</data>
+</edge>
+<edge source="organ:STOMACH" target="concept:INSIDE">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">10.0</data>
+</edge>
+<edge source="organ:BELLY" target="domain:social_trust">
+  <data key="d2">extends_to_cultural</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:BELLY" target="organ:INTESTINES">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">60.0</data>
+</edge>
+<edge source="organ:BELLY" target="organ:GUTS">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">14.0</data>
+</edge>
+<edge source="organ:BELLY" target="concept:DRINK">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">11.0</data>
+</edge>
+<edge source="organ:BELLY" target="concept:BREATHE">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">10.0</data>
+</edge>
+<edge source="organ:BELLY" target="concept:CUT DOWN">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">7.0</data>
+</edge>
+<edge source="organ:BELLY" target="concept:SIX">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">7.0</data>
+</edge>
+<edge source="organ:BELLY" target="concept:SWELL">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">6.0</data>
+</edge>
+<edge source="organ:BELLY" target="concept:PEN">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">5.0</data>
+</edge>
+<edge source="organ:BRAIN" target="concept:MIND">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">21.0</data>
+</edge>
+<edge source="organ:INTESTINES" target="tcm:TCM_08">
+  <data key="d2">tcm_doctrine_link</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:INTESTINES" target="tcm:TCM_09">
+  <data key="d2">tcm_doctrine_link</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:INTESTINES" target="concept:SAUSAGE">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">15.0</data>
+</edge>
+<edge source="organ:INTESTINES" target="concept:FAECES (EXCREMENT)">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">11.0</data>
+</edge>
+<edge source="organ:INTESTINES" target="concept:LONG">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">7.0</data>
+</edge>
+<edge source="organ:GALLBLADDER" target="domain:sense_perception">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:GALLBLADDER" target="tcm:TCM_07">
+  <data key="d2">tcm_doctrine_link</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:LUNG" target="domain:speech_intensity">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:LUNG" target="domain:anatomical_control">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:LUNG" target="tcm:TCM_04">
+  <data key="d2">tcm_doctrine_link</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:LUNG" target="concept:THIRSTY">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">12.0</data>
+</edge>
+<edge source="organ:LUNG" target="concept:LIGHT (WEIGHT)">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">6.0</data>
+</edge>
+<edge source="organ:LUNG" target="concept:ARRIVE">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">6.0</data>
+</edge>
+<edge source="organ:LUNG" target="concept:PRESS">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">5.0</data>
+</edge>
+<edge source="organ:KIDNEY" target="domain:anatomical_control">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:KIDNEY" target="domain:medical_vitality">
+  <data key="d2">extends_to_medical</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:KIDNEY" target="domain:strength_resilience">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:KIDNEY" target="tcm:TCM_05">
+  <data key="d2">tcm_doctrine_link</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:KIDNEY" target="concept:HIP">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">5.0</data>
+</edge>
+<edge source="domain:anatomical_control" target="organ:SPLEEN">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:SPLEEN" target="domain:somatic_fatigue">
+  <data key="d2">extends_to_linguistic</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:SPLEEN" target="tcm:TCM_03">
+  <data key="d2">tcm_doctrine_link</data>
+  <data key="d3">1.0</data>
+</edge>
+<edge source="organ:SPLEEN" target="concept:WOLF">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">2.0</data>
+</edge>
+<edge source="organ:SPLEEN" target="concept:ANGER">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">2.0</data>
+</edge>
+<edge source="organ:CHEST" target="concept:BREAST">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">66.0</data>
+</edge>
+<edge source="concept:SOUL" target="concept:GHOST">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">60.0</data>
+</edge>
+<edge source="concept:SOUL" target="concept:SHADE">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">21.0</data>
+</edge>
+<edge source="concept:SOUL" target="concept:MIND">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">19.0</data>
+</edge>
+<edge source="concept:SOUL" target="concept:DEMON">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">10.0</data>
+</edge>
+<edge source="concept:SOUL" target="concept:BREATH">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">10.0</data>
+</edge>
+<edge source="concept:SOUL" target="concept:LIFE">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">8.0</data>
+</edge>
+<edge source="concept:SOUL" target="concept:DEITY">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">8.0</data>
+</edge>
+<edge source="concept:SOUL" target="concept:BREATHE">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">7.0</data>
+</edge>
+<edge source="concept:SOUL" target="concept:HUNDRED">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">7.0</data>
+</edge>
+<edge source="concept:SOUL" target="concept:BE ALIVE">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">6.0</data>
+</edge>
+<edge source="concept:MIND" target="concept:IDEA">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">30.0</data>
+</edge>
+<edge source="concept:MIND" target="concept:THINK (REFLECT)">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">14.0</data>
+</edge>
+<edge source="concept:MIND" target="concept:INTENTION">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">7.0</data>
+</edge>
+<edge source="concept:MIND" target="concept:SPIRIT">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">7.0</data>
+</edge>
+<edge source="concept:MIND" target="concept:THINK (BELIEVE)">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">5.0</data>
+</edge>
+<edge source="organ:GUTS" target="concept:FAECES (EXCREMENT)">
+  <data key="d2">clics4_colexifies</data>
+  <data key="d3">11.0</data>
+</edge>
+</graph></graphml>

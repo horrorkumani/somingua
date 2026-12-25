@@ -1,0 +1,18 @@
+{
+  "source": "ABVD (lexibank/abvd CLDF)",
+  "total_anatomical_cognitive_rows": 14308,
+  "unique_austronesian_varieties": 1970,
+  "formosan_rows": 763,
+  "unique_formosan_varieties": 80,
+  "indonesian_malay_rows": 147,
+  "counts_by_concept": {
+    "HEAD": 2166,
+    "BELLY": 2090,
+    "BONE": 2003,
+    "BREAST": 1813,
+    "BLOOD": 1735,
+    "LIVER": 1627,
+    "INTESTINES": 1453,
+    "THINK": 1421
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "source": "CLDF Concepticon (concepticon/concepticon-data)",
+  "total_concepticon_concepts": 4166,
+  "project_scope_semantic_fields": [
+    "Cognition",
+    "Emotions and values",
+    "Religion and belief",
+    "Sense perception",
+    "The body"
+  ],
+  "project_scope_concepts_total": 836,
+  "project_scope_concepts_in_clics4": 386,
+  "project_scope_concepts_in_abvd": 70,
+  "counts_by_semantic_field": {
+    "Cognition": {
+      "concepticon_total": 116,
+      "in_clics4": 53,
+      "in_abvd": 10
+    },
+    "Emotions and values": {
+      "concepticon_total": 194,
+      "in_clics4": 58,
+      "in_abvd": 9
+    },
+    "Religion and belief": {
+      "concepticon_total": 64,
+      "in_clics4": 27,
+      "in_abvd": 0
+    },
+    "Sense perception": {
+      "concepticon_total": 120,
+      "in_clics4": 59,
+      "in_abvd": 16
+    },
+    "The body": {
+      "concepticon_total": 342,
+      "in_clics4": 189,
+      "in_abvd": 35
+    }
+  },
+  "project_relations_total": 264,
+  "project_relations_both_in_scope": 215,
+  "spleen_1744_in_clics4": {
+    "forms_extracted": 262,
+    "colexification_edges_extracted": 19
+  },
+  "verified_missing_in_clics4_v1": [
+    {
+      "Concepticon_ID": "3372",
+      "Gloss": "GALL BLADDER",
+      "Note": "Present in Concepticon (The body); absent from CLICS4 v1.0 (BILE 1780 is present with 176 forms)."
+    },
+    {
+      "Concepticon_ID": "3049",
+      "Gloss": "COURAGE",
+      "Note": "Present in Concepticon (Emotions and values); absent from CLICS4 v1.0."
+    },
+    {
+      "Concepticon_ID": "2271",
+      "Gloss": "THINK",
+      "Note": "Present in Concepticon (Cognition); present in ABVD (1,421 forms); absent from CLICS4 v1.0."
+    },
+    {
+      "Concepticon_ID": "2975",
+      "Gloss": "THOUGHT",
+      "Note": "Present in Concepticon (Cognition); absent from CLICS4 v1.0."
+    }
+  ]
+}

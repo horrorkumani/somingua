@@ -1,0 +1,737 @@
+{
+  "clics4_typology_statistics": {
+    "total_clics4_varieties": 3447,
+    "total_austronesian_varieties_in_clics4": 701,
+    "total_anatomical_colexification_edges": 1126,
+    "top_20_colexifications": [
+      {
+        "pair": "STOMACH/BELLY",
+        "source_concept": "STOMACH",
+        "target_concept": "BELLY",
+        "form_count": 153,
+        "language_count": 138,
+        "family_count": 34,
+        "family_weight": 1.2543,
+        "macroarea_entropy_H": 1.7658,
+        "macroarea_counts": {
+          "Papunesia": 4,
+          "North America": 1,
+          "Africa": 26,
+          "Eurasia": 53,
+          "South America": 67,
+          "Australia": 1,
+          "Unknown": 1
+        },
+        "austronesian_varieties": 3,
+        "non_austronesian_varieties": 150
+      },
+      {
+        "pair": "CHEST/BREAST",
+        "source_concept": "CHEST",
+        "target_concept": "BREAST",
+        "form_count": 76,
+        "language_count": 66,
+        "family_count": 25,
+        "family_weight": 0.5669,
+        "macroarea_entropy_H": 1.8241,
+        "macroarea_counts": {
+          "Eurasia": 45,
+          "North America": 3,
+          "Papunesia": 7,
+          "South America": 12,
+          "Australia": 7,
+          "Africa": 2
+        },
+        "austronesian_varieties": 6,
+        "non_austronesian_varieties": 70
+      },
+      {
+        "pair": "SOUL/GHOST",
+        "source_concept": "SOUL",
+        "target_concept": "GHOST",
+        "form_count": 64,
+        "language_count": 60,
+        "family_count": 24,
+        "family_weight": 1.3223,
+        "macroarea_entropy_H": 1.9874,
+        "macroarea_counts": {
+          "Africa": 3,
+          "Eurasia": 19,
+          "North America": 4,
+          "South America": 14,
+          "Papunesia": 24
+        },
+        "austronesian_varieties": 22,
+        "non_austronesian_varieties": 42
+      },
+      {
+        "pair": "MIND/IDEA",
+        "source_concept": "MIND",
+        "target_concept": "IDEA",
+        "form_count": 32,
+        "language_count": 30,
+        "family_count": 21,
+        "family_weight": 2.0841,
+        "macroarea_entropy_H": 1.6858,
+        "macroarea_counts": {
+          "North America": 2,
+          "Eurasia": 11,
+          "Africa": 1,
+          "South America": 16,
+          "Papunesia": 2
+        },
+        "austronesian_varieties": 2,
+        "non_austronesian_varieties": 30
+      },
+      {
+        "pair": "INTESTINES/BELLY",
+        "source_concept": "INTESTINES",
+        "target_concept": "BELLY",
+        "form_count": 70,
+        "language_count": 60,
+        "family_count": 20,
+        "family_weight": 0.3845,
+        "macroarea_entropy_H": 1.9995,
+        "macroarea_counts": {
+          "Eurasia": 11,
+          "North America": 5,
+          "Australia": 7,
+          "South America": 14,
+          "Papunesia": 33
+        },
+        "austronesian_varieties": 32,
+        "non_austronesian_varieties": 38
+      },
+      {
+        "pair": "HAIR (HEAD)/HEAD",
+        "source_concept": "HAIR (HEAD)",
+        "target_concept": "HEAD",
+        "form_count": 26,
+        "language_count": 23,
+        "family_count": 14,
+        "family_weight": 0.1812,
+        "macroarea_entropy_H": 1.5701,
+        "macroarea_counts": {
+          "South America": 9,
+          "Papunesia": 1,
+          "North America": 13,
+          "Eurasia": 3
+        },
+        "austronesian_varieties": 1,
+        "non_austronesian_varieties": 25
+      },
+      {
+        "pair": "HEART/SOUL",
+        "source_concept": "HEART",
+        "target_concept": "SOUL",
+        "form_count": 54,
+        "language_count": 51,
+        "family_count": 13,
+        "family_weight": 0.355,
+        "macroarea_entropy_H": 1.5752,
+        "macroarea_counts": {
+          "Eurasia": 10,
+          "North America": 2,
+          "South America": 6,
+          "Papunesia": 2,
+          "Africa": 34
+        },
+        "austronesian_varieties": 2,
+        "non_austronesian_varieties": 52
+      },
+      {
+        "pair": "HEAD/TOP",
+        "source_concept": "HEAD",
+        "target_concept": "TOP",
+        "form_count": 30,
+        "language_count": 27,
+        "family_count": 13,
+        "family_weight": 0.388,
+        "macroarea_entropy_H": 1.4486,
+        "macroarea_counts": {
+          "Africa": 2,
+          "Eurasia": 21,
+          "South America": 3,
+          "Papunesia": 3,
+          "North America": 1
+        },
+        "austronesian_varieties": 1,
+        "non_austronesian_varieties": 29
+      },
+      {
+        "pair": "HEAD/SKULL",
+        "source_concept": "HEAD",
+        "target_concept": "SKULL",
+        "form_count": 22,
+        "language_count": 22,
+        "family_count": 13,
+        "family_weight": 0.5024,
+        "macroarea_entropy_H": 1.8086,
+        "macroarea_counts": {
+          "Eurasia": 11,
+          "Papunesia": 3,
+          "Africa": 1,
+          "South America": 6,
+          "North America": 1
+        },
+        "austronesian_varieties": 2,
+        "non_austronesian_varieties": 20
+      },
+      {
+        "pair": "HEART/LIVER",
+        "source_concept": "HEART",
+        "target_concept": "LIVER",
+        "form_count": 30,
+        "language_count": 24,
+        "family_count": 12,
+        "family_weight": 0.0263,
+        "macroarea_entropy_H": 1.9575,
+        "macroarea_counts": {
+          "South America": 7,
+          "Africa": 5,
+          "Eurasia": 10,
+          "Papunesia": 8
+        },
+        "austronesian_varieties": 2,
+        "non_austronesian_varieties": 28
+      },
+      {
+        "pair": "STOMACH/INTESTINES",
+        "source_concept": "STOMACH",
+        "target_concept": "INTESTINES",
+        "form_count": 27,
+        "language_count": 21,
+        "family_count": 12,
+        "family_weight": 0.1562,
+        "macroarea_entropy_H": 1.6349,
+        "macroarea_counts": {
+          "Eurasia": 10,
+          "South America": 12,
+          "Papunesia": 1,
+          "Africa": 4
+        },
+        "austronesian_varieties": 1,
+        "non_austronesian_varieties": 26
+      },
+      {
+        "pair": "SHADE/SOUL",
+        "source_concept": "SHADE",
+        "target_concept": "SOUL",
+        "form_count": 26,
+        "language_count": 21,
+        "family_count": 11,
+        "family_weight": 0.2541,
+        "macroarea_entropy_H": 1.4313,
+        "macroarea_counts": {
+          "South America": 17,
+          "Eurasia": 6,
+          "North America": 1,
+          "Africa": 1,
+          "Unknown": 1
+        },
+        "austronesian_varieties": 0,
+        "non_austronesian_varieties": 26
+      },
+      {
+        "pair": "BRAIN/MIND",
+        "source_concept": "BRAIN",
+        "target_concept": "MIND",
+        "form_count": 21,
+        "language_count": 21,
+        "family_count": 11,
+        "family_weight": 0.3148,
+        "macroarea_entropy_H": 1.5324,
+        "macroarea_counts": {
+          "North America": 1,
+          "Eurasia": 14,
+          "South America": 3,
+          "Africa": 2,
+          "Papunesia": 1
+        },
+        "austronesian_varieties": 1,
+        "non_austronesian_varieties": 20
+      },
+      {
+        "pair": "SOUL/MIND",
+        "source_concept": "SOUL",
+        "target_concept": "MIND",
+        "form_count": 21,
+        "language_count": 19,
+        "family_count": 11,
+        "family_weight": 0.3148,
+        "macroarea_entropy_H": 1.363,
+        "macroarea_counts": {
+          "Eurasia": 13,
+          "North America": 1,
+          "Africa": 1,
+          "South America": 6
+        },
+        "austronesian_varieties": 0,
+        "non_austronesian_varieties": 21
+      },
+      {
+        "pair": "HEAD/CHIEFTAIN",
+        "source_concept": "HEAD",
+        "target_concept": "CHIEFTAIN",
+        "form_count": 27,
+        "language_count": 19,
+        "family_count": 10,
+        "family_weight": 0.1108,
+        "macroarea_entropy_H": 1.5842,
+        "macroarea_counts": {
+          "Eurasia": 16,
+          "Papunesia": 2,
+          "South America": 5,
+          "Africa": 4
+        },
+        "austronesian_varieties": 2,
+        "non_austronesian_varieties": 25
+      },
+      {
+        "pair": "HEAD/HAIR",
+        "source_concept": "HEAD",
+        "target_concept": "HAIR",
+        "form_count": 14,
+        "language_count": 14,
+        "family_count": 10,
+        "family_weight": 0.0201,
+        "macroarea_entropy_H": 2.121,
+        "macroarea_counts": {
+          "South America": 2,
+          "North America": 5,
+          "Australia": 2,
+          "Papunesia": 4,
+          "Africa": 1
+        },
+        "austronesian_varieties": 4,
+        "non_austronesian_varieties": 10
+      },
+      {
+        "pair": "MIND/THINK (REFLECT)",
+        "source_concept": "MIND",
+        "target_concept": "THINK (REFLECT)",
+        "form_count": 14,
+        "language_count": 14,
+        "family_count": 10,
+        "family_weight": 0.2601,
+        "macroarea_entropy_H": 1.9212,
+        "macroarea_counts": {
+          "Africa": 2,
+          "South America": 7,
+          "Papunesia": 1,
+          "Eurasia": 3,
+          "Unknown": 1
+        },
+        "austronesian_varieties": 1,
+        "non_austronesian_varieties": 13
+      },
+      {
+        "pair": "STOMACH/WOMB",
+        "source_concept": "STOMACH",
+        "target_concept": "WOMB",
+        "form_count": 23,
+        "language_count": 21,
+        "family_count": 9,
+        "family_weight": 0.2327,
+        "macroarea_entropy_H": 2.0827,
+        "macroarea_counts": {
+          "North America": 4,
+          "Eurasia": 9,
+          "Africa": 1,
+          "Papunesia": 4,
+          "South America": 5
+        },
+        "austronesian_varieties": 4,
+        "non_austronesian_varieties": 19
+      },
+      {
+        "pair": "HEART/STOMACH",
+        "source_concept": "HEART",
+        "target_concept": "STOMACH",
+        "form_count": 13,
+        "language_count": 10,
+        "family_count": 9,
+        "family_weight": 0.0879,
+        "macroarea_entropy_H": 0.9913,
+        "macroarea_counts": {
+          "North America": 1,
+          "South America": 10,
+          "Eurasia": 2
+        },
+        "austronesian_varieties": 0,
+        "non_austronesian_varieties": 13
+      },
+      {
+        "pair": "SOUL/DEMON",
+        "source_concept": "SOUL",
+        "target_concept": "DEMON",
+        "form_count": 12,
+        "language_count": 10,
+        "family_count": 8,
+        "family_weight": 0.1515,
+        "macroarea_entropy_H": 1.4183,
+        "macroarea_counts": {
+          "Eurasia": 2,
+          "South America": 8,
+          "Papunesia": 1,
+          "Africa": 1
+        },
+        "austronesian_varieties": 1,
+        "non_austronesian_varieties": 11
+      }
+    ],
+    "austronesian_enrichment_fisher_tests": {
+      "HEART/LIVER": {
+        "austronesian_attested": 2,
+        "austronesian_total": 701,
+        "non_austronesian_attested": 28,
+        "non_austronesian_total": 2746,
+        "odds_ratio": 0.2777,
+        "fisher_exact_p": 0.067915,
+        "significant_p05": false
+      },
+      "STOMACH/BELLY": {
+        "austronesian_attested": 3,
+        "austronesian_total": 701,
+        "non_austronesian_attested": 150,
+        "non_austronesian_total": 2746,
+        "odds_ratio": 0.0744,
+        "fisher_exact_p": 8.2743e-12,
+        "significant_p05": true
+      },
+      "HEART/SOUL": {
+        "austronesian_attested": 2,
+        "austronesian_total": 701,
+        "non_austronesian_attested": 52,
+        "non_austronesian_total": 2746,
+        "odds_ratio": 0.1482,
+        "fisher_exact_p": 0.000915,
+        "significant_p05": true
+      },
+      "BRAIN/MIND": {
+        "austronesian_attested": 1,
+        "austronesian_total": 701,
+        "non_austronesian_attested": 20,
+        "non_austronesian_total": 2746,
+        "odds_ratio": 0.1947,
+        "fisher_exact_p": 0.099704,
+        "significant_p05": false
+      },
+      "HEAD/CHIEFTAIN": {
+        "austronesian_attested": 2,
+        "austronesian_total": 701,
+        "non_austronesian_attested": 25,
+        "non_austronesian_total": 2746,
+        "odds_ratio": 0.3114,
+        "fisher_exact_p": 0.14523,
+        "significant_p05": false
+      },
+      "INTESTINES/BELLY": {
+        "austronesian_attested": 32,
+        "austronesian_total": 701,
+        "non_austronesian_attested": 38,
+        "non_austronesian_total": 2746,
+        "odds_ratio": 3.4087,
+        "fisher_exact_p": 1.2956e-06,
+        "significant_p05": true
+      }
+    },
+    "macroarea_independence_chi2": {
+      "pairs_tested": [
+        "STOMACH/BELLY",
+        "HEART/SOUL",
+        "HEART/LIVER",
+        "BRAIN/MIND",
+        "HEAD/CHIEFTAIN"
+      ],
+      "macroareas": [
+        "Eurasia",
+        "Papunesia",
+        "Africa",
+        "North America",
+        "South America",
+        "Australia"
+      ],
+      "contingency_table": [
+        [
+          53,
+          4,
+          26,
+          1,
+          67,
+          1
+        ],
+        [
+          10,
+          2,
+          34,
+          2,
+          6,
+          0
+        ],
+        [
+          10,
+          8,
+          5,
+          0,
+          7,
+          0
+        ],
+        [
+          14,
+          1,
+          2,
+          1,
+          3,
+          0
+        ],
+        [
+          16,
+          2,
+          4,
+          0,
+          5,
+          0
+        ]
+      ],
+      "chi2_statistic": 103.0009,
+      "dof": 20,
+      "p_value": 3.6437e-13,
+      "significant_p05": true
+    }
+  },
+  "knowledge_graph_intrinsic_metrics": {
+    "kg_node_count": 126,
+    "kg_edge_count": 230,
+    "node_type_counts": {
+      "AnatomicalConcept": 14,
+      "Concept": 56,
+      "Language": 6,
+      "Family": 5,
+      "AbstractDomain": 6,
+      "FigurativeExpression": 32,
+      "TCMDoctrine": 7
+    },
+    "louvain_community_count": 8,
+    "louvain_modularity_Q": 0.5488,
+    "organ_centrality_top": {
+      "HEAD": {
+        "degree": 31,
+        "degree_centrality": 0.248,
+        "betweenness_centrality": 0.3633
+      },
+      "HEART": {
+        "degree": 18,
+        "degree_centrality": 0.144,
+        "betweenness_centrality": 0.3282
+      },
+      "MIND": {
+        "degree": 9,
+        "degree_centrality": 0.072,
+        "betweenness_centrality": 0.1934
+      },
+      "LIVER": {
+        "degree": 17,
+        "degree_centrality": 0.136,
+        "betweenness_centrality": 0.1766
+      },
+      "BELLY": {
+        "degree": 14,
+        "degree_centrality": 0.112,
+        "betweenness_centrality": 0.1374
+      },
+      "STOMACH": {
+        "degree": 14,
+        "degree_centrality": 0.112,
+        "betweenness_centrality": 0.1349
+      },
+      "SOUL": {
+        "degree": 11,
+        "degree_centrality": 0.088,
+        "betweenness_centrality": 0.1089
+      },
+      "INTESTINES": {
+        "degree": 6,
+        "degree_centrality": 0.048,
+        "betweenness_centrality": 0.0337
+      },
+      "KIDNEY": {
+        "degree": 3,
+        "degree_centrality": 0.024,
+        "betweenness_centrality": 0.0319
+      },
+      "LUNG": {
+        "degree": 5,
+        "degree_centrality": 0.04,
+        "betweenness_centrality": 0.0312
+      }
+    },
+    "everyday_vs_tcm_jaccard_alignment": {
+      "English": {
+        "language_organ_domain_pairs": [
+          "HEART:emotion",
+          "LIVER:personality"
+        ],
+        "overlap_with_tcm": [
+          "HEART:emotion"
+        ],
+        "jaccard_similarity_to_tcm": 0.1
+      },
+      "French": {
+        "language_organ_domain_pairs": [
+          "HEART:emotion",
+          "LIVER:emotion"
+        ],
+        "overlap_with_tcm": [
+          "HEART:emotion",
+          "LIVER:emotion"
+        ],
+        "jaccard_similarity_to_tcm": 0.2222
+      },
+      "Indonesian": {
+        "language_organ_domain_pairs": [
+          "HEART:emotion",
+          "LIVER:emotion"
+        ],
+        "overlap_with_tcm": [
+          "HEART:emotion",
+          "LIVER:emotion"
+        ],
+        "jaccard_similarity_to_tcm": 0.2222
+      },
+      "Mandarin": {
+        "language_organ_domain_pairs": [
+          "HEART:cognition",
+          "LIVER:emotion"
+        ],
+        "overlap_with_tcm": [
+          "HEART:cognition",
+          "LIVER:emotion"
+        ],
+        "jaccard_similarity_to_tcm": 0.2222
+      },
+      "Turkish": {
+        "language_organ_domain_pairs": [
+          "HEART:emotion",
+          "LIVER:emotion"
+        ],
+        "overlap_with_tcm": [
+          "HEART:emotion",
+          "LIVER:emotion"
+        ],
+        "jaccard_similarity_to_tcm": 0.2222
+      },
+      "Vietnamese": {
+        "language_organ_domain_pairs": [
+          "HEART:emotion",
+          "HEART:intention",
+          "LIVER:emotion",
+          "LIVER:personality"
+        ],
+        "overlap_with_tcm": [
+          "HEART:emotion",
+          "LIVER:emotion"
+        ],
+        "jaccard_similarity_to_tcm": 0.1818
+      }
+    }
+  },
+  "knowledge_graph": {
+    "num_nodes": 97,
+    "num_edges": 179,
+    "louvain_communities": 9,
+    "louvain_modularity_Q": 0.6645,
+    "top_betweenness": [
+      {
+        "id": "organ:HEART",
+        "label": "HEART",
+        "betweenness": 0.3126,
+        "degree": 20
+      },
+      {
+        "id": "organ:HEAD",
+        "label": "HEAD",
+        "betweenness": 0.2166,
+        "degree": 20
+      },
+      {
+        "id": "organ:BELLY",
+        "label": "BELLY",
+        "betweenness": 0.1615,
+        "degree": 21
+      },
+      {
+        "id": "concept:SOUL",
+        "label": "SOUL",
+        "betweenness": 0.1594,
+        "degree": 11
+      },
+      {
+        "id": "organ:LIVER",
+        "label": "LIVER",
+        "betweenness": 0.1479,
+        "degree": 17
+      },
+      {
+        "id": "organ:LUNG",
+        "label": "LUNG",
+        "betweenness": 0.1316,
+        "degree": 16
+      },
+      {
+        "id": "organ:STOMACH",
+        "label": "STOMACH",
+        "betweenness": 0.1118,
+        "degree": 17
+      },
+      {
+        "id": "concept:MIND",
+        "label": "MIND",
+        "betweenness": 0.1049,
+        "degree": 8
+      },
+      {
+        "id": "organ:INTESTINES",
+        "label": "INTESTINES",
+        "betweenness": 0.1035,
+        "degree": 16
+      },
+      {
+        "id": "organ:SPLEEN",
+        "label": "SPLEEN",
+        "betweenness": 0.0861,
+        "degree": 13
+      },
+      {
+        "id": "organ:KIDNEY",
+        "label": "KIDNEY",
+        "betweenness": 0.0849,
+        "degree": 12
+      },
+      {
+        "id": "lang:Vietnamese",
+        "label": "Vietnamese",
+        "betweenness": 0.0691,
+        "degree": 11
+      },
+      {
+        "id": "lang:Mandarin",
+        "label": "Mandarin",
+        "betweenness": 0.0691,
+        "degree": 11
+      },
+      {
+        "id": "lang:English",
+        "label": "English",
+        "betweenness": 0.0691,
+        "degree": 11
+      },
+      {
+        "id": "lang:French",
+        "label": "French",
+        "betweenness": 0.0691,
+        "degree": 11
+      }
+    ]
+  }
+}

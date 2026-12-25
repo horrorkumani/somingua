@@ -1,0 +1,837 @@
+Concepticon_ID,Gloss,Semantic_Field,Ontological_Category,Definition,SOMINGUA_Tier,In_CLICS4,CLICS4_Form_Count,CLICS4_Language_Count,CLICS4_Family_Count,CLICS4_Community,In_ABVD
+1,CONTEMPTIBLE,Emotions and values,Property,Deserving of contempt or scorn.,project_semantic_field,no,0,0,0,,no
+3,BRAVE,Emotions and values,Property,Having or characterized by courage.,project_semantic_field,yes,419,266,58,303,no
+8,CURSE,Religion and belief,Action/Process,"To imprecate evil or misfortune upon someone or something, usually by means of a prayer or implication.",project_semantic_field,yes,360,238,51,253,no
+13,DECEIT,Emotions and values,Person/Thing,The act or practice of deceiving.,project_semantic_field,yes,285,201,54,305,no
+17,EYELID,The body,Person/Thing,A skin flap that can be closed over an eye.,project_semantic_field,yes,350,248,62,115,no
+18,EARLOBE,The body,Person/Thing,The lower fleshy part of the human ear.,project_semantic_field,yes,228,177,45,89,no
+21,TASTE (SOMETHING),Sense perception,Action/Process,To try the flavor of something.,project_semantic_field,yes,697,507,68,289,no
+22,INTEND,Cognition,Action/Process,"To assign for a specific end, use, or purpose; to design or destine.",project_semantic_field,no,0,0,0,,no
+24,PRAY,Religion and belief,Action/Process,"To address God or a higher being with praise, thanksgiving, confession or supplication.",project_semantic_field,yes,374,248,59,240,no
+25,DIRT,Sense perception,Person/Thing,"Any unclean substance, such as mud, dust, dung etc.",project_semantic_field,yes,314,261,23,295,no
+26,UNPLEASANT,Emotions and values,Property,Not to one's liking.,project_semantic_field,no,0,0,0,,no
+32,EARWAX,The body,Person/Thing,"A yellowish, waxlike secretion from certain glands in the external auditory canal.",project_semantic_field,yes,260,203,47,41,no
+36,PUBIC HAIR,The body,Person/Thing,"Dense, coarse hair that grows on the male and female genital area beginning in puberty.",project_semantic_field,yes,274,200,52,88,no
+39,KEEN,Emotions and values,Property,Full of or characterized by enthusiasm.,project_semantic_field,no,0,0,0,,no
+40,ENVY,Emotions and values,Person/Thing,"A feeling of discontent or covetousness with regard to another's advantages, success, possessions, etc.",project_semantic_field,yes,379,228,59,301,no
+41,IGNORE,Cognition,Action/Process,To be ignorant of or in the dark about.,project_semantic_field,no,0,0,0,,no
+42,STINKING,Sense perception,Property,Having a bad smell.,project_semantic_field,yes,694,476,69,154,no
+44,INJURE,The body,Action/Process,To cause physical harm to a living creature.,project_semantic_field,no,0,0,0,,no
+45,EVIL,Emotions and values,Property,Intending to harm or being/acting ethically wrong.,project_semantic_field,yes,1020,774,28,306,no
+47,EXCRETA,The body,Person/Thing,"Waste matter, such as sweat, urine, or faeces, discharged from the body.",project_semantic_field,no,0,0,0,,no
+51,SORE,The body,Person/Thing,"An injured, infected, inflamed or diseased patch of skin.",project_semantic_field,yes,429,273,11,438,no
+52,SHIVER,The body,Action/Process,"To shake nervously, as if from fear.",project_semantic_field,yes,895,539,76,143,no
+53,SPIRIT,Religion and belief,Person/Thing,A spiritual entity that is not as powerful as a deity.,project_semantic_field,yes,351,257,29,133,no
+56,BAD LUCK,Emotions and values,Person/Thing,An undesirable event such as an accident.,project_semantic_field,yes,427,243,50,298,no
+61,INDUCE,Cognition,Action/Process,To encourage into action; to cause to act in a specified manner.,project_semantic_field,no,0,0,0,,no
+70,BRACKISH,Sense perception,Property,"(Of water) Salty or slightly salty, as a mixture of fresh and sea water.",project_semantic_field,yes,203,146,39,180,no
+71,BY HEART,Cognition,Other,"Completely and faithfully, refering to something that has been learnt and memorized.",project_semantic_field,no,0,0,0,,no
+73,BEAK,The body,Person/Thing,External anatomical structure of birds which is used for taking food and for eating.,project_semantic_field,yes,310,229,60,18,no
+82,ANGER,Emotions and values,Person/Thing,Belligerence aroused by a real or supposed wrong (personified as one of the deadly sins).,key_embodied_target,yes,416,239,67,301,no
+87,SQUINT-EYED,The body,Property,Directed to one side with or as if with doubt or suspicion (used especially of glances).,project_semantic_field,no,0,0,0,,no
+91,INSOLENT,Emotions and values,Property,Unrestrained by convention or propriety.,project_semantic_field,no,0,0,0,,no
+99,HUNCHBACK,The body,Person/Thing,A person whose back is hunched because of abnormal curvature of the upper spine.,project_semantic_field,no,0,0,0,,no
+100,FAITHFUL,Emotions and values,Property,Steadfast in affection.,project_semantic_field,yes,248,154,39,266,no
+102,COMMON COLD (DISEASE),The body,Person/Thing,"A contagious, viral infectious disease of the upper respiratory system; common symptoms include cough, sore throat, runny nose, nasal congestion and sneezing.",project_semantic_field,yes,442,333,58,39,no
+103,FORNICATE,The body,Action/Process,"To have sexual intercourse outside of marriage, especially with varying partners.",project_semantic_field,no,0,0,0,,no
+107,OMEN,Religion and belief,Person/Thing,A sign that is supposed to reveal whether the future will be favourable or not.,project_semantic_field,yes,249,156,37,298,no
+109,FOREIGN,Cognition,Property,Not belonging to that in which it is contained; introduced from an outside source.,project_semantic_field,no,0,0,0,,no
+117,IMITATE,Cognition,Action/Process,To follow as a model or a pattern.,project_semantic_field,yes,401,298,58,289,no
+118,BEWITCH,Religion and belief,Action/Process,To cast a spell on someone or something.,project_semantic_field,no,0,0,0,,no
+123,FOREHEAD,The body,Person/Thing,The part of the face between the hairline and the eyebrows.,project_semantic_field,yes,1412,1009,106,113,no
+125,SWEAT (SUBSTANCE),The body,Person/Thing,A fluid that is secreted by sweat glands in the skin in order to regulate body temperature.,project_semantic_field,yes,1073,869,209,136,no
+126,SWEAT (PERSPIRE),The body,Action/Process,To secrete sweat.,project_semantic_field,yes,960,680,95,136,no
+134,FAULT,Emotions and values,Person/Thing,Responsibility for a wrong act done deliberately or a good act omitted deliberately.,project_semantic_field,yes,422,266,60,253,no
+138,BATHE,The body,Action/Process,To clean oneself by immersion in water.,project_semantic_field,yes,1085,733,95,144,no
+139,GUMS,The body,Person/Thing,The mucosal tissue that partly lies over the teeth in the mouth.,project_semantic_field,yes,425,260,54,113,no
+145,SORROWFUL,Emotions and values,Property,"Filled with grief, sorrow, woe.",project_semantic_field,no,0,0,0,,no
+148,ITCH,The body,Person/Thing,An unpleasant sensation on the skin that provokes the desire to scratch.,project_semantic_field,yes,882,585,68,153,no
+149,ITCHY,Sense perception,Property,Having a sensation that provokes the need to scratch.,project_semantic_field,no,0,0,0,,no
+150,WORRY,Emotions and values,Action/Process,To be anxious about something.,project_semantic_field,no,0,0,0,,no
+152,HOOF,The body,Person/Thing,Natural horn covering of an animal's foot.,project_semantic_field,yes,254,181,5,123,no
+153,GREY,Sense perception,Property,"Having a colour between black and white, like ash or stone.",project_semantic_field,yes,293,231,100,162,no
+154,UDDER,The body,Person/Thing,An organ in female quadruped mammals which consists of mammary glands and has several teats.,project_semantic_field,yes,342,267,48,126,no
+156,RED,Sense perception,Property,Having red as its colour.,project_semantic_field,yes,3293,1882,236,106,yes
+162,HICCOUGH,The body,Action/Process,To have spasms of the diaphragm.,project_semantic_field,yes,347,254,62,134,no
+163,BLACK,Sense perception,Property,Dark and colourless; not reflecting visible light.,project_semantic_field,yes,3380,2046,234,35,yes
+168,REST,The body,Action/Process,"To cease working, moving or thinking for some time in order to relieve fatigue.",project_semantic_field,yes,737,496,75,133,no
+172,SHOULDERBLADE,The body,Person/Thing,A large flat bone located at the back of each shoulder.,project_semantic_field,yes,288,216,56,118,no
+174,PROUD,Emotions and values,Property,"Feeling greatly pleased, or satisfied by something or someone that is highly honorable or creditable to oneself.",project_semantic_field,yes,366,256,49,302,no
+186,SHIN,The body,Person/Thing,The front part of the leg below the knee.,project_semantic_field,yes,217,185,24,107,no
+187,LOIN,The body,Person/Thing,The part of the body (of humans and quadrupeds) each side of the backbone between the ribs and hips.,project_semantic_field,no,0,0,0,,no
+189,HAIR (BODY),The body,Person/Thing,The terminal hair that develops on the human body during and after puberty.,project_semantic_field,yes,821,532,95,88,no
+198,GENITALIA,The body,Person/Thing,"The sexual organs: the testicles and penis of a male; or the labia, clitoris, and vagina of a female.",project_semantic_field,no,0,0,0,,no
+202,STRENGTH,The body,Person/Thing,"Muscular capacity to modify the speed of an external physical object, to deform it or to oppose another force.",project_semantic_field,yes,400,296,25,355,no
+208,NASAL MUCUS (SNOT),The body,Person/Thing,Mucus from the nose.,project_semantic_field,yes,627,394,66,39,no
+210,LIFE,The body,Person/Thing,The time between birth or conception and death.,project_semantic_field,yes,900,497,83,15,no
+226,TELL FORTUNES,Religion and belief,Action/Process,To predict information about a person's future.,project_semantic_field,no,0,0,0,,no
+250,LIGHT (COLOR),Sense perception,Property,(Of color) having a relatively small amount of color components.,project_semantic_field,yes,425,307,164,33,no
+252,FRIGHTEN,Sense perception,Action/Process,To make someone afraid or anxious.,project_semantic_field,no,0,0,0,,no
+257,WORSHIP,Religion and belief,Action/Process,To show devotion and obeisance to.,project_semantic_field,yes,311,205,48,240,no
+258,CALM,Emotions and values,Property,Having a peaceful feeling or not being upset.,project_semantic_field,no,0,0,0,,no
+268,DRIBBLE,The body,Action/Process,To let saliva flow out of one’s mouth onto one’s chin.,project_semantic_field,yes,274,196,51,137,no
+303,ABSTAIN FROM FOOD,Religion and belief,Action/Process,To refrain from eating.,project_semantic_field,yes,286,216,48,334,no
+304,PREACH,Religion and belief,Action/Process,To deliver a sermon.,project_semantic_field,yes,256,170,43,293,no
+318,FOOTPRINT,The body,Person/Thing,The impression of the foot in a soft substance such as sand or snow.,project_semantic_field,yes,484,318,66,125,no
+319,LICK,The body,Action/Process,To stroke with the tongue.,project_semantic_field,yes,1118,723,79,12,no
+320,LAME,The body,Property,"Moving with pain or difficulty on account of injury, defect or temporary obstruction of a function.",project_semantic_field,yes,469,344,61,72,no
+323,FAT (ORGANIC SUBSTANCE),The body,Person/Thing,Esters of three fatty acid chains and the alcohol glycerol which form a semi-solid substance in room temperature and occur in animals and plants.,project_semantic_field,yes,2505,1441,219,114,yes
+375,SNIFF,Sense perception,Action/Process,"To make a short, audible inhalation, through the nose, as if to smell something.",project_semantic_field,yes,324,222,54,287,no
+376,FRAGRANT,Sense perception,Property,Sweet-smelling; having a pleasant (usually strong) scent or fragrance.,project_semantic_field,yes,495,328,58,287,no
+377,LOUD,Sense perception,Property,(Of a sound) to have a high volume.,project_semantic_field,yes,476,332,140,147,no
+378,PINCH,Sense perception,Action/Process,"To squeeze a small amount of a person's skin and flesh, making it hurt.",project_semantic_field,yes,548,361,65,175,no
+379,BLUNT,Sense perception,Property,"Having a thick edge or point, as an instrument; not sharp.",project_semantic_field,yes,1999,1181,185,108,yes
+380,WRINKLED,Sense perception,Property,"Uneven, with many furrows and prominent points, often in reference to the skin or hide of animals.",project_semantic_field,yes,435,291,57,288,no
+381,BLAME,Emotions and values,Person/Thing,Accusation for something negative or undesirable.,project_semantic_field,yes,282,190,48,253,no
+385,RESPECT (SOMEBODY),Emotions and values,Action/Process,"To have respect for someone or something; to have regard for something, to observe a custom, practice, rule or right.",project_semantic_field,no,0,0,0,,no
+391,BLESS,Religion and belief,Action/Process,To make something blessed; to confer blessing upon.,project_semantic_field,yes,282,192,40,222,no
+392,MAGIC,Religion and belief,Person/Thing,"The use of rituals or actions, especially based on supernatural or occult knowledge, to manipulate or obtain information about the natural world, especially when seen as falling outside the realm of religion.",project_semantic_field,yes,539,327,52,156,no
+393,CIRCUMCISION,Religion and belief,Person/Thing,"The act of excising or amputating the prepuce (the foreskin on penises, the clitoral hood on clitorises)",project_semantic_field,no,0,0,0,,no
+394,SHAMAN (FOLK HEALER),Religion and belief,Person/Thing,A traditional (prescientific) faith healer; a member of certain tribal societies who acts as a religious medium between the concrete and spirit worlds.,project_semantic_field,yes,454,363,51,319,no
+422,NECESSITY,Cognition,Person/Thing,Something that needs to be done.,project_semantic_field,no,0,0,0,,no
+431,UPPER ARM,The body,Person/Thing,The part of the arm between the shoulder and the elbow.,project_semantic_field,yes,405,359,208,119,no
+442,FRONT TOOTH (INCISOR),The body,Person/Thing,Aeveral teeth located above and below in the mouth of mammals (including humans) to bite food off.,project_semantic_field,no,0,0,0,,no
+443,TIP (OF TONGUE),The body,Person/Thing,The front part of the tongue.,project_semantic_field,no,0,0,0,,no
+444,LONG HAIR,The body,Person/Thing,Hair that is not cut.,project_semantic_field,no,0,0,0,,no
+445,UPPER BACK,The body,Person/Thing,The upper part of the back.,project_semantic_field,no,0,0,0,,no
+446,LOWER ARM,The body,Person/Thing,The part of the arm between the elbow and the hand.,project_semantic_field,yes,403,359,210,119,no
+447,LOWER LEG,The body,Person/Thing,Part of the leg between the knee and the foot.,project_semantic_field,yes,297,265,217,107,no
+471,UPPER LEG (THIGH),The body,Person/Thing,The part of the leg between the pelvis and the knee.,project_semantic_field,yes,1647,1187,222,107,no
+475,UNTRUTH,Emotions and values,Person/Thing,A false statement made with the intention to deceive.,project_semantic_field,no,0,0,0,,no
+478,LIP,The body,Person/Thing,Either of the two fleshy protrusions around the opening of the mouth.,project_semantic_field,yes,1222,855,189,18,no
+487,SHY,Emotions and values,Property,"(For a personality) characterized by being uncomfortable with having attention drawn to them, for example when introducing oneself or when speaking in front of an audience.",project_semantic_field,yes,907,658,63,65,no
+488,MANNER,Cognition,Person/Thing,Way of performing or effecting anything.,project_semantic_field,yes,305,178,40,309,no
+489,KIDNEY,The body,Person/Thing,An organ in the body that produces urine.,extended_organ,yes,749,582,66,129,no
+494,FLIRT,Emotions and values,Action/Process,"To talk or behave amorously, without serious intentions.",project_semantic_field,no,0,0,0,,no
+495,REVENGE,Emotions and values,Action/Process,To take revenge for a perceived wrong.,project_semantic_field,no,0,0,0,,no
+497,SCAR,The body,Person/Thing,A permanent mark on the skin resulting from a wound.,project_semantic_field,yes,364,253,63,152,no
+498,CALF OF LEG,The body,Person/Thing,The fleshy backside of the lower part of the leg.,project_semantic_field,yes,609,474,62,107,no
+499,CURE,The body,Action/Process,To remedy an illness using medical or medicamentous treatment; to provide a cure for.,project_semantic_field,yes,689,448,64,155,no
+500,CRUEL,Emotions and values,Property,Indifference towards the suffering of another and even deriving a positive feeling from it.,project_semantic_field,no,0,0,0,,no
+504,LEARN,Cognition,Action/Process,"To acquire, or attempt to acquire knowledge or an ability to do something.",project_semantic_field,yes,999,675,75,310,no
+509,CERTAIN,Cognition,Property,Without any doubt or possibility of deviation.,project_semantic_field,yes,341,214,50,266,no
+510,STRONG EFFECT,Sense perception,Property,Having a strong physiological or chemical effect.,project_semantic_field,no,0,0,0,,no
+523,BACK OF HEAD,The body,Person/Thing,The back part of the head.,project_semantic_field,no,0,0,0,,no
+525,BLOOD VESSEL,The body,Person/Thing,The blood vessels are the part of the circulatory system that transports blood throughout the human body or an animal body.,project_semantic_field,no,0,0,0,,no
+528,DREADFUL,Emotions and values,Property,Causing dread; very bad.,project_semantic_field,no,0,0,0,,no
+530,FRECKLE,The body,Person/Thing,A small brownish or reddish pigmentation spot on the surface of the skin.,project_semantic_field,no,0,0,0,,no
+531,HOW MUCH,Cognition,Other,Which quantity? (for mass nouns),project_semantic_field,yes,1128,755,82,313,no
+534,HUMP,The body,Person/Thing,A hump may refer to a camel's hump containing its fat reservoir or alternatively to the curve on an upper spine that causes a hunchback.,project_semantic_field,no,0,0,0,,no
+540,PALATE,The body,Person/Thing,The palate is the roof of the mouth in humans and other mammals.,project_semantic_field,no,0,0,0,,no
+548,INFECTED,The body,Property,Referring to something that has received an infection.,project_semantic_field,no,0,0,0,,no
+549,COPULATE,The body,Action/Process,To engage in sexual intercourse.,project_semantic_field,yes,456,293,71,50,no
+551,DISLOCATE,The body,Action/Process,To (accidentally) dislodge a skeletal bone from its joint.,project_semantic_field,no,0,0,0,,no
+552,GROW UP,Cognition,Action/Process,To mature and become an adult.,project_semantic_field,no,0,0,0,,no
+571,STING,The body,Action/Process,"To hurt, usually by introducing poison or a sharp point, or both.",project_semantic_field,yes,201,174,22,243,no
+576,DANDRUFF,The body,Person/Thing,Small portion of dead skin cells shedding from the scalp.,project_semantic_field,yes,242,182,48,88,no
+577,FOREFINGER,The body,Person/Thing,The finger between thumb and long finger.,project_semantic_field,no,0,0,0,,no
+578,KISS,Emotions and values,Action/Process,To touch with the lips to express love or affection.,project_semantic_field,yes,597,440,74,12,no
+580,FUR,The body,Person/Thing,The body-hair of an animal (excluding humans) or a piece of clothing made thereof.,project_semantic_field,yes,537,355,81,88,no
+583,KIND OR POLITE,Emotions and values,Property,Being nice and giving off the impression of benevolence or keeping to a given society's standards of social manners in order to show respect.,project_semantic_field,no,0,0,0,,no
+584,DIFFICULT,Cognition,Property,"Not easy, which needs hard work, patience and effort of either the physical or mental kind.",project_semantic_field,yes,625,403,58,25,no
+590,NAKED,The body,Property,Without clothing.,project_semantic_field,yes,545,351,71,160,no
+592,PISS,The body,Action/Process,To allow urine to flow from the bladder out of the body.,project_semantic_field,yes,1114,799,209,12,no
+597,PHYSICIAN,The body,Person/Thing,"A person who has completed a study of medicine, and as such tries to diagnose and cure diseases in patients.",project_semantic_field,yes,777,483,72,156,no
+600,STRANGE,Cognition,Property,Out of the ordinary.,project_semantic_field,no,0,0,0,,no
+601,LIE (MISLEAD),Emotions and values,Action/Process,To knowingly say something that is untrue.,project_semantic_field,yes,592,388,71,305,no
+643,NEED (NOUN),Cognition,Person/Thing,The fact or an instance of feeling the lack of something.,project_semantic_field,yes,339,207,58,299,no
+655,POISON,The body,Person/Thing,"A substance which, when ingested, inhaled, or absorbed, or when applied to, injected into, or developed within the body, in relatively small amounts, may cause injury, harm, or destruction to organs, tissue, or life.",project_semantic_field,yes,512,339,56,157,no
+661,RELIGION,Religion and belief,Person/Thing,The expression of man's belief in and reverence for a superhuman power recognized as the creator and governor of the universe.,project_semantic_field,yes,222,156,31,331,no
+673,SCHOOL,Cognition,Person/Thing,An institution or building at which children and young people receive education.,project_semantic_field,yes,395,283,69,310,no
+674,MOUTH,The body,Person/Thing,Opening in the lower half of a human face which is used for food ingestion and articulation.,project_semantic_field,yes,3590,2127,242,18,yes
+675,FAECES (EXCREMENT),The body,Person/Thing,"Substance that human and animal bodies release from time to time as a little pile of waste remaining from digestion, after it has been collected in the colon.",project_semantic_field,yes,1043,730,67,128,no
+676,SHIT (DEFECATE),The body,Action/Process,To excrete faeces from one's body through the anus.,project_semantic_field,yes,933,609,189,128,no
+678,BEARD,The body,Person/Thing,"Facial hair of humans on the chin, cheeks and jaw.",project_semantic_field,yes,1343,969,99,105,no
+679,BRIGHT,Sense perception,Property,Emitting or reflecting light readily or in large amounts. [WN:679],project_semantic_field,yes,714,440,70,33,no
+685,DECIDE,Cognition,Action/Process,"To reach, make, or come to a decision about something.",project_semantic_field,no,0,0,0,,no
+686,EASY,Cognition,Property,Requiring little skill or effort; posing no difficulty.,project_semantic_field,yes,615,393,56,34,no
+688,LUNG,The body,Person/Thing,A biological organ that extracts oxygen from the air.,extended_organ,yes,1613,1065,202,34,no
+698,WISE,Cognition,Property,Showing good judgement or the benefit of experience.,project_semantic_field,yes,339,225,54,307,no
+699,SAD,Emotions and values,Property,Feeling mentally uncomfortable because something is missing or wrong.,key_embodied_target,yes,380,314,163,369,no
+704,CLEAN,Sense perception,Property,Not dirty.,project_semantic_field,yes,943,617,159,33,no
+706,DARK,Sense perception,Property,Having an absolute or (more often) relative lack of light.,project_semantic_field,yes,1253,870,211,35,no
+707,REMEMBER,Cognition,Action/Process,To recall from memory.,project_semantic_field,yes,856,605,73,308,no
+708,SHINE,Sense perception,Action/Process,To emit light.,project_semantic_field,yes,640,386,74,33,no
+709,TEACH,Cognition,Action/Process,To pass on knowledge and skills.,project_semantic_field,yes,856,581,76,310,no
+716,GROAN,Emotions and values,Action/Process,"To utter a low, guttural sound of frustration.",project_semantic_field,yes,548,388,67,134,no
+717,SWEET,Sense perception,Property,Having the taste characteristic of sugar or honey.,project_semantic_field,yes,1464,943,188,290,no
+720,GOOD LUCK,Emotions and values,Person/Thing,Something positive that happens to someone by chance.,project_semantic_field,yes,315,191,44,298,no
+727,WHICH,Cognition,Other,What one or ones (of those mentioned or implied).,project_semantic_field,yes,720,491,65,304,no
+753,PUPIL (STUDENT),Cognition,Person/Thing,A student under the supervision of a teacher or professor.,project_semantic_field,yes,317,203,48,311,no
+763,SKIN,The body,Person/Thing,"The tissue forming the outer covering of the vertebrate body: it consists of two layers, the outermost of which may be covered with hair, scales, feathers, etc. It is mainly protective and sensory in function.",project_semantic_field,yes,3722,2055,241,88,yes
+766,MENSTRUATION,The body,Person/Thing,The period in the menstrual cycle when the endometrium is shed when conception did not take place.,project_semantic_field,no,0,0,0,,no
+767,CORPSE,The body,Person/Thing,A dead body.,project_semantic_field,yes,640,454,61,104,no
+781,FEAR (FRIGHT),Emotions and values,Person/Thing,An emotion experienced in anticipation of some specific pain or danger.,project_semantic_field,yes,559,366,72,297,no
+785,STRONG,The body,Property,Capable of producing great physical force.,project_semantic_field,yes,1102,648,213,147,no
+793,BOIL (OF SKIN),The body,Person/Thing,"A painful, local inflammation of the skin, caused by infection of a hair follicle. Usually, a hard core and pus are present.",project_semantic_field,yes,541,390,75,152,no
+796,NIPPLE,The body,Person/Thing,"The projection of a mammary gland from which, on female mammals, milk can be secreted.",project_semantic_field,yes,474,311,131,126,no
+797,TESTICLES,The body,Person/Thing,"The male sex gland that produces sperm and male hormones, found in some types of animals and humans.",project_semantic_field,yes,889,610,173,131,no
+798,JAW,The body,Person/Thing,"Either of the two opposable structures forming, or near the entrance to, the mouth.",project_semantic_field,yes,691,473,79,113,no
+799,WRIST,The body,Person/Thing,The flexible and narrower connection between the forearm and the hand.,project_semantic_field,yes,459,345,68,119,no
+800,THIGH,The body,Person/Thing,The area between the pelvis and buttocks and the knee.,project_semantic_field,yes,394,256,18,111,no
+801,RIB,The body,Person/Thing,One of the long curved bones which form the rib cage.,project_semantic_field,yes,1060,787,82,6,no
+802,ADAM'S APPLE,The body,Person/Thing,A lump at the front of the neck.,project_semantic_field,no,0,0,0,,no
+803,ANKLE,The body,Person/Thing,A joint formed where the foot and the leg meet.,project_semantic_field,yes,647,499,86,32,no
+804,WOMB,The body,Person/Thing,"The major female reproductive organ of most mammals, including humans. It is a large muscle enveloping the phoetus during pregnancy.",project_semantic_field,yes,441,315,59,130,no
+805,SPINE,The body,Person/Thing,"The body part that consists of a row of vertebrae, that support the head and torso and that forms a canal for nerves.",project_semantic_field,yes,392,280,68,111,no
+811,SOUL,Religion and belief,Person/Thing,In philosophical or religious belief the immaterial part of a human being.,key_embodied_target,yes,772,505,69,36,no
+819,STOMACH,The body,Person/Thing,"An organ in the body, involved in digestion of food.",core_5_organ,yes,1090,715,96,130,no
+822,HOW MANY,Cognition,Other,Which quantity?,project_semantic_field,no,0,0,0,,no
+823,SORCERER,Religion and belief,Person/Thing,A male person who practices magic.,project_semantic_field,no,0,0,0,,no
+824,WITCH,Religion and belief,Person/Thing,A female person who practices magic.,project_semantic_field,no,0,0,0,,no
+825,AWAKE,The body,Property,Not sleeping.,project_semantic_field,no,0,0,0,,no
+834,BUTTOCKS,The body,Person/Thing,The fleshy part of the human body that one sits on.,project_semantic_field,yes,1248,814,173,111,no
+837,BLUE,Sense perception,Property,"Having the pure color of a clear sky; the primary color between green and violet in the visible spectrum, an effect of light with a wavelength between 450 and 500 nm.",project_semantic_field,yes,1035,698,180,162,no
+839,ERR,Cognition,Action/Process,To make a mistake.,project_semantic_field,no,0,0,0,,no
+844,KIND (THING),Cognition,Person/Thing,A category of things distinguished by a common characteristic or quality.,project_semantic_field,no,0,0,0,,no
+852,PRIEST,Religion and belief,Person/Thing,"A minister of the Catholic church empowered to administer the sacraments, most particularly that of the Eucharist or Holy Communion, as well as those of confession and extreme unction.",project_semantic_field,yes,327,208,52,156,no
+853,ALTAR,Religion and belief,Person/Thing,Table for religious ceremonies.,project_semantic_field,yes,213,141,31,332,no
+860,CAUSE,Cognition,Person/Thing,That which brings about any condition or produces any effect.,project_semantic_field,yes,317,189,46,222,no
+870,BREATH,The body,Person/Thing,The air inhaled and exhaled through the lungs.,project_semantic_field,yes,676,439,71,133,no
+878,HELL,Religion and belief,Person/Thing,"In various religions, the place where sinners are said to go after death.",project_semantic_field,yes,390,282,52,41,no
+879,COUGH,The body,Action/Process,"To force air from the lungs out the mouth, sometimes involuntarily, accompanied by a rough sound.",project_semantic_field,yes,1721,1172,210,39,no
+887,BITTER,Sense perception,Property,Having an acrid taste.,project_semantic_field,yes,1381,907,193,180,no
+888,POISONOUS,The body,Property,That acts like a poison.,project_semantic_field,no,0,0,0,,no
+905,BORING,Emotions and values,Property,Causing boredom.,project_semantic_field,no,0,0,0,,no
+910,DEATH,The body,Person/Thing,The end of life.,project_semantic_field,yes,322,281,21,104,no
+911,TEMPLE,Religion and belief,Person/Thing,A house of worship and spiritual activities.,project_semantic_field,yes,396,234,47,70,no
+918,INCLINATION,Emotions and values,Person/Thing,A likelihood of behaving in a particular way or going in a particular direction.,project_semantic_field,no,0,0,0,,no
+923,LOVE,Emotions and values,Action/Process,To have an intense feeling of affection and care towards another person.,project_semantic_field,yes,1046,655,93,299,no
+928,EMBRACE,Emotions and values,Action/Process,To squeeze someone in one's arms.,project_semantic_field,yes,557,414,61,165,no
+946,BLOOD,The body,Person/Thing,A fluid connective tissue consisting of the plasma and cells that circulate in the blood vessels.,extended_organ,yes,3517,2138,246,106,yes
+980,HEEL,The body,Person/Thing,The part of the human foot on the backside where it becomes the leg.,project_semantic_field,yes,984,741,87,107,no
+981,ELBOW,The body,Person/Thing,The joint between arm and forearm.,project_semantic_field,yes,1616,1080,112,119,no
+989,CLEAR,Cognition,Property,Free of ambiguity or doubt.,project_semantic_field,yes,347,213,46,33,no
+996,DEAF,The body,Property,"Not having the faculty of hearing, or only having a restricted capability to hear.",project_semantic_field,yes,761,537,79,159,no
+999,JOINT,The body,Person/Thing,Any part of the body where two bones join.,project_semantic_field,no,0,0,0,,no
+1000,ANXIETY,Emotions and values,Person/Thing,"An unpleasant complex combination of emotions that includes fear, apprehension and worry, and is often accompanied by physical sensations such as palpitations, nausea, chest pain and/or shortness of breath.",project_semantic_field,yes,355,216,55,298,no
+1004,MUSCLE,The body,Person/Thing,An organ formed by contractile tissue that moves other organs.,project_semantic_field,no,0,0,0,,no
+1014,OR,Cognition,Other,[Conjunction that indicates an alternative.],project_semantic_field,yes,420,259,61,312,no
+1017,APPEARANCE,The body,Person/Thing,The outward or visible aspect of a person or thing.,project_semantic_field,no,0,0,0,,no
+1018,MEMORY,Cognition,Person/Thing,The ability of an organism to record information combined with the facility of recall.,project_semantic_field,no,0,0,0,,no
+1028,YAWN,The body,Action/Process,"To open the mouth widely and take a long, deep breath because of tiredness or boredom.",project_semantic_field,yes,1428,988,177,133,yes
+1030,NECESSARY,Cognition,Other,Needed for a purpose or a reason.,project_semantic_field,no,0,0,0,,no
+1031,ON PURPOSE,Emotions and values,Other,(Doing or feeling something) in a deliberate or controlled way.,project_semantic_field,no,0,0,0,,no
+1035,GOOD,Emotions and values,Property,Having desired or positive qualities.,project_semantic_field,yes,3723,2085,245,149,yes
+1037,ELF,Religion and belief,Person/Thing,"A mythical creature of Germanic mythology. In Norse mythology they were originally minor gods of nature and fertility. They are often pictured as youthful-seeming men and women of great beauty living in forests and other natural places, underground, or in wells and springs. They have been portrayed to be long-lived or immortal and they have magical powers attributed to them.",project_semantic_field,no,0,0,0,,no
+1038,TEACHER,Cognition,Person/Thing,"A person who passes on knowledge, especially one employed in a school.",project_semantic_field,yes,505,311,66,311,no
+1039,SHOW,Sense perception,Action/Process,To have somebody see something.,project_semantic_field,yes,711,483,80,293,no
+1040,HAIR,The body,Person/Thing,"The hair on humans, usually on the head but also including the hair on the body.",project_semantic_field,yes,2046,1492,223,88,yes
+1049,MOLAR TOOTH,The body,Person/Thing,A tooth located in the back of the mouth used for crushing and grinding food.,project_semantic_field,yes,338,244,54,18,no
+1052,LIGHT (WEIGHT),Sense perception,Property,"With a small mass, little weight or density; the opposite of heavy.",project_semantic_field,yes,1077,739,177,34,no
+1054,SMALLPOX,The body,Person/Thing,A highly contagious viral disease characterized by fever and weakness and skin eruption with pustules that form scabs that slough off leaving scars.,project_semantic_field,yes,342,257,10,407,no
+1078,MAIN,Cognition,Other,The most important element.,project_semantic_field,no,0,0,0,,no
+1079,FEEL,Sense perception,Action/Process,To be in some emotional state.,project_semantic_field,yes,302,208,56,291,no
+1080,VULGAR,Emotions and values,Property,"Rude and likely to offend, using allusions on the sexual level.",project_semantic_field,no,0,0,0,,no
+1087,CONCEIVE,The body,Action/Process,To become pregnant.,project_semantic_field,yes,261,179,49,145,no
+1090,BE BORN,The body,Action/Process,To start living.,project_semantic_field,yes,634,431,76,145,no
+1091,SALTY,Sense perception,Property,Containing salt.,project_semantic_field,yes,775,554,198,180,no
+1092,HOPE,Emotions and values,Action/Process,To want something to happen or the belief in the possibility that something one wants will happen.,project_semantic_field,yes,236,155,39,299,no
+1101,SUFFER,The body,Action/Process,"To physically feel a damage, a pain, a disease or a punishment.",project_semantic_field,no,0,0,0,,no
+1103,SACRIFICE,Religion and belief,Person/Thing,Something surrendered or lost in order to gain an objective.,project_semantic_field,yes,575,409,49,333,no
+1106,FALL ASLEEP,The body,Action/Process,To go to sleep; to change from waking state to sleeping state.,project_semantic_field,no,0,0,0,,no
+1109,WOUND,The body,Person/Thing,"A type of injury in which in skin or tisue is torn, cut,  punctured or otherwise hurt.",project_semantic_field,yes,651,409,76,152,no
+1112,SUCCEED,Cognition,Action/Process,To attain a desired goal.,project_semantic_field,no,0,0,0,,no
+1117,LIKE,Emotions and values,Action/Process,"To enjoy, be in favor/favour of.",project_semantic_field,yes,274,197,21,299,no
+1120,HONEST,Emotions and values,Property,Not disposed to cheat or defraud.,project_semantic_field,no,0,0,0,,no
+1121,SECRET,Cognition,Property,Being or kept hidden from public perception.,project_semantic_field,yes,287,196,49,35,no
+1123,PREGNANT,The body,Property,Carrying developing offspring within the body.,project_semantic_field,yes,612,463,68,145,no
+1125,BALD,The body,Property,Without hair on the head.,project_semantic_field,yes,427,298,67,158,no
+1129,PAINFUL,Sense perception,Property,"Full of pain; causing uneasiness or distress, either physical or mental.",project_semantic_field,yes,1186,745,66,150,no
+1137,TENDON,The body,Person/Thing,Tissue that connects muscle to bone.,project_semantic_field,yes,387,316,36,23,no
+1138,FAIRY,Religion and belief,Person/Thing,"One of a class of female supernatural beings, generally conceived as having a diminutive human form and possessing magical powers.",project_semantic_field,no,0,0,0,,no
+1140,FATIGUE,The body,Person/Thing,A state of physical and/or mental weakness and a lack of vigor.,project_semantic_field,no,0,0,0,,no
+1141,PITY,Emotions and values,Person/Thing,"Deep awareness of the suffering of another, coupled with the wish to relieve it.",project_semantic_field,yes,318,211,53,298,no
+1142,URINE,The body,Person/Thing,"Liquid excrement consisting of water, salts and urea, which is made in the kidneys, stored in the bladder, then released through the urethra.",project_semantic_field,yes,905,615,25,12,no
+1148,BRUISE,The body,Person/Thing,A collection of blood in the body tissue outside the blood vessels,project_semantic_field,yes,402,287,48,152,no
+1152,BEGET,The body,Action/Process,(Especially of a male parent) to procreate or generate.,project_semantic_field,yes,251,182,51,145,no
+1157,BECAUSE,Cognition,Other,Conjunction initiating a causal phrase.,project_semantic_field,yes,795,501,162,222,no
+1159,FART,The body,Action/Process,To emit digestive gases through the anus.,project_semantic_field,yes,653,443,131,142,no
+1162,INTENTION,Cognition,Person/Thing,An anticipated outcome that is intended to obtain or that guides your planned actions.,key_embodied_target,yes,324,177,45,296,no
+1165,MOUSTACHE,The body,Person/Thing,A growth of facial hair between the nose and the upper lip.,project_semantic_field,yes,195,160,23,105,no
+1173,EYEBROW,The body,Person/Thing,The hair that grows over the bone ridge above the eye socket.,project_semantic_field,yes,755,587,71,115,no
+1175,GHOST,Religion and belief,Person/Thing,The visible disembodied soul of a dead person.,project_semantic_field,yes,760,503,66,36,no
+1177,DIARRHEA,The body,Person/Thing,A condition in which the sufferer has frequent and watery bowel movements.,project_semantic_field,no,0,0,0,,no
+1178,NOSTRIL,The body,Person/Thing,Either of the two orifices located on the nose (or on the beak of a bird); used as a passage for air and other gases to travel the nasal passages.,project_semantic_field,yes,308,237,65,18,no
+1182,NOISE,Sense perception,Person/Thing,"Sound which is unwanted, either because of its effects on humans, its effect on fatigue or malfunction of physical equipment, or its interference with the perception or detection of other sounds.",project_semantic_field,yes,167,131,22,116,no
+1183,PALM OF HAND,The body,Person/Thing,The inner and somewhat concave part of the human hand that extends from the wrist to the bases of the fingers.,project_semantic_field,yes,1039,701,85,120,no
+1189,ULCER,The body,Person/Thing,"An open sore of the skin, eyes or mucous membrane, often caused by an initial abrasion and generally maintained by an inflammation and/or an infection.",project_semantic_field,no,0,0,0,,no
+1201,FEATHER,The body,Person/Thing,"A branching, hair-like structure that grows on the skin of birds and protects them against coldness and water and allows their wings to create lift.",project_semantic_field,yes,2480,1460,228,88,yes
+1205,TONGUE,The body,Person/Thing,"The flexible muscular organ in the mouth that is used to move food around, for tasting and that is moved into various positions to modify the flow of air from the lungs in order to produce different sounds.",project_semantic_field,yes,3499,2122,243,116,yes
+1210,HEAVY,Sense perception,Property,"Of a physical object, having great weight.",project_semantic_field,yes,3090,1812,230,262,yes
+1220,TAIL,The body,Person/Thing,The appendage of an animal that is attached to its posterior and near the anus.,project_semantic_field,yes,3535,1944,233,110,yes
+1221,NOSE,The body,Person/Thing,The organ of the face used to breath and smell.,project_semantic_field,yes,3547,2133,244,18,yes
+1222,PENIS,The body,Person/Thing,The male sexual organ for copulation and urination; the tubular portion of the male genitalia (excluding the scrotum).,project_semantic_field,yes,1537,1006,194,132,no
+1223,HEART,The body,Person/Thing,A muscular organ that pumps blood through the body.,core_5_organ,yes,2515,1539,234,36,no
+1224,LIVER,The body,Person/Thing,"A large organ in the body that stores and metabolizes nutrients, destroys toxins and produces bile. Responsible for thousands of biochemical reactions.",core_5_organ,yes,3005,1850,234,128,yes
+1230,DIRTY,Sense perception,Property,Covered with or containing unpleasant substances such as dirt or grime.,project_semantic_field,yes,2625,1427,210,295,yes
+1232,WARM,Sense perception,Property,"Having a temperature slightly higher than usual, still pleasant.",project_semantic_field,yes,1659,942,101,151,yes
+1234,SMOOTH,Sense perception,Property,Not rough; having a surface texture that lacks friction.,project_semantic_field,yes,1466,805,181,148,no
+1235,WHO,Cognition,Other,What person or people; which person or people.,project_semantic_field,yes,3135,1856,239,304,yes
+1236,WHAT,Cognition,Other,Which thing.,project_semantic_field,yes,3157,1859,240,304,yes
+1237,WHERE,Cognition,Other,At what place?,project_semantic_field,yes,3252,1677,234,304,yes
+1238,WHEN,Cognition,Other,At what time?,project_semantic_field,yes,2300,1330,209,312,yes
+1239,HOW,Cognition,Other,In what way?,project_semantic_field,yes,2289,1299,215,304,yes
+1247,EAR,The body,Person/Thing,"The organ of hearing, consisting of the pinna, auditory canal, eardrum, malleus, incus, stapes and cochlea.",project_semantic_field,yes,3513,2128,243,89,yes
+1248,EYE,The body,Person/Thing,"The organ that is sensitive to light, which it converts to electrical signals passed to the brain, by which means animals and humans see.",project_semantic_field,yes,3562,2132,245,113,yes
+1251,BELLY,The body,Person/Thing,"The lower part of the front of the torso (or a comparable part of an animal), confined by the upper side by the midriff and the lowerside by the pelvis. Contains the intestines.",core_5_organ,yes,3094,1828,237,130,yes
+1256,HEAD,The body,Person/Thing,"The part of the body of an animal or human which contains the brain, mouth and main sense organs.",core_5_organ,yes,3667,2132,244,112,yes
+1257,WING,The body,Person/Thing,"The appendage of an animal's (bird, bat, insect) body that enables it to fly in the air.",project_semantic_field,yes,3097,1785,231,88,yes
+1258,FINGERNAIL,The body,Person/Thing,"The hard, flat, translucent covering near the tip of a human finger, useful for scratching and fine manipulation.",project_semantic_field,yes,2584,1486,225,123,no
+1268,YES,Cognition,Other,A word used to show agreement or affirmation of something.,project_semantic_field,yes,935,538,83,266,no
+1269,NO,Cognition,Other,A word used to show disagreement of something.,project_semantic_field,yes,2065,1189,125,160,no
+1270,WHY,Cognition,Other,For what reason.,project_semantic_field,yes,806,524,191,304,no
+1271,DELIGHT,Emotions and values,Action/Process,To give pleasure to; to make happy or satisfied.,project_semantic_field,no,0,0,0,,no
+1277,HAND,The body,Person/Thing,That part of the fore limb below the forearm or wrist in primates (including humans).,project_semantic_field,yes,3176,1885,243,119,yes
+1278,VOMIT,The body,Action/Process,To regurgitate the contents of the stomach.,project_semantic_field,yes,2755,1672,219,138,yes
+1285,IMPORTANT,Emotions and values,Property,Having relevant and crucial value.,project_semantic_field,no,0,0,0,,no
+1286,HOT,Sense perception,Property,Having a very high temperature.,project_semantic_field,yes,2490,1442,232,151,no
+1287,COLD,Sense perception,Property,Having a low temperature.,project_semantic_field,yes,3788,2002,243,39,yes
+1291,BACK,The body,Person/Thing,"The rear of body, especially the part between the neck and the end of the spine and opposite the chest and belly.",project_semantic_field,yes,2893,1700,225,111,yes
+1292,BAD,Emotions and values,Property,Not good; unfavorable; negative.,project_semantic_field,yes,3521,1983,240,306,no
+1293,MISTAKE,Emotions and values,Person/Thing,"A mistake, an oversight, a slight; usually apologetic, referring to one's own failures.",project_semantic_field,yes,561,356,66,253,no
+1297,LEG,The body,Person/Thing,The limb of an animal (including humans) that extends from the groin to the ankle.,project_semantic_field,yes,3205,1881,143,107,no
+1301,FOOT,The body,Person/Thing,The part of a human’s body below the ankle that is used in order to stand and walk.,project_semantic_field,yes,3229,1852,237,107,no
+1303,FINGER,The body,Person/Thing,One of the long extremities of the hand that is used for gripping objects.,project_semantic_field,yes,1729,1169,217,122,no
+1308,DOUBT,Cognition,Person/Thing,Uncertainty about the truth or accuracy of a matter.,project_semantic_field,yes,263,173,42,308,no
+1310,CLEVER,Cognition,Property,Mentally agile.,project_semantic_field,yes,582,336,62,307,no
+1314,QUIET,Sense perception,Property,With little or no sound; denoting absence of disturbing noise.,project_semantic_field,yes,351,304,163,292,no
+1319,COWARD,Emotions and values,Person/Thing,A person who lacks courage.,project_semantic_field,no,0,0,0,,no
+1333,NECK,The body,Person/Thing,"The part of the body (found in some animals, including humans) that connects the head and the trunk.",project_semantic_field,yes,3413,2027,238,117,yes
+1334,GUTS,The body,Person/Thing,The internal organs of an animal or human.,extended_organ,yes,613,357,33,130,no
+1335,WHITE,Sense perception,Property,Bright and colourless; reflecting equal quantities of all frequencies of visible light.,project_semantic_field,yes,3653,2124,245,33,yes
+1346,THROAT,The body,Person/Thing,The front part of the neck.,project_semantic_field,yes,1837,1163,212,117,no
+1347,NAPE (OF NECK),The body,Person/Thing,The back part of the neck.,project_semantic_field,yes,1053,722,98,117,no
+1349,CHURCH,Religion and belief,Person/Thing,A building where Christian religious activities take place.,project_semantic_field,no,0,0,0,,no
+1355,LAUGH,Emotions and values,Action/Process,"To express pleasure, mirth or derision by peculiar movement of the muscles of the face, particularly of the mouth, causing a lighting up of the face and eyes, and usually accompanied by the emission of explosive or chuckling sounds from the chest and throat.",project_semantic_field,yes,3212,1946,226,300,yes
+1364,HEALTHY,The body,Property,In good physical and mental condition; free from disease.,project_semantic_field,yes,792,462,79,149,no
+1371,KNEE,The body,Person/Thing,"In man, the joint in the middle part of the leg.",project_semantic_field,yes,2566,1606,229,119,no
+1372,MEDICINE,The body,Person/Thing,A substance which specifically promotes healing.,project_semantic_field,yes,1463,920,98,157,no
+1380,TOOTH,The body,Person/Thing,"A hard, calcareous structure present in the mouth of many vertebrate animals (including humans), generally used for eating.",project_semantic_field,yes,3494,2113,243,18,yes
+1389,TOE,The body,Person/Thing,One of the extremities of the foot.,project_semantic_field,yes,1101,779,171,122,no
+1390,WRONG,Emotions and values,Property,Not correct.,project_semantic_field,yes,626,413,126,253,no
+1393,HORN (ANATOMY),The body,Person/Thing,A hard growth of keratin that protrudes from the top of the head of certain animals.,project_semantic_field,yes,1674,1006,188,109,no
+1394,BONE,The body,Person/Thing,"Any of the components of an endoskeleton, consisting mainly of calcium phosphate, collagen and cells.",project_semantic_field,yes,3524,2124,240,107,yes
+1396,SHARP,Sense perception,Property,Having the ability to cut easily.,project_semantic_field,yes,2926,1668,207,265,yes
+1397,DULL,Sense perception,Property,Lacking the ability to cut easily; not sharp.,project_semantic_field,no,0,0,0,,no
+1398,DRY,Sense perception,Property,(Almost) free from liquid or moisture.,project_semantic_field,yes,3396,1901,224,294,yes
+1402,BREAST,The body,Person/Thing,The fleshy organ on the chest of a sexually mature human female containing mammary glands.,project_semantic_field,yes,3367,1983,242,126,yes
+1403,BITE,The body,Action/Process,Clamping the teeth hard on something.,project_semantic_field,yes,3256,1880,239,139,yes
+1407,BREATHE,The body,Action/Process,"To repeatedly draw air into, and expel it from, the lungs, in order to extract oxygen from it and excrete waste products.",project_semantic_field,yes,2397,1409,202,133,yes
+1408,HEAR,Sense perception,Action/Process,"To perceive sound with the ear, without necessarily paying attention to it.",project_semantic_field,yes,3377,1995,234,291,yes
+1409,SEE,Sense perception,Action/Process,"To perceive [images] with the eye, without necessarily paying attention to them.",project_semantic_field,yes,3650,2060,242,249,yes
+1410,KNOW (SOMETHING),Cognition,Action/Process,To be sure about something or be acquainted with something.,project_semantic_field,yes,2834,1675,235,291,yes
+1412,RUDE,Emotions and values,Property,Bad mannered.,project_semantic_field,no,0,0,0,,no
+1413,PLAY,Emotions and values,Action/Process,To act in a manner such that one has fun; to engage in playful activities expressly for the purpose of recreation.,project_semantic_field,yes,1595,927,102,300,no
+1415,THINK (REFLECT),Cognition,Action/Process,"To actively and consciously use one's mental powers, usually to form ideas.",project_semantic_field,yes,2737,1547,218,308,no
+1417,KILL,The body,Action/Process,To put to death; to end a life.,project_semantic_field,yes,3310,1871,235,44,yes
+1419,FEAR (BE AFRAID),Emotions and values,Action/Process,To be scared of; to have an uncontrollable emotion of anxiety about something that causes a scared reaction or frightening impression.,project_semantic_field,yes,2339,1480,111,245,yes
+1422,BE ALIVE,The body,Action/Process,To be alive; to have a life.,project_semantic_field,yes,2727,1420,229,15,yes
+1424,YELLOW,Sense perception,Property,"Having the colour of a yolk, a lemon or gold.",project_semantic_field,yes,2934,1708,228,182,yes
+1425,GREEN,Sense perception,Property,"Having green as its colour; having the hue of that portion of the visible spectrum lying between yellow and blue, evoked in the human observer by radiant energy with wavelengths of approximately 490 to 570 nanometers.",project_semantic_field,yes,2628,1491,221,162,yes
+1427,BEAUTIFUL,Emotions and values,Property,"Having nice or positive properties (specifically with regard to the senses, and most commonly, that of sight).",project_semantic_field,yes,1058,672,164,149,no
+1436,SCRATCH,The body,Action/Process,To rub or scrape (a part of the body) with a sharp object (e.g. to relieve an itching).,project_semantic_field,yes,2050,1231,93,153,yes
+1440,SPIT,The body,Action/Process,To forcefully evacuate saliva from the mouth.,project_semantic_field,yes,2503,1509,226,137,yes
+1451,SMILE,Emotions and values,Action/Process,"To make an upwards movement of the sides of the mouth, that indicates happiness or satisfaction.",project_semantic_field,yes,343,260,54,300,no
+1459,IF,Cognition,Other,[The introduction of a condition or decision.],project_semantic_field,yes,1321,761,157,312,yes
+1463,DRUNK,The body,Property,Being in a temporary state in which one's physical and mental faculties are impaired due to excessive consumption of alcohol.,project_semantic_field,yes,575,371,65,157,no
+1466,EXACT,Emotions and values,Property,Without diversion from the desired or agreed specification; neither exceeding nor failling short in any way.,project_semantic_field,no,0,0,0,,no
+1473,FIST,The body,Person/Thing,The closed hand with the fingers on the palm.,project_semantic_field,yes,177,138,5,404,no
+1480,BODY,The body,Person/Thing,The physical structure of a human or animal.,project_semantic_field,yes,1520,1022,208,104,no
+1482,SHOULDER,The body,Person/Thing,"One side of the top of the torso, where an arm attaches or joins.",project_semantic_field,yes,2717,1708,135,118,yes
+1492,DUMB,The body,Property,Unable to speak; lacking power of speech.,project_semantic_field,no,0,0,0,,no
+1494,DIE,The body,Action/Process,To cease to live.,project_semantic_field,yes,3735,2090,243,104,no
+1495,HAPPY,Emotions and values,Property,"Having a feeling of satisfaction, enjoyment or well-being, often arising from a positive situation or set of circumstances.",project_semantic_field,yes,904,556,177,299,no
+1503,SALIVA,The body,Person/Thing,A secretion from the salivary glands (found in the mouth) that can be spat out.,project_semantic_field,yes,829,527,29,406,no
+1505,SPERM,The body,Person/Thing,Men's semen.,project_semantic_field,no,0,0,0,,no
+1510,CHIN,The body,Person/Thing,"The bottom of the face, below the mouth.",project_semantic_field,yes,1475,1009,94,113,no
+1513,THINK (BELIEVE),Cognition,Action/Process,"To have as opinion, belief, or idea.",project_semantic_field,yes,2265,1389,216,308,no
+1518,STUPID,Cognition,Property,Lacking in intelligence.,project_semantic_field,yes,909,544,77,159,no
+1521,SEEM,Cognition,Action/Process,To have a given outward appearance.,project_semantic_field,yes,387,245,59,273,no
+1523,FORGET,Cognition,Action/Process,To lose memory of something.,project_semantic_field,yes,1197,832,85,244,no
+1528,FORGIVE,Emotions and values,Action/Process,To stop blaming someone for an offense.,project_semantic_field,yes,364,246,57,222,no
+1534,FEVER,The body,Person/Thing,A higher than normal temperature of a person (or generally a mammal).,project_semantic_field,yes,576,391,68,151,no
+1536,UNDERSTAND,Cognition,Action/Process,To be aware of the meaning of.,project_semantic_field,yes,591,391,75,291,no
+1540,EYELASH,The body,Person/Thing,"One of the hairs that grows on the eyelid, around the eyes.",project_semantic_field,yes,504,386,70,115,no
+1548,UGLY,Emotions and values,Property,Not good looking.,project_semantic_field,yes,715,488,139,306,no
+1552,GLOOMY,Emotions and values,Property,A bit sad.,project_semantic_field,no,0,0,0,,no
+1558,SIMILAR,Sense perception,Property,"Having some particular qualities or characteristics in common, but not all of them.",project_semantic_field,yes,473,282,68,273,no
+1560,FACE,The body,Person/Thing,"The front part of the head, featuring the eyes, nose, and mouth and the surrounding area.",project_semantic_field,yes,1418,908,96,113,no
+1562,MIND,Cognition,Person/Thing,The ability for rational thought.,key_embodied_target,yes,474,290,62,296,no
+1564,LAZY,The body,Property,Unwilling to do work or make an effort.,project_semantic_field,yes,893,619,83,148,no
+1565,HEAVEN,Religion and belief,Person/Thing,"Outer space visible from the Earth's surface, infinitely extending above us and limited by the horizon.",project_semantic_field,yes,516,351,62,26,no
+1572,SURPRISED,Emotions and values,Property,Feeling that something unexpected has happened.,project_semantic_field,yes,350,197,56,297,no
+1577,AND,Cognition,Other,Used to connect two homogeneous words or phrases.,project_semantic_field,yes,1573,899,108,40,yes
+1583,BRAIN,The body,Person/Thing,The organ of the central nervous system of an animal or human located in the skull that controls the actions and thoughts of the animal or human.,extended_organ,yes,1466,974,182,114,no
+1584,BLISTER,The body,Person/Thing,"A small bubble on the skin, that contains watery fluid and is caused by heat, pressure or infection.",project_semantic_field,yes,311,216,52,152,no
+1585,SLEEP,The body,Action/Process,To rest in a state of decreased consciousness and reduced metabolism.,project_semantic_field,yes,3597,2080,243,140,yes
+1586,SMELL (PERCEIVE),Sense perception,Action/Process,To perceive the presence of molecules in the air by inhaling them through the nose.,project_semantic_field,yes,2896,1693,220,287,yes
+1587,SMELL (STINK),Sense perception,Action/Process,To give off a smell that can be perceived by the nose.,project_semantic_field,yes,1209,724,205,287,no
+1592,CHEST,The body,Person/Thing,The portion of the body from the base of the neck to the top of the abdomen; the thorax.,extended_organ,yes,1705,1140,105,126,no
+1601,WEAK,The body,Property,Lacking in force or ability.,project_semantic_field,yes,978,613,177,148,no
+1602,WAKE UP,The body,Action/Process,To stop sleeping.,project_semantic_field,yes,773,490,84,141,no
+1603,MOSQUE,Religion and belief,Person/Thing,A place of worship for followers of the Islamic faith.,project_semantic_field,no,0,0,0,,no
+1604,TEMPLES,The body,Person/Thing,The region of the skull on either side of the forehead.,project_semantic_field,yes,251,182,48,113,no
+1605,SKULL,The body,Person/Thing,The main bone of the head; the cranium.,project_semantic_field,yes,382,275,58,112,no
+1607,HATE,Emotions and values,Action/Process,To dislike intensely; to feel strong hostility towards.,project_semantic_field,yes,644,447,61,301,no
+1608,LISTEN,Sense perception,Action/Process,To perceive with the ear (paying attention to what is heard).,project_semantic_field,yes,824,579,75,291,no
+1609,IDEA,Cognition,Person/Thing,A plan or notion that is formed and exists in the mind as a result of mental activity.,project_semantic_field,yes,320,169,46,296,no
+1613,COLOR,Sense perception,Person/Thing,"An attribute of things that results from the light they reflect, transmit, or emit in so far as this light causes a visual sensation that depends on its wavelengths.",project_semantic_field,yes,250,188,41,187,no
+1621,SNEEZE,The body,Action/Process,"To expel air rapidly as a reflex, usually induced by an irritation in the nose.",project_semantic_field,yes,1067,795,183,135,no
+1625,DEAD,The body,Property,Not alive; lacking life.,project_semantic_field,no,0,0,0,,no
+1626,EXPLAIN,Cognition,Action/Process,"To inform about the reason for something, how something works, or how to do something.",project_semantic_field,yes,410,316,52,293,no
+1638,TRUTH,Emotions and values,Person/Thing,That which conforms to reality.,project_semantic_field,yes,227,193,22,266,no
+1651,TEAR (OF EYE),Emotions and values,Person/Thing,A drop of liquid produced from the eyes by crying or irritation.,project_semantic_field,yes,842,611,81,225,no
+1653,BLIND,The body,Property,Unable to see.,project_semantic_field,yes,758,552,84,108,no
+1655,BLINK,The body,Action/Process,"To make a quick wink of one or both eyelids, often repeatedly.",project_semantic_field,yes,426,272,61,108,no
+1657,TRUE,Emotions and values,Property,Concurring with a given set of facts.,project_semantic_field,yes,811,507,85,266,no
+1658,PUPIL,The body,Person/Thing,Contractile aperture in iris.,project_semantic_field,no,0,0,0,,no
+1666,MUTE,The body,Property,Not making a sound.,project_semantic_field,yes,334,252,56,159,no
+1668,GRIEF,Emotions and values,Person/Thing,"Mental suffering or pain caused by injury, loss, or despair.",key_embodied_target,yes,627,389,70,298,no
+1673,ARM,The body,Person/Thing,"The upper limb, extending from the shoulder to the wrist and sometimes including the hand.",project_semantic_field,yes,1910,1200,113,119,no
+1681,WAIST,The body,Person/Thing,"In human beings, the part between the thorax and hips.",project_semantic_field,yes,523,381,61,111,no
+1687,PRAISE,Emotions and values,Person/Thing,The act of expressing approval or admiration; commendation; laudation.,project_semantic_field,yes,271,188,51,240,no
+1688,FATE,Religion and belief,Person/Thing,"The power or agency that, according to certain belief systems, predetermines and orders unalterably the course of events.",project_semantic_field,no,0,0,0,,no
+1702,HOLY,Religion and belief,Property,Specially recognized as or declared sacred by religious use or authority.,project_semantic_field,yes,259,160,44,33,no
+1723,RESULT IN,Cognition,Action/Process,"Having a specific result, a logical consequence.",project_semantic_field,no,0,0,0,,no
+1725,CORRECT (RIGHT),Emotions and values,Property,To be in accordance with expectations.,project_semantic_field,yes,2156,1210,177,266,yes
+1726,WET,Sense perception,Property,Covered with or impregnated with liquid.,project_semantic_field,yes,3293,1826,223,154,yes
+1730,CHEEK,The body,Person/Thing,"The soft skin on each side of the face, between the eyes and the chin; the outer surface of the sides of the oral cavity.",project_semantic_field,yes,1148,796,90,113,no
+1744,SPLEEN,The body,Person/Thing,"A ductless vascular gland, located in the left upper abdomen near the stomach.",extended_organ,yes,262,196,45,128,no
+1745,HIP,The body,Person/Thing,The outward-projecting parts of the pelvis and top of the femur and the overlying tissue.,project_semantic_field,yes,566,385,68,111,no
+1746,BLADDER,The body,Person/Thing,A hollow muscular balloon-shaped organ that stores urine until it is excreted from the body.,project_semantic_field,yes,216,176,5,129,no
+1750,CHOOSE,Emotions and values,Action/Process,To make a choice from a number of alternatives.,project_semantic_field,yes,1271,850,78,229,yes
+1751,BIRTHMARK,The body,Person/Thing,"A birthmark is a benign irregularity on the skin which is present at birth or appears shortly after birth, usually in the first month. Birthmarks are caused by overgrowth of blood vessels, melanocytes, smooth muscle, fat, fibroblasts, or keratinocytes.",project_semantic_field,no,0,0,0,,no
+1757,TIRED,The body,Property,"In need of some rest or sleep, due to lack of sleep or as a result of hard work or physical activity.",project_semantic_field,yes,921,595,75,148,no
+1764,OBSCURE,Cognition,Property,"Known vaguely or incompletely, if at all.",project_semantic_field,yes,238,153,39,35,no
+1770,CARCASS,The body,Person/Thing,"The body of a dead animal, on which other animals have begun to feed.",project_semantic_field,no,0,0,0,,no
+1773,GRAVE,The body,Person/Thing,A place (commonly marked with a headstone) where one or more people are buried (usually in a coffin underneath the ground).,project_semantic_field,yes,711,490,83,11,no
+1776,SHAME,Emotions and values,Person/Thing,"The consciousness or awareness of dishonor, disgrace, or condemnation.",project_semantic_field,yes,554,385,64,297,no
+1779,DARE,Emotions and values,Action/Process,To have enough courage (to do something).,project_semantic_field,yes,301,207,39,303,no
+1780,BILE,The body,Person/Thing,"A bitter brownish-yellow or greenish-yellow secretion produced by the liver, stored in the gallbladder, and discharged into the duodenum where it aids the process of digestion.",extended_organ,yes,176,141,5,405,no
+1781,THUMB,The body,Person/Thing,The shortest and thickest of the fingers that can be placed against the others in order to create a firm grip.,project_semantic_field,yes,705,498,69,122,no
+1783,PAIN,Emotions and values,Person/Thing,"An unpleasant, usually localised physical sensation that is often the result of an injury, disease or other ailment.",project_semantic_field,yes,600,395,74,150,no
+1784,WANT,Emotions and values,Action/Process,To want to do something or to wish for something to happen.,project_semantic_field,yes,1209,720,197,299,no
+1785,HAVE SEX,The body,Action/Process,To take part in sexual activity (most commonly sexual intercourse) with another person for the purposes of sexual pleasure.,project_semantic_field,no,0,0,0,,no
+1808,PUS,The body,Person/Thing,A whitish-yellow or yellow substance produced during inflammatory responses of the body that can be found in regions of pyogenic bacterial infections.,project_semantic_field,yes,696,461,64,154,no
+1809,PIMPLE,The body,Person/Thing,A result of a blockage of the skin's pore.,project_semantic_field,yes,179,151,6,475,no
+1810,DANGER,Emotions and values,Person/Thing,A situation that constitutes an immediate risk for injury on a person or property.,project_semantic_field,yes,258,184,52,297,no
+1811,SOUND OR NOISE,Sense perception,Person/Thing,Any audible noise which is not necessarily unwanted or unpleasant to the hearer and of short or long duration.,project_semantic_field,yes,617,354,70,116,no
+1812,TRY,Cognition,Action/Process,To attempt to do something.,project_semantic_field,yes,581,390,70,289,no
+1815,ACHE,The body,Action/Process,To be in continuous pain.,project_semantic_field,no,0,0,0,,no
+1819,LOOK,Sense perception,Action/Process,To actively use one's eyes.,project_semantic_field,yes,1445,860,86,249,no
+1826,ANGRY,Emotions and values,Property,"Irritated, in a temper, feeling or displaying anger.",project_semantic_field,yes,381,357,186,369,no
+1835,MARROW,The body,Person/Thing,The spongy tissue in the hollow parts of bones.,project_semantic_field,yes,162,125,10,114,no
+1836,VAGINA,The body,Person/Thing,The lower part of the female reproductive tract; a moist canal in female mammals (including humans) extending from the labia minora to the uterus.,project_semantic_field,yes,288,225,34,132,no
+1837,VULVA,The body,Person/Thing,"The external parts of the female genitalia, in human beings this consists of the labia, clitoris, opening of the urethra (meatus), and the opening of the vagina.",project_semantic_field,yes,590,409,154,132,no
+1838,NAVEL,The body,Person/Thing,A scar where the umbilical cord was attached.,project_semantic_field,yes,1959,1351,210,127,no
+1839,CRY,Emotions and values,Action/Process,To shed tears due to the impact of an emotion.,project_semantic_field,yes,3054,1829,240,134,yes
+1841,SUSPECT,Cognition,Action/Process,To assume something to be true without direct evidence.,project_semantic_field,yes,256,166,41,308,no
+1842,OBSTINATE,Cognition,Property,Persisting in a reactionary stand.,project_semantic_field,no,0,0,0,,no
+1847,SICK,The body,Property,Whose health is altered.,project_semantic_field,yes,2693,1581,131,150,no
+1856,SOFT,Sense perception,Property,"A state of consistency allowing alterations of form with ease, no big force required, to bring things into something of this state (such as e.g. soaked loam or clay soil).",project_semantic_field,yes,1354,822,200,148,no
+1863,AMAZING,Emotions and values,Property,Causing great surprise or sudden wonder.,project_semantic_field,no,0,0,0,,no
+1868,VISIBLE,Sense perception,Property,That one can see.,project_semantic_field,no,0,0,0,,no
+1875,REGRET,Emotions and values,Action/Process,To wish that a past event had not happened.,project_semantic_field,yes,381,253,51,298,no
+1880,PASSIONATE,Emotions and values,Property,Characterized by intense emotion.,project_semantic_field,no,0,0,0,,no
+1884,HARD,Sense perception,Property,Resistant to pressure.,project_semantic_field,yes,1428,924,205,25,no
+1886,ARMPIT,The body,Person/Thing,The hollow under the upper part of the arm at the shoulder.,project_semantic_field,yes,1251,840,92,88,no
+1890,BELIEVE,Cognition,Action/Process,To be confident about something.,project_semantic_field,yes,529,391,75,291,no
+1892,TOUCH,Sense perception,Action/Process,To be in physical contact with.,project_semantic_field,yes,983,619,184,291,no
+1894,ASHAMED,Emotions and values,Property,Feeling shame or guilt.,project_semantic_field,no,0,0,0,,no
+1896,FINGERNAIL OR TOENAIL,The body,Person/Thing,Hard keratin part growing at the end of a human's finger or toe.,project_semantic_field,no,0,0,0,,no
+1899,MAD,Cognition,Property,Mentally ill.,project_semantic_field,yes,464,278,59,159,no
+1900,ASTONISHED,Emotions and values,Property,Filled with the emotional impact of overwhelming surprise or shock.,project_semantic_field,no,0,0,0,,no
+1902,BETRAY,Cognition,Action/Process,To harm someone or hurt their feelings by violating their trust or being disloyal to them.,project_semantic_field,yes,355,225,48,254,no
+1903,SWELLING,The body,Person/Thing,Abnormal protuberance or localized enlargement.,project_semantic_field,yes,394,259,67,152,no
+1904,DROWN,The body,Action/Process,To be suffocated in water or other fluid; to perish by suffocation in water.,project_semantic_field,no,0,0,0,,no
+1906,SOUR,Sense perception,Property,"Having an acid, sharp or tangy taste.",project_semantic_field,yes,1305,821,173,180,no
+1908,ATTENTIVE,Cognition,Property,Giving attention.,project_semantic_field,no,0,0,0,,no
+1912,RESPECT (NOUN),Emotions and values,Person/Thing,An attitude of admiration or esteem.,project_semantic_field,no,0,0,0,,no
+1918,MANE,The body,Person/Thing,The long hair in the neck of horses and lions.,project_semantic_field,no,0,0,0,,no
+1920,DREAM (SOMETHING),The body,Action/Process,To experience while sleeping.,project_semantic_field,yes,2143,1368,117,140,yes
+1923,ROUGH,Sense perception,Property,Having a texture that has much friction. Not smooth.,project_semantic_field,yes,615,379,145,14,no
+1924,VEIN,The body,Person/Thing,A blood vessel that transports blood from the capillaries back to the heart.,project_semantic_field,yes,1143,764,84,23,no
+1925,ARTERY,The body,Person/Thing,A blood vessel transporting blood away from the heart.,project_semantic_field,no,0,0,0,,no
+1929,STUDY,Cognition,Action/Process,To follow a course of study; to be enrolled at an institute of learning.,project_semantic_field,yes,322,212,52,310,no
+1932,GUESS,Cognition,Action/Process,"To suppose, to estimate or to make a surmise.",project_semantic_field,yes,325,214,48,308,no
+1935,ANUS,The body,Person/Thing,"The lower opening of the digestive tract, through which faeces pass.",project_semantic_field,yes,190,155,10,111,no
+1943,CROWN (OF HEAD),The body,Person/Thing,"A royal, imperial or princely headdress; a diadem.",project_semantic_field,no,0,0,0,,no
+1944,GOD,Religion and belief,Person/Thing,The deity of a monotheistic religion.,project_semantic_field,yes,896,599,60,26,no
+1945,IDOL,Religion and belief,Person/Thing,"A representation of a deity, notably a statue or a statuette.",project_semantic_field,yes,440,307,47,226,no
+1946,INITIATION CEREMONY,Religion and belief,Person/Thing,A formal entry into an organization or position or office.,project_semantic_field,no,0,0,0,,no
+1954,GENTLE,Emotions and values,Property,Tender and amiable; of a considerate or kindly disposition.,project_semantic_field,yes,160,131,20,148,no
+1955,GRIEVE,Emotions and values,Action/Process,To express deep sorrow for.,project_semantic_field,no,0,0,0,,no
+1957,GOITER,The body,Person/Thing,Enlargement of the thyroid gland.,project_semantic_field,yes,255,185,39,117,no
+1973,DEMON,Religion and belief,Person/Thing,Evil spirit or person that is wicked or cruel in their actions.,project_semantic_field,yes,727,446,65,36,no
+1975,CHECK,Cognition,Action/Process,To see if something is correct.,project_semantic_field,no,0,0,0,,no
+1976,MERRY,Emotions and values,Property,"Full of cheerfulness and joy, often associated with festivities and celebration.",project_semantic_field,no,0,0,0,,no
+1978,RECOVER,The body,Action/Process,To return to health and strength after illness.,project_semantic_field,yes,256,207,20,379,no
+1983,SNORE,The body,Action/Process,"To make a noise during sleep by vibration of soft respiratory tissues (soft palate, base of the tongue and pharyngeal walls), particularly during inhalation.",project_semantic_field,yes,970,690,169,134,no
+1986,DISEASE,The body,Person/Thing,A definite pathological process having a characteristic set of signs and symptoms which are detrimental to the well-being of the individual.,project_semantic_field,yes,423,332,40,150,no
+1991,INTESTINES,The body,Person/Thing,The alimentary canal of an animal or human through which food passes after having passed all stomachs.,extended_organ,yes,1882,1240,102,130,yes
+1994,COLLARBONE,The body,Person/Thing,Bone linking the scapula and sternum.,project_semantic_field,yes,240,180,48,118,no
+1996,GET TIRED,The body,Action/Process,To become tired through overuse or great strain or stress.,project_semantic_field,no,0,0,0,,no
+2010,INVESTIGATE,Cognition,Action/Process,To look into carefully in order to uncover (find) facts or information.,project_semantic_field,no,0,0,0,,no
+2011,COFFIN,The body,Person/Thing,The box in which the body of a dead person is placed for burial.,project_semantic_field,no,0,0,0,,no
+2016,JEALOUSY,Emotions and values,Person/Thing,"A jealous feeling, disposition, state, or mood.",project_semantic_field,no,0,0,0,,no
+2018,GREEDY,Emotions and values,Property,"Excessively desirous of money, wealth or possessions.",project_semantic_field,yes,505,323,56,250,no
+2034,FROST,Sense perception,Person/Thing,A deposit of interlocking ice crystals formed by direct sublimation on objects. (Source: MGH),project_semantic_field,yes,312,251,23,39,no
+2061,BUDDHA,Religion and belief,Person/Thing,One who has purified obscurations (སངས) and developed pristine cognition (རྒྱས).,project_semantic_field,no,0,0,0,,no
+2077,DILIGENT,Emotions and values,Property,Being busy-working.,project_semantic_field,yes,246,194,20,281,no
+2079,CUNNING PERSON,Emotions and values,Person/Thing,A smart and witty person.,project_semantic_field,no,0,0,0,,no
+2098,FOOT OR LEG,The body,Person/Thing,Lower part of the human body which is used for walking.,project_semantic_field,no,0,0,0,,yes
+2103,PAINFUL OR SICK,Emotions and values,Property,To cause pain or to be ill.,project_semantic_field,no,0,0,0,,yes
+2107,HAIR OR FOREHEAD,The body,Person/Thing,The head hair or the forehead of a person.,project_semantic_field,no,0,0,0,,no
+2109,FEAR OR FRIGHTEN,Emotions and values,Action/Process,To be scared or to scare someone.,project_semantic_field,no,0,0,0,,no
+2114,BELLY OR STOMACH,The body,Person/Thing,"The lower part of the front of the torso, including the interior part below.",project_semantic_field,no,0,0,0,,no
+2117,DESIRE,Emotions and values,Action/Process,"To want to do something, to wish for something to happen, or to have affection for someone.",project_semantic_field,no,0,0,0,,no
+2120,FINGER OR TOE,The body,Person/Thing,Limb of the human body found in the hands and foots of humans and primates.,project_semantic_field,no,0,0,0,,no
+2121,ARM OR HAND,The body,Person/Thing,Extremities emerging from the upper part of the human body.,project_semantic_field,no,0,0,0,,no
+2124,SMELL,Sense perception,Action/Process,Perceive or emit odour.,project_semantic_field,no,0,0,0,,no
+2126,EAR OR HEAR,The body,Person/Thing,"Either the organ with which one perceives noise, or the action of perceiving noise.",project_semantic_field,no,0,0,0,,no
+2127,BARK OR SKIN,The body,Person/Thing,Cover of the bodies of animals and plants.,project_semantic_field,no,0,0,0,,no
+2128,CLAW OR NAIL,The body,Person/Thing,"The hard, keratin part growing at the feet of animals or the hands and legs of humans.",project_semantic_field,no,0,0,0,,no
+2129,BREAST OR MILK,The body,Person/Thing,"Either the organ of females which gives nourishing substance for newborns, or the substance itself.",project_semantic_field,no,0,0,0,,no
+2137,MAGICIAN,Religion and belief,Person/Thing,A person who practices magic.,project_semantic_field,yes,393,221,62,156,no
+2138,LEGENDARY CREATURE,Religion and belief,Person/Thing,A human or an animal described in non-historical or yet to be verified stories that sometimes involve the supernatural.,project_semantic_field,no,0,0,0,,no
+2147,WHO OR WHAT,Cognition,Other,What person or which thing.,project_semantic_field,no,0,0,0,,no
+2182,LEFT HAND,The body,Person/Thing,The left hand of a human.,project_semantic_field,no,0,0,0,,no
+2183,RIGHT HAND,The body,Person/Thing,The right hand of a human.,project_semantic_field,no,0,0,0,,no
+2184,CATCH A COLD,The body,Action/Process,To become sick with a cold.,project_semantic_field,no,0,0,0,,no
+2192,REJOICE,Emotions and values,Action/Process,To feel joyful; be delighted.,project_semantic_field,no,0,0,0,,no
+2193,CARP,Emotions and values,Action/Process,To complain or find fault in a petty or disagreeable way.,project_semantic_field,no,0,0,0,,no
+2198,LOCATION OF EMOTIONS,Emotions and values,Person/Thing,The place where emotions are thought to be stored.,project_semantic_field,no,0,0,0,,no
+2203,RABID,The body,Property,Suffering from rabies.,project_semantic_field,no,0,0,0,,no
+2206,RABIES,The body,Person/Thing,A viral disease that causes acute inflammation of the brain in humans and other warm-blooded animals.,project_semantic_field,no,0,0,0,,no
+2213,BODY PART,The body,Person/Thing,Part of a human body or an animal body.,project_semantic_field,no,0,0,0,,no
+2215,BECOME ANGRY,Emotions and values,Action/Process,To turn into an angry mental state.,project_semantic_field,no,0,0,0,,no
+2216,BECOME NUMB,Sense perception,Action/Process,Be caused not to be sensitive (usually of body parts).,project_semantic_field,no,0,0,0,,no
+2218,EXPERIENCED,Cognition,Property,"To have apprehended objects, thoughts, or emotions through senses and mind.",project_semantic_field,no,0,0,0,,no
+2219,LEAN (MEAT),The body,Property,Carry little fat (of meat).,project_semantic_field,no,0,0,0,,no
+2222,CONJURE,Religion and belief,Action/Process,To practice witchcraft or magic.,project_semantic_field,no,0,0,0,,no
+2223,BE ANGRY,Emotions and values,Action/Process,Be in an angry state.,project_semantic_field,yes,259,180,23,380,no
+2228,GLARING,Sense perception,Property,Shining intensely and brightly.,project_semantic_field,no,0,0,0,,no
+2232,KEEN OR SUBTLE,Sense perception,Property,To be fine regarding one's senses.,project_semantic_field,no,0,0,0,,no
+2233,LOVELY,Emotions and values,Property,Beautiful especially in a pleasing or charming way.,project_semantic_field,no,0,0,0,,no
+2237,FIND OUT,Cognition,Action/Process,To apprehend something involuntarily.,project_semantic_field,no,0,0,0,,no
+2238,KNOW HOW,Cognition,Action/Process,To be able to do something which requires or could require that one would learn it before.,project_semantic_field,no,0,0,0,,no
+2248,KNOW (SOMEBODY),Cognition,Action/Process,To have met and recognize somebody.,project_semantic_field,no,0,0,0,,no
+2259,FLESH,The body,Person/Thing,The soft substance in the body of living things.,project_semantic_field,yes,2179,1447,231,87,no
+2271,THINK,Cognition,Action/Process,Use ones mental power to form ideas or having used ones mental power to form ideas of conviction or belief.,key_embodied_target,no,0,0,0,,yes
+2272,HOT OR WARM,Sense perception,Property,Having a higher temperature than normal.,project_semantic_field,no,0,0,0,,no
+2276,IDENTICAL,Sense perception,Property,Being the same.,project_semantic_field,no,0,0,0,,no
+2279,NO OR NOT,Cognition,Other,A word used to show disagreement with something or to negate something.,project_semantic_field,no,0,0,0,,yes
+2283,SEMEN,The body,Person/Thing,An organic fluid that may contain spermatozoa. It is secreted by the gonads (sexual glands) and other sexual organs of male or hermaphroditic animals and can fertilize female ova.,project_semantic_field,no,0,0,0,,no
+2293,UVULA,The body,Person/Thing,A conic projection from the posterior edge of the middle of the soft palate.,project_semantic_field,no,0,0,0,,no
+2294,WRINKLE,The body,Person/Thing,"A fold, ridge or crease in the skin.",project_semantic_field,no,0,0,0,,no
+2300,GREEN OR UNRIPE,Sense perception,Property,Having a green color or being not ripe (of fruits).,project_semantic_field,no,0,0,0,,no
+2309,LIVE,The body,Action/Process,To be alive; to have a life.,project_semantic_field,no,0,0,0,,no
+2320,MUTE PERSON,The body,Person/Thing,A person that is not able to speak.,project_semantic_field,no,0,0,0,,no
+2321,MAD PERSON,The body,Person/Thing,A person that has mental problems.,project_semantic_field,no,0,0,0,,no
+2324,GET WET,Sense perception,Action/Process,"To become wet (for example, by standing in the rain).",project_semantic_field,no,0,0,0,,no
+2335,CUNNING,Cognition,Property,To be smart and witty.,project_semantic_field,no,0,0,0,,no
+2339,NEED (SOMETHING),Cognition,Other,Feeling the desire or the urge for something.,project_semantic_field,no,0,0,0,,no
+2374,DREAM,The body,Person/Thing,"Successions of images, ideas, emotions, and sensations that occur usually involuntarily in the mind during certain stages of sleep.",project_semantic_field,yes,821,690,69,140,no
+2381,FEATHER OR FUR OR HAIR,The body,Person/Thing,The cover of a mammal or a bird.,project_semantic_field,yes,140,95,7,88,no
+2382,BLUE OR GREEN,Sense perception,Property,Having green or blue as color.,project_semantic_field,no,0,0,0,,no
+2395,CONGEAL (BLOOD),The body,Action/Process,The process by which frech blood gets dry and hard.,project_semantic_field,no,0,0,0,,no
+2409,BROWN,Sense perception,Property,Having a brown color.,project_semantic_field,no,0,0,0,,no
+2410,GOOD-LOOKING,Sense perception,Property,Being pleasant to watch (of humans).,project_semantic_field,yes,205,139,19,149,no
+2411,HURT (SOMEBODY),Sense perception,Action/Process,Imposing pain on somebody else.,project_semantic_field,no,0,0,0,,no
+2436,GUTS OR HEART,The body,Person/Thing,Either the human heart or the human guts.,project_semantic_field,no,0,0,0,,no
+2450,FOOT OR WALK,The body,Other,Either the body part or the action by which one uses the body part to advance.,project_semantic_field,no,0,0,0,,no
+2452,PURPLE,Sense perception,Property,Having purple as its color.,project_semantic_field,no,0,0,0,,no
+2455,DREAMING OR DREAM,The body,Other,"Either the act of seeing images when sleeping, or the result of this act, the dream itself.",project_semantic_field,no,0,0,0,,no
+2458,PERSPIRE OR SWEAT,The body,Other,Either the action of sweating or the product.,project_semantic_field,no,0,0,0,,no
+2465,DISGUST,Emotions and values,Person/Thing,The feeling that one gets when seeing something rotten.,project_semantic_field,no,0,0,0,,no
+2466,WEIGHT,Sense perception,Person/Thing,The amount a thing weighs.,project_semantic_field,no,0,0,0,,no
+2470,DEAR,Emotions and values,Property,Beloved or loved.,project_semantic_field,no,0,0,0,,no
+2483,COLD (OF WEATHER),Sense perception,Property,Having a low temperature (of the weather).,project_semantic_field,no,0,0,0,,no
+2507,DISGUSTING,Emotions and values,Property,Creating disgust in somebody.,project_semantic_field,no,0,0,0,,no
+2518,HEARING (AURAL SENSE),Sense perception,Person/Thing,The sense that enables to perceive sounds.,project_semantic_field,no,0,0,0,,no
+2519,SEEING (VISUAL SENSE),Sense perception,Person/Thing,The sense that enables to perceive light.,project_semantic_field,no,0,0,0,,no
+2520,SMELLING (OLFACTORY SENSE),Sense perception,Person/Thing,The sense that enables to perceive odours.,project_semantic_field,no,0,0,0,,no
+2521,FEELING (HAPTIC SENSE),Sense perception,Person/Thing,The sense that enables to perceive surfaces of things.,project_semantic_field,no,0,0,0,,no
+2524,JOY,Emotions and values,Person/Thing,Mental happiness.,project_semantic_field,no,0,0,0,,no
+2529,BLESSED,Religion and belief,Person/Thing,To have received blessing.,project_semantic_field,no,0,0,0,,no
+2530,SMART,Cognition,Property,To be of high intelligence.,project_semantic_field,no,0,0,0,,no
+2541,MIRACLE,Religion and belief,Person/Thing,The happening of something impossible.,project_semantic_field,no,0,0,0,,no
+2553,MISERY,Emotions and values,Person/Thing,The state of being poor or emotionally suffering.,project_semantic_field,no,0,0,0,,no
+2561,HURT (SENSE PAIN),Sense perception,Action/Process,To feel pain.,project_semantic_field,no,0,0,0,,no
+2563,CASTRATE,The body,Action/Process,"Any action, surgical, chemical, or otherwise, by which a biological male loses use of the testicles.",project_semantic_field,no,0,0,0,,no
+2572,SENSE (PERCEIVE BY SENSES),Sense perception,Action/Process,To perceive by means of senses.,project_semantic_field,no,0,0,0,,no
+2573,FEELING (EMOTION),Sense perception,Person/Thing,"To sense things mentally (pain, joy, etc.).",project_semantic_field,no,0,0,0,,no
+2601,UNICORN,Religion and belief,Person/Thing,A legendary animal with a horn on the forehead.,project_semantic_field,no,0,0,0,,no
+2609,SPHINX,Religion and belief,Person/Thing,A fable animal that occurs in Greek mythology.,project_semantic_field,no,0,0,0,,no
+2613,SKIN (HUMAN),The body,Person/Thing,The outer tissue of human beings.,project_semantic_field,no,0,0,0,,no
+2615,FLESH OR MEAT,The body,Person/Thing,"Either referring to the soft substance of the body of living things (flesh), or to the soft substance in animals as an important source of food for humans.",project_semantic_field,no,0,0,0,,yes
+2626,NERVE,The body,Person/Thing,"An enclosed, cable-like bundle of axons (nerve fibers, the long and slender projections of neurons) in the peripheral nervous system.",project_semantic_field,no,0,0,0,,no
+2633,BLACK OR DARK,Sense perception,Property,Either the color or the absence of light.,project_semantic_field,no,0,0,0,,no
+2641,MYTHICAL BEING,Religion and belief,Person/Thing,Any living creature that occurs in stories and fairytales and does not exist in the real world.,project_semantic_field,no,0,0,0,,no
+2648,HAIR (HEAD),The body,Person/Thing,The hair on the head of humans (rather than the hair in general or the hair on the body).,project_semantic_field,yes,1359,805,104,88,no
+2651,BE IGNORANT,Cognition,Action/Process,Be in a state of not knowing something.,project_semantic_field,no,0,0,0,,no
+2662,TOENAIL,The body,Person/Thing,The hard keratin substance covering the tips of the feet of human beings.,project_semantic_field,yes,694,485,57,123,no
+2663,UMBILICAL CORD,The body,Person/Thing,A conduit between the developing embryo or fetus and the placenta.,project_semantic_field,no,0,0,0,,no
+2664,SCAB,The body,Person/Thing,A hard coating on the skin formed during the wound healing reconstruction phase.,project_semantic_field,no,0,0,0,,no
+2665,WART,The body,Person/Thing,"Typically small, rough, and hard growths that are similar in color to the rest of the skin.",project_semantic_field,no,0,0,0,,no
+2666,SOLE (FOOT),The body,Person/Thing,The bottom of the foot.,project_semantic_field,yes,237,174,17,120,no
+2667,TORSO,The body,Person/Thing,"The central part of the human body, from which neck and limbs extend.",project_semantic_field,no,0,0,0,,no
+2668,SKELETON,The body,Person/Thing,The body part that forms the supporting structure inside of the human body or the body of animals.,project_semantic_field,no,0,0,0,,no
+2669,POINT (WITH FINGER),The body,Person/Thing,To use the finger to show something to somebody.,project_semantic_field,no,0,0,0,,no
+2674,ORAL CAVITY,The body,Person/Thing,"Cavity that is limited by the lips in front, the cheeks on the side, the soft and hard palate at the top and the floor of the mouth below.",project_semantic_field,no,0,0,0,,no
+2678,HAIR OR FUR,The body,Person/Thing,"The hair covering the body of a mammal, including the body hair of humans.",project_semantic_field,no,0,0,0,,no
+2716,BLAME (SOMEBODY),Emotions and values,Action/Process,To hold somebody responsible for something.,project_semantic_field,no,0,0,0,,no
+2773,FINGERTIP,The body,Person/Thing,The top of the finger.,project_semantic_field,no,0,0,0,,no
+2774,LITTLE FINGER,The body,Person/Thing,The smallest of the five fingers.,project_semantic_field,no,0,0,0,,no
+2777,PIG TONGUE,The body,Person/Thing,The tongue of a pig.,project_semantic_field,no,0,0,0,,no
+2778,PIG LIVER,The body,Person/Thing,The liver of a pig.,project_semantic_field,no,0,0,0,,no
+2804,AMULET,Religion and belief,Person/Thing,An object whose most important characteristic is the power ascribed to it to protect its owner from danger or harm.,project_semantic_field,no,0,0,0,,no
+2810,BREASTBONE,The body,Person/Thing,Long flat bone located in the center of the chest.,project_semantic_field,no,0,0,0,,no
+2816,ECHO,Sense perception,Person/Thing,Reflection of sound.,project_semantic_field,no,0,0,0,,no
+2820,HIP BONE,The body,Person/Thing,"Large, flat bone in the center.",project_semantic_field,no,0,0,0,,no
+2821,JEALOUS,Emotions and values,Property,Feeling insecure over an anticipated loss of status or affection in a human connection.,project_semantic_field,no,0,0,0,,no
+2824,KNUCKLE,The body,Person/Thing,Joints of the fingers brought to prominence when hand is clenched.,project_semantic_field,no,0,0,0,,no
+2826,LIE (FALSEHOOD),Emotions and values,Person/Thing,Intentionally false statement for the purpose of deception.,project_semantic_field,no,0,0,0,,no
+2832,PYRE,Religion and belief,Person/Thing,Structure made from wood for burning a body as part of a rite.,project_semantic_field,no,0,0,0,,no
+2834,SCROTUM,The body,Person/Thing,Anatomical male reproductive structure.,project_semantic_field,no,0,0,0,,no
+2869,BOTHER (HARASS),Emotions and values,Action/Process,To annoy persistently.,project_semantic_field,no,0,0,0,,no
+2881,URGE (SOMEONE),Emotions and values,Action/Process,To encourage someone to do something.,project_semantic_field,no,0,0,0,,no
+2883,DISTURB,Emotions and values,Action/Process,Interfere with somebody.,project_semantic_field,no,0,0,0,,no
+2892,MAKE ANGRY (ANNOY),Emotions and values,Action/Process,To cause somebody to be annoyed.,project_semantic_field,no,0,0,0,,no
+2932,COLD (CHILL),Sense perception,Person/Thing,"Cold is the presence of low temperature, especially in the atmosphere.",project_semantic_field,no,0,0,0,,no
+2938,FLAVOR,Sense perception,Person/Thing,"Flavor is the sensory impression of food or other substance, and is determined primarily by the chemical senses of taste and smell.",project_semantic_field,no,0,0,0,,no
+2941,HAPPINESS,Emotions and values,Person/Thing,"In philosophy, happiness translates the Greek concept of eudaimonia, and refers to the good life, or flourishing, rather than simply an emotion.",project_semantic_field,no,0,0,0,,no
+2942,HOARFROST,Sense perception,Person/Thing,"Refers to white ice crystals, deposited on the ground or loosely attached to exposed objects such as wires or leaves.",project_semantic_field,no,0,0,0,,no
+2958,LAUGHTER,Emotions and values,Person/Thing,"Laughter is a physical reaction in humans and some other species of primate, consisting typically of rhythmical, often audible contractions of the diaphragm and other parts of the respiratory system.",project_semantic_field,yes,147,127,24,300,no
+2960,LONGING (WISH),Emotions and values,Person/Thing,The strong desire for something.,project_semantic_field,no,0,0,0,,no
+2968,REASON,Emotions and values,Person/Thing,"Reason is the capacity for consciously making sense of things, applying logic, establishing and verifying facts, and changing or justifying practices, institutions, and beliefs based on new or existing information.",project_semantic_field,no,0,0,0,,no
+2970,RIDDLE,Emotions and values,Person/Thing,"A riddle is a statement or question or phrase having a double or veiled meaning, put forth as a puzzle to be solved.",project_semantic_field,no,0,0,0,,no
+2971,SIN,Religion and belief,Person/Thing,"In a religious context, sin is the act of violating God's will by transgressing his commandments.",project_semantic_field,yes,168,144,20,253,no
+2975,THOUGHT,Cognition,Person/Thing,Thought refers to ideas or arrangements of ideas that are the result of the process of thinking.,key_embodied_target,no,0,0,0,,no
+2976,VIOLENCE,Emotions and values,Person/Thing,"Violence is defined by the World Health Organization as *the intentional use of physical force or power, threatened or actual, against oneself, another person, or against a group or community, which either results in or has a high likelihood of resulting in injury, death, psychological harm, maldevelopment, or deprivation*, although the group acknowledges that the inclusion of *the use of power* in its definition expands on the conventional understanding of the word.",project_semantic_field,no,0,0,0,,no
+2995,TONE (MUSIC),Sense perception,Person/Thing,"Traditionally in Western music, a musical tone is a steady periodic sound.",project_semantic_field,no,0,0,0,,no
+2997,COLORFUL,Sense perception,Property,Having many colors.,project_semantic_field,yes,132,113,21,368,no
+2998,DAMP,Sense perception,Property,"Refers to the presence of a liquid, especially water, often in trace amounts.",project_semantic_field,no,0,0,0,,no
+3000,LIVING,The body,Property,Being alive.,project_semantic_field,no,0,0,0,,no
+3002,PRECIOUS,Emotions and values,Property,Being dear or important to somebody.,project_semantic_field,no,0,0,0,,no
+3003,SOLID,Sense perception,Property,Firm to the touch.,project_semantic_field,no,0,0,0,,no
+3005,FAMILIAR,Emotions and values,Property,Knowing somebody or something well.,project_semantic_field,no,0,0,0,,no
+3026,CONJUNCTIVITIS,The body,Person/Thing,An inflammation of the eye conjunctiva.,project_semantic_field,no,0,0,0,,no
+3033,SCARED,Emotions and values,Property,"Property of being scared of something or someone, having an uncontrollable emotion of anxiety.",project_semantic_field,yes,304,301,194,484,no
+3045,COPPER (COLOR),Sense perception,Property,Having a red to yellow metallic color that resembles the metal copper.,project_semantic_field,no,0,0,0,,no
+3049,COURAGE,Emotions and values,Person/Thing,A state or quality of mind that enables to face danger and fear; bravery.,key_embodied_target,no,0,0,0,,no
+3059,MALARIA,The body,Person/Thing,"Infectious disease characterized by chills, fevers, and sweating, caused by a protozoan of the genus Plasmodium and transmitted by infected Anopheles mosquitoes.",project_semantic_field,no,0,0,0,,no
+3061,PHLEGM,The body,Person/Thing,"Mucus secreted by the respiratory tract, particularly during respiratory infections, usually thick and sticky.",project_semantic_field,no,0,0,0,,no
+3069,FALSE,Emotions and values,Property,Not concurring with a given set of facts; fake; unreal.,project_semantic_field,no,0,0,0,,no
+3121,OPERATE (MEDICINE),The body,Action/Process,Perform a medical procedure by cutting or making incisions.,project_semantic_field,no,0,0,0,,no
+3131,SUNBATHE,The body,Action/Process,Sit or lie in the sun in order to tan the skin.,project_semantic_field,no,0,0,0,,no
+3167,SERMON,Religion and belief,Person/Thing,"A religious lecture or speech, addressing issues of religion or morality.",project_semantic_field,no,0,0,0,,no
+3170,BATHE (SOMEONE),The body,Action/Process,Clean someone else with water.,project_semantic_field,no,0,0,0,,no
+3171,RINGWORM,The body,Person/Thing,"Dermatophytosis, fungal skin infection making round patches on the skin.",project_semantic_field,no,0,0,0,,no
+3172,SCABIES,The body,Person/Thing,A contagious skin rash caused by the mite Sarcoptes scabiei.,project_semantic_field,no,0,0,0,,no
+3173,TINEA,The body,Person/Thing,"Dermatophytosis, fungal skin infection making white spots/non-symmetrical white patches on the skin.",project_semantic_field,no,0,0,0,,no
+3174,WAKE UP (SOMEONE),The body,Action/Process,Rouse from sleep.,project_semantic_field,yes,171,143,24,141,no
+3183,BREATH OR BREATHE,The body,Other,The air that goes into one's lungs or the act of breathing.,project_semantic_field,no,0,0,0,,no
+3184,BE ALIVE OR LIFE,The body,Other,The act of being alive or the life itself.,project_semantic_field,no,0,0,0,,no
+3185,BE DEAD OR DIE OR KILL,The body,Other,To be not alive or to cease to live or to cause the end of a life.,project_semantic_field,no,0,0,0,,no
+3186,BE DEAD OR DEATH OR DIE,The body,Other,To be not alive or the end of a life or to cease to live.,project_semantic_field,no,0,0,0,,no
+3187,DROWNED,The body,Property,To have perished by suffocation in water.,project_semantic_field,yes,267,178,48,164,no
+3188,MIGHTY OR POWERFUL OR STRONG,Emotions and values,Property,"Holding much (political, social, ...) power or being done using a huge amount of energy or having great physical strength.",project_semantic_field,no,0,0,0,,no
+3189,STAB TO DEATH,The body,Action/Process,To kill by stabbing with a knife.,project_semantic_field,yes,358,219,61,153,no
+3197,SUSPICION,Cognition,Person/Thing,An assumption without direct evidence.,project_semantic_field,no,0,0,0,,no
+3205,GRAVEN IMAGE,Religion and belief,Person/Thing,A representation of a deity who is considered to be false.,project_semantic_field,no,0,0,0,,no
+3206,ELF OR FAIRY,Religion and belief,Person/Thing,"A mythical being similar to but distinct from human, related to nature, and usually with supernatural or magic powers.",project_semantic_field,yes,233,132,27,36,no
+3211,HOPE (FAITH),Emotions and values,Person/Thing,The belief in the possibility that something one wants will happen.,project_semantic_field,no,0,0,0,,no
+3212,HOPE (SOMETHING),Emotions and values,Action/Process,To want something to happen.,project_semantic_field,no,0,0,0,,no
+3230,DECEIVE,Cognition,Action/Process,"To trick someone by making them believe something that is not true or by acting in a dishonest way, usually in order to take advantage of it.",project_semantic_field,yes,209,173,19,382,no
+3231,DEITY,Religion and belief,Person/Thing,"A supernatural, typically immortal being with superior powers.",project_semantic_field,yes,400,333,70,26,no
+3252,PANCREAS,The body,Person/Thing,An organ of the digestive system of vertebrates.,project_semantic_field,no,0,0,0,,no
+3257,CLITORIS,The body,Person/Thing,"A part of the female genitalia located at the front of the vulva, consisting of a sensitive erectile body.",project_semantic_field,no,0,0,0,,no
+3263,LAP,The body,Person/Thing,"The front area from waist to knees, especially when sitting.",project_semantic_field,no,0,0,0,,no
+3267,PULSE,The body,Person/Thing,"The rhytmic contraction and expansion of arteries at each heart beat, often discernible at points such the wrists and the neck.",project_semantic_field,no,0,0,0,,no
+3284,GRAVEYARD,The body,Person/Thing,A tract of land used for burials; burial ground; cemetery.,project_semantic_field,no,0,0,0,,no
+3299,KIND,Emotions and values,Property,Being nice and giving off the impression of benevolence.,project_semantic_field,no,0,0,0,,no
+3300,POLITE,Emotions and values,Property,Keeping to a given society's standards of social manners in order to show respect.,project_semantic_field,no,0,0,0,,no
+3328,ORANGE (COLOR),Sense perception,Property,A bright reddish-yellowish colour.,project_semantic_field,no,0,0,0,,no
+3331,FASTING,Religion and belief,Action/Process,"To consume little or no food for a specific period of time, usually done for religious reasons.",project_semantic_field,no,0,0,0,,no
+3332,PRIEST OR SHAMAN,Religion and belief,Person/Thing,"A generic way of referring to a person of religious authority, irrespective of specific religious schools.",project_semantic_field,no,0,0,0,,no
+3333,BELIEF (RELIGIOUS),Religion and belief,Action/Process,A school of thought rooted in religious beliefs and traditions and used for guiding actions.,project_semantic_field,no,0,0,0,,no
+3334,RITE,Religion and belief,Person/Thing,A specific process or action used to practise religious beliefs.,project_semantic_field,no,0,0,0,,no
+3335,SACRED GROVE,Religion and belief,Person/Thing,"A place in nature believed to hold special religious, magical, etc. powers.",project_semantic_field,no,0,0,0,,no
+3336,FUNERAL,Religion and belief,Action/Process,The ceremonial act of bidding farewell to a deceased person or animal.,project_semantic_field,no,0,0,0,,no
+3337,BURIAL MOUND,Religion and belief,Person/Thing,A mound of earth raised around burial sites/graves.,project_semantic_field,no,0,0,0,,no
+3338,LIBATE,Religion and belief,Action/Process,The act of pouring a liquid over a site/object in an act of honour.,project_semantic_field,no,0,0,0,,no
+3344,SIDE (BODY),The body,Person/Thing,The side of the body.,project_semantic_field,no,0,0,0,,no
+3372,GALL BLADDER,The body,Person/Thing,A pear-shaped organ located beneath the liver that serves as a storage sac for bile until it is released into the small intestine.,extended_organ,no,0,0,0,,no
+3375,PATIENT (SICK PERSON),The body,Person/Thing,A person registered as a recipient of medical services.,project_semantic_field,no,0,0,0,,no
+3383,SCALD (BURN ONESELF WITH LIQUID),The body,Action/Process,To cause an injury by contact with steam or hot liquid.,project_semantic_field,no,0,0,0,,no
+3387,MIDDLE FINGER,The body,Person/Thing,The third and longest finger on the human hand.,project_semantic_field,no,0,0,0,,no
+3388,PLACENTA,The body,Person/Thing,A vascular organ that is formed inside the womb to ensure the transfer of vital nutrients and regulation of metabolic exchange between mother and the foetus.,project_semantic_field,no,0,0,0,,no
+3389,MEASLES,The body,Person/Thing,"A contagious airborne disease caused by Measles morbillivirus and characterized by red rash, Koplik's spots, and fever.",project_semantic_field,no,0,0,0,,no
+3446,PINK,Sense perception,Property,Having pink as its colour.,project_semantic_field,no,0,0,0,,no
+3450,HOW MANY PIECES,Cognition,Other,Which quantity? (for countable nouns),project_semantic_field,yes,1099,735,78,313,no
+3451,FEW PIECES,Cognition,Other,"More than one, but not as many as usual or as expected. (for countable nouns)",project_semantic_field,no,0,0,0,,no
+3452,MUCH,Cognition,Other,An indefinite large number of. (for mass nouns),project_semantic_field,no,0,0,0,,no
+3453,MANY PIECES,Cognition,Other,An indefinite large number of. (for countable nouns),project_semantic_field,no,0,0,0,,no
+3454,KISS (NOUN),Emotions and values,Person/Thing,The action of touching with the lips to express love or affection.,project_semantic_field,no,0,0,0,,no
+3455,COMMEND,Emotions and values,Action/Process,To express approval or admiration.,project_semantic_field,no,0,0,0,,no
+3458,SILENCE,Sense perception,Person/Thing,"Absence of sound, especially of noise.",project_semantic_field,yes,464,265,65,292,no
+3466,DANGEROUS,Emotions and values,Property,Capable of injuring or harming someone.,project_semantic_field,no,0,0,0,,no
+3468,KINDNESS,Emotions and values,Person/Thing,"The quality of being caring, generous and helpful towards other people.",project_semantic_field,no,0,0,0,,no
+3471,OBLIGATION (DUTY),Emotions and values,Person/Thing,Either a moral or legal responsibility to accomplish a certain task.,project_semantic_field,no,0,0,0,,no
+3473,LONG (FOR SOMETHING),Emotions and values,Action/Process,To have a very strong desire for something.,project_semantic_field,no,0,0,0,,no
+3536,DOUBT (SOMETHING),Cognition,Action/Process,Be unsure about the truth or accuracy of a matter.,project_semantic_field,no,0,0,0,,no
+3547,CLOSE (MOUTH),The body,Action/Process,To close one's mouth.,project_semantic_field,no,0,0,0,,no
+3604,LIGHT BLUE,Sense perception,Property,"A lighter variant of the color blue, mixed with white or light gray, with a wavelength between 450 and 490 nm.",project_semantic_field,no,0,0,0,,no
+3605,LIGHT GREEN,Sense perception,Property,"A lighter variant of the color green, mixed with white or light gray, with a wavelength between 520 and 570 nm.",project_semantic_field,no,0,0,0,,no
+3613,LOWER BACK,The body,Person/Thing,"The lower part of the spine, also known as the lumbar region, which is situated between the rib cage and the pelvis.",project_semantic_field,no,0,0,0,,no
+3614,PANT,The body,Action/Process,To breathe quickly and loudly as a result of running or exercising.,project_semantic_field,no,0,0,0,,no
+3615,BLEED,The body,Action/Process,To lose blood because of a disease or an injury.,project_semantic_field,no,0,0,0,,no
+3616,FAINT (PASS OUT),The body,Action/Process,To become unconscious as a result of a temporary decrease in the blood supply to the brain.,project_semantic_field,no,0,0,0,,no
+3620,SLEEPY,The body,Property,Feeling tired and willing to go to sleep.,project_semantic_field,no,0,0,0,,no
+3621,DISABLED PERSON,The body,Person/Thing,"A person with a physical condition or mental disorder that is characterized by physical, sensory, cognitive or intellectual impairment.",project_semantic_field,no,0,0,0,,no
+3622,BURN (INJURY),The body,Person/Thing,"An injury caused by exposure to heat, fire or chemical agents.",project_semantic_field,no,0,0,0,,no
+3624,LEPROSY,The body,Person/Thing,An infectious disease caused by the bacteria Mycobacterium leprae that affects the skin as well as the peripheral nerves.,project_semantic_field,no,0,0,0,,no
+3625,HEADACHE,The body,Person/Thing,A pain in the head.,project_semantic_field,no,0,0,0,,no
+3626,KNOW,Cognition,Action/Process,To have met and recognize somebody or to be certain or sure about something.,project_semantic_field,no,0,0,0,,no
+3627,SURPRISE (SOMEBODY),Emotions and values,Action/Process,"To make someone feel surprised by giving, telling or doing something unexpected.",project_semantic_field,no,0,0,0,,no
+3629,HESITATE,Cognition,Action/Process,To hold back from saying or doing something because of doubt or uncertainty.,project_semantic_field,no,0,0,0,,no
+3630,PLAN,Cognition,Person/Thing,"A method or a set of arrangements, needed to achieve a specific goal.",project_semantic_field,no,0,0,0,,no
+3631,PRETEND,Cognition,Action/Process,To behave in such a way that makes someone believe something that is not true.,project_semantic_field,no,0,0,0,,no
+3632,GENEROUS,Emotions and values,Property,"Willing to give more than expected, especially money.",project_semantic_field,no,0,0,0,,no
+3633,CURIOUS,Emotions and values,Property,Having a strong desire to learn about things and people around.,project_semantic_field,no,0,0,0,,no
+3634,STUBBORN,Emotions and values,Property,Unyielding; unlikely to change one's mind and determined not to be influenced by someone else's opinion.,project_semantic_field,no,0,0,0,,no
+3644,AGREEMENT,Cognition,Person/Thing,The state of sharing the same feeling or opinion.,project_semantic_field,no,0,0,0,,no
+3647,TICKLE (SOMEBODY),The body,Action/Process,To move your fingers lightly on a sensitive part of somebody's body to make them feel uncomfortable and cause them to laugh.,project_semantic_field,no,0,0,0,,no
+3650,APPLY (OINTMENT),The body,Action/Process,To put and spread some substance on the skin.,project_semantic_field,no,0,0,0,,no
+3673,MOURNING,Emotions and values,Person/Thing,The feeling of great sadness because someone has died.,project_semantic_field,no,0,0,0,,no
+3702,SLIPPERY,Sense perception,Property,Smooth or wet so that it is difficult to hold or stand on it.,project_semantic_field,no,0,0,0,,no
+3703,STICKY,Sense perception,Property,Covered with some substance so that it sticks to anything that touches it.,project_semantic_field,no,0,0,0,,no
+3704,ODOR (SMELL),Sense perception,Person/Thing,The property of something that can be perceived and recognized through the nose.,project_semantic_field,yes,160,140,24,290,no
+3706,DARK YELLOW,Sense perception,Property,"A darker variant of the primary color yellow, mixed with black, orange or red.",project_semantic_field,no,0,0,0,,no
+3707,BEIGE,Sense perception,Property,"A kind of yellowish color, mixed with gray.",project_semantic_field,no,0,0,0,,no
+3708,FEELING SORE,Sense perception,Property,A part of the body causes pain and discomfort.,project_semantic_field,no,0,0,0,,no
+3709,BRILLIANT,Sense perception,Property,(Of a color) having a high saturation and reflecting a considerable amount of light.,project_semantic_field,no,0,0,0,,no
+3710,CLEAR (TO SEE),Sense perception,Property,"If something is visible without obstacles (e.g., clouds, spots).",project_semantic_field,no,0,0,0,,no
+3713,PHARYNX,The body,Person/Thing,The inner part of the neck which starts after the oral and nasal cavity.,project_semantic_field,no,0,0,0,,no
+3714,LARYNX,The body,Person/Thing,Organ on the upper end of the trachea.,project_semantic_field,no,0,0,0,,no
+3715,BELLYBUTTON,The body,Person/Thing,The middle of the belly where the umbilical cord has grown in the womb during pregnancy.,project_semantic_field,no,0,0,0,,no
+3716,OVARY,The body,Person/Thing,The female sex organ which is often paired and produces eggs for procreation.,project_semantic_field,no,0,0,0,,no
+3736,INSTEP,The body,Person/Thing,The arched part of the human foot between the ankle and the toes.,project_semantic_field,no,0,0,0,,no
+3747,SHAPE,Sense perception,Person/Thing,The form of an object or person which refers to its outline.,project_semantic_field,no,0,0,0,,no
+3749,HATE (LOATHING),Emotions and values,Person/Thing,A strong feeling of dislike for something or somebody.,project_semantic_field,no,0,0,0,,no
+3750,KHAKI,Sense perception,Property,A yellowish-brown color which is often associated with military uniforms.,project_semantic_field,no,0,0,0,,no
+3751,BRIGHT YELLOW,Sense perception,Property,A very intense variant of the color yellow.,project_semantic_field,no,0,0,0,,no
+3752,LILAC,Sense perception,Property,A light variant of the color purple which resembles the color of the flowers of a Syringa tree.,project_semantic_field,no,0,0,0,,no
+3753,MAGENTA,Sense perception,Property,A variant of the color red but deeper and mixed with purple.,project_semantic_field,no,0,0,0,,no
+3754,TRANSPARENT,Sense perception,Property,If a substance or object permits the uninterrupted passage of light and one can see through it.,project_semantic_field,no,0,0,0,,no
+3761,EMOTIONAL,Emotions and values,Property,"Having any strong feeling, as of joy, sorrow, or fear.",project_semantic_field,no,0,0,0,,no
+3762,SAFE,Emotions and values,Property,Having a feeling of security or protection from harm.,project_semantic_field,no,0,0,0,,no
+3764,BAD OR EVIL,Emotions and values,Property,"Not good; unfavorable; negative, or intending to harm or being/acting ethically wrong.",project_semantic_field,no,0,0,0,,yes
+3795,DARK GREEN,Sense perception,Property,"A darker variant of the color green, mixed with black, with an approximate wavelength between 543 and 549 nm.",project_semantic_field,no,0,0,0,,no
+3798,STINGER,The body,Person/Thing,"The pointed stinging organ of an animal, usually an insect, which is able to penetrate skin. Sometimes used to inject poison.",project_semantic_field,no,0,0,0,,no
+3799,FISHBONE,The body,Person/Thing,"Any of the bones forming the skeleton of a fish, especially one of the sharp slender bones attached to the backbone.",project_semantic_field,no,0,0,0,,no
+3805,SHY OR ASHAMED,Emotions and values,Property,The feeling of being uncomfortable with attracting attention or feeling shame or guilt.,project_semantic_field,no,0,0,0,,yes
+3807,EYEBALL,The body,Person/Thing,"The partly visible orb nesting in the eye socket which contains for example pupil, retina and iris and is connected to the brain via the optic nerve.",project_semantic_field,no,0,0,0,,no
+3812,COWARDLY,Emotions and values,Property,Not being brave or courageous; an attribute describing someone who is easily frightened or disheartened in the face of difficulty or danger.,project_semantic_field,no,0,0,0,,no
+3813,DISOBEDIENT,Emotions and values,Property,Refusing to obey what someone in authority is requesting.,project_semantic_field,no,0,0,0,,no
+3814,HANDSOME,Emotions and values,Property,Used to describe a person that is attractive and pleasing in appearance.,project_semantic_field,no,0,0,0,,no
+3818,HOT (FEELING HOT),Sense perception,Property,The subjective feeling of an increased body temperature.,project_semantic_field,no,0,0,0,,no
+3819,COLD (FEELING COLD),Sense perception,Property,The subjective feeling of a decreased body temperature.,project_semantic_field,no,0,0,0,,no
+3828,HEALTHINESS,The body,Person/Thing,Relating to the general state of health and well-being.,project_semantic_field,no,0,0,0,,no
+3834,LOVE (AFFECTION),Emotions and values,Person/Thing,A feeling of affection and fondness for someone.,project_semantic_field,no,0,0,0,,no
+3838,HANDSPAN,The body,Person/Thing,The distance between splayed out thumb and little finger or index finger of a human hand. Formerly used as a unit of measurement or for roughly gauging small lengths around 20 centimeters.,project_semantic_field,no,0,0,0,,no
+3844,CONTEMPT,Emotions and values,Person/Thing,A feeling of ultimate disgust and a complete lack of respect towards somebody.,project_semantic_field,no,0,0,0,,no
+3845,DISAPPOINTMENT,Emotions and values,Person/Thing,A feeling of sadness because something did not happen the way it was expected or did not happen at all.,project_semantic_field,no,0,0,0,,no
+3846,EXCITEMENT,Emotions and values,Person/Thing,A feeling of extreme but short-term happiness.,project_semantic_field,no,0,0,0,,no
+3847,INTEREST (FEELING),Emotions and values,Person/Thing,A desire to learn about something or somebody.,project_semantic_field,no,0,0,0,,no
+3848,SURPRISE (FEELING),Emotions and values,Person/Thing,A feeling caused by something unexpected.,project_semantic_field,no,0,0,0,,no
+3849,TRIUMPH,Emotions and values,Person/Thing,A feeling of extreme pleasure and excitement as a result of success or a victory.,project_semantic_field,no,0,0,0,,no
+3850,AMUSEMENT,Emotions and values,Person/Thing,A feeling caused by doing or watching something entertaining or funny.,project_semantic_field,no,0,0,0,,no
+3851,AWE,Emotions and values,Person/Thing,A feeling of deep respect mixed with slight fear or wonder.,project_semantic_field,no,0,0,0,,no
+3852,CONCENTRATION,Emotions and values,Person/Thing,The ability to direct all the attention to one thing or activity.,project_semantic_field,no,0,0,0,,no
+3853,CONFUSION,Emotions and values,Person/Thing,A feeling of uncertainty about what to do or what is happening.,project_semantic_field,no,0,0,0,,no
+3854,SADNESS,Emotions and values,Person/Thing,A feeling of being unhappy because something is missing or wrong.,project_semantic_field,no,0,0,0,,no
+3855,ITCH (CAUSE ITCHING OR FEEL ITCHY),The body,Action/Process,To have an unpleasant sensation on the skin that provokes the need to scratch; to be the cause of this sensation.,project_semantic_field,yes,452,332,49,153,no
+3856,ITCH OR ITCHY OR ITCHING,The body,Other,"To have an unpleasant sensation on the skin that provokes the need to scratch or to be the cause of this sensation; the result of itching, i.e. an unpleasant sensation on the skin, or the property of having or producing such a sensation.",project_semantic_field,no,0,0,0,,no
+3858,CONFUSED,Cognition,Property,Being in a state of not exactly knowing or understanding what is happening; bewildered; perplexed.,project_semantic_field,no,0,0,0,,no
+3862,HEAR OR LISTEN,Sense perception,Action/Process,"To perceive sound with the ear, with or without paying attention to it.",project_semantic_field,no,0,0,0,,no
+3864,HURT OR PAIN,The body,Other,"To experience an unpleasant physical sensation that is often the result of an injury, disease or other ailment; an unpleasant physical sensation itself.",project_semantic_field,no,0,0,0,,no
+3866,ABORTION,The body,Person/Thing,An intervention in a pregnancy by removal or expulsion of an embryo or fetus resulting in termination of the pregnancy.,project_semantic_field,no,0,0,0,,no
+3867,ALCOHOLIC (PERSON),The body,Person/Thing,A person who is affected by alcoholism in that they frequently drink alcohol which leads to addiction.,project_semantic_field,no,0,0,0,,no
+3868,ALLERGY,The body,Person/Thing,"A bodily reaction due to a hypersensitivity to an antigen or a pathological immunological reaction to substances, situations, or physical states.",project_semantic_field,no,0,0,0,,no
+3869,ANXIOUS,Emotions and values,Property,To feel uneasiness of mind caused by anxiety.,project_semantic_field,no,0,0,0,,no
+3872,BLOND,The body,Property,A pale yellowish-brown color usually of hair.,project_semantic_field,no,0,0,0,,no
+3874,KNOWLEDGE,Cognition,Person/Thing,The fact or state of knowing something or being familiar with a certain type of technique.,project_semantic_field,no,0,0,0,,no
+3876,DENTIST,The body,Person/Thing,"A person who is medically trained and licensed to practice the prevention, diagnosis, and treatment of diseases, injuries, and malformations of the teeth, jaws, and mouth.",project_semantic_field,no,0,0,0,,no
+3877,DEPRESSION,Emotions and values,Person/Thing,A state of feeling sad that can become a chronic illness.,project_semantic_field,no,0,0,0,,no
+3879,IMAGINE,Cognition,Action/Process,To form a mental image of (something not present).,project_semantic_field,no,0,0,0,,no
+3883,NOISY,Sense perception,Property,To make a lot of noise.,project_semantic_field,no,0,0,0,,no
+3884,PATIENT,Emotions and values,Property,Enduring difficult situations or a long waiting time with an even temper.,project_semantic_field,no,0,0,0,,no
+3885,IMPATIENT,Emotions and values,Property,Becoming irritable in difficult situations or during long waiting times.,project_semantic_field,no,0,0,0,,no
+3891,EARHOLE,The body,Person/Thing,The outer opening of the ear.,project_semantic_field,no,0,0,0,,no
+3895,DETECT,Cognition,Action/Process,To notice or recognize something that is not particularly obvious.,project_semantic_field,no,0,0,0,,no
+3912,BREAST MILK,The body,Person/Thing,The milk of humans.,project_semantic_field,no,0,0,0,,no
+3914,TURQUOISE,Sense perception,Property,Having a light greenish blue as its color.,project_semantic_field,no,0,0,0,,no
+3915,PRIDE,Emotions and values,Person/Thing,An emotional state of being proud.,project_semantic_field,no,0,0,0,,no
+3916,PLEASURE,Emotions and values,Person/Thing,An emotional state of sensual gratification or frivolous amusement.,project_semantic_field,no,0,0,0,,no
+3917,DEVIL,Religion and belief,Person/Thing,"The personal supreme spirit of evil often represented in Christian belief as the tempter of humankind, the leader of all apostate angels, and the ruler of hell.",project_semantic_field,no,0,0,0,,no
+3944,LOWER LIP,The body,Person/Thing,The lower fleshy protrusion around the opening of the mouth.,project_semantic_field,no,0,0,0,,no
+3955,HOSTILITY,Emotions and values,Person/Thing,"An aversion, feeling of rivalry, or aggressiveness experienced by an individual or group towards another.",project_semantic_field,no,0,0,0,,no
+3957,SYSTEM,Cognition,Person/Thing,A set of connected elements that form a whole by virtue of their interrelatedness and function.,project_semantic_field,no,0,0,0,,no
+3959,RELATIONSHIP,Cognition,Person/Thing,"The way in which two elements or individuals are connected, usually in a social or affective sense.",project_semantic_field,no,0,0,0,,no
+3960,IDENTITY,Cognition,Person/Thing,"A persisting state of being the same for an entity or someone, from an objective or a subjective standpoint. Commonly referring to an individual's self-sense of being as a distinct person.",project_semantic_field,no,0,0,0,,no
+3962,DISCIPLINE,Emotions and values,Person/Thing,"The ability and training of self-control and diligence, usually in abiding by a set of rules.",project_semantic_field,no,0,0,0,,no
+3964,SPLENDOR,Emotions and values,Person/Thing,"The aesthetic and moral quality of being splendid, magnificent, or grand.",project_semantic_field,no,0,0,0,,no
+3965,TRAUMA,Emotions and values,Person/Thing,"A physical wound and, in particular, a psychological state of pain, ensued from a harmful experience of set of events.",project_semantic_field,no,0,0,0,,no
+3966,CONCEPT,Cognition,Person/Thing,A particular object of thought formulated as an abstract or general idea.,project_semantic_field,no,0,0,0,,no
+3967,CONTENT,Cognition,Person/Thing,"In its physical sense, substance held by a recipient. In its cognitive sense, information or substance matter of a given subject.",project_semantic_field,no,0,0,0,,no
+3968,EFFECT,Cognition,Person/Thing,The manifestation of the particular influence of a given action on something.,project_semantic_field,no,0,0,0,,no
+3972,EXCITED,Emotions and values,Property,"Having a feeling of enthusiasm or full of energy, often arising when something good is happening or about to happen.",project_semantic_field,no,0,0,0,,no
+3973,DEPRESSED,Emotions and values,Property,"A mental state of despondency, unhappinness, or hopelessness.",project_semantic_field,no,0,0,0,,no
+3974,UNHAPPY,Emotions and values,Property,"Feeling not cheerful or glad, sometimes due to a misfortune.",project_semantic_field,no,0,0,0,,no
+3975,NERVOUS,Emotions and values,Property,"A mental state of nervousness or agitation. Also, being easily excited or irritated.",project_semantic_field,no,0,0,0,,no
+3977,SHINY,Sense perception,Property,Property of a surface that is bright from reflected light.,project_semantic_field,no,0,0,0,,no
+3987,HOARSE,Sense perception,Property,"(Of a voice or a person) Having a rough voice, often because of a sore throat or a cold.",project_semantic_field,no,0,0,0,,no
+4037,CHEERFUL,Emotions and values,Property,"Having a feeling of happiness, positivity or being in good spirits.",project_semantic_field,no,0,0,0,,no
+4038,FUNNY,Emotions and values,Property,"Causing laughter and amusement caused by jokes, humor or unexpected situations.",project_semantic_field,no,0,0,0,,no
+4040,WISDOM,Cognition,Person/Thing,"The ability to make sound decisions and judgments based on knowledge, experience, and understanding, often developed over time and with age, and incorporating insight into complex situations.",project_semantic_field,no,0,0,0,,no
+4051,BEAUTY,Emotions and values,Person/Thing,"A quality or combination of qualities that pleases the senses or the mind, especially through harmony, balance, or appearance",project_semantic_field,no,0,0,0,,no
+4052,INDIFFERENT,Emotions and values,Property,"Lacking interest, concern, or sympathy toward something; showing no strong positive or negative reaction.",project_semantic_field,no,0,0,0,,no
+4053,MODEST,Emotions and values,Property,"Having a humble opinion of one’s own abilities or achievements, or showing simplicity and restraint in behavior, appearance, or lifestyle.",project_semantic_field,no,0,0,0,,no
+4056,CHAOS,Emotions and values,Person/Thing,"A state of complete disorder, confusion, or unpredictability, often lacking any clear pattern or organization.",project_semantic_field,no,0,0,0,,no
+4057,ANGEL,Religion and belief,Person/Thing,"A spiritual being in religious traditions, especially Christianity, regarded as a messenger or servant of God, often depicted as benevolent, immortal, and winged.",project_semantic_field,no,0,0,0,,no
+4060,PASSION,Emotions and values,Person/Thing,"A powerful and overwhelming emotional state characterized by intense feelings such as love, desire, or enthusiasm that strongly motivates behavior or thought.",project_semantic_field,no,0,0,0,,no
+4062,FUN,Emotions and values,Person/Thing,"A feeling or experience of enjoyment, amusement, or lighthearted pleasure, often arising from engaging activities or social interactions.",project_semantic_field,no,0,0,0,,no
+4067,ARROGANT,Emotions and values,Property,Having an exaggerated sense of one’s own importance or abilities; displaying overbearing pride or self-confidence.,project_semantic_field,no,0,0,0,,no
+4068,BIBLE,Religion and belief,Person/Thing,"The sacred scriptures of Judaism and Christianity, comprising the Old and New Testaments, considered authoritative and foundational for religious faith and practice.",project_semantic_field,no,0,0,0,,no
+4069,HUMBLE,Emotions and values,Property,Having or showing a modest or low view of one’s own importance; not proud or arrogant.,project_semantic_field,no,0,0,0,,no
+4076,DEVELOPMENT,Cognition,Person/Thing,"The process of growth, progress, or change in various domains, including technical, physical, emotional, cognitive, social, cultural, economic, or biological aspects.",project_semantic_field,no,0,0,0,,no
+4078,QUALITY,Cognition,Person/Thing,"A property or characteristic of a person, object, or substance that can be judged, measured, or perceived.",project_semantic_field,no,0,0,0,,no
+4084,TALENT,Cognition,Person/Thing,"A natural ability or skill that someone can use to perform tasks well. Examples can include playing music, solving problems, or creating art.",project_semantic_field,no,0,0,0,,no
+4087,INTELLIGENCE,Cognition,Person/Thing,"The ability to learn, understand, and apply knowledge, solve problems, and reason effectively.",project_semantic_field,no,0,0,0,,no
+4089,SUCCESS,Emotions and values,Person/Thing,"The achievement of a desired aim, goal, or favorable outcome.",project_semantic_field,no,0,0,0,,no
+4093,AFFECTION,Emotions and values,Person/Thing,"A gentle feeling of fondness, care, or attachment toward someone or something, often expressed in small gestures or attention, not necessarily, but possibly, romantic.",project_semantic_field,no,0,0,0,,no
+4095,SCIENCE,Cognition,Person/Thing,"The systematic study of natural, social, or formal phenomena through observation, experimentation, reasoning, and theorizing to understand patterns and establish reliable principles.",project_semantic_field,no,0,0,0,,no
+4096,LONELY,Emotions and values,Property,"Experiencing a state of being alone or isolated, often accompanied by a desire for company or connection.",project_semantic_field,no,0,0,0,,no
+4099,ELEGANT,Emotions and values,Property,"Displaying refined grace, style, or beauty in appearance, manner, or design.",project_semantic_field,no,0,0,0,,no
+4100,PRAYER,Religion and belief,Person/Thing,"A ritual or personal act of communicating with a deity or higher power, often involving words, thoughts, or gestures, typically to give thanks, request help, or express devotion.",project_semantic_field,no,0,0,0,,no
+4102,OBEDIENT,Emotions and values,Property,"Behaving in accordance with rules, commands, or authority.",project_semantic_field,no,0,0,0,,no
+4104,BRUTAL,Emotions and values,Property,"Extremely harsh, violent, or cruel in nature or behavior.",project_semantic_field,no,0,0,0,,no
+4106,STIFF,Sense perception,Property,"Rigid or difficult to bend, move, or manipulate.",project_semantic_field,no,0,0,0,,no
+4107,LIVELY,Emotions and values,Property,"Full of energy, activity, or spirited movement; animated or vibrant.",project_semantic_field,no,0,0,0,,no
+4109,CELL (BIOLOGY),The body,Person/Thing,"The basic structural and functional unit of all living organisms, consisting of a membrane-bound structure that contains the components necessary for life.",project_semantic_field,no,0,0,0,,no
+4110,CANCER (DISEASE),The body,Person/Thing,"A serious disease characterized by the uncontrolled growth and spread of abnormal cells in the body, which can invade tissues and organs.",project_semantic_field,no,0,0,0,,no
+4111,COMFORTABLE,Emotions and values,Property,Feeling physically or mentally at ease; free from discomfort or distress.,project_semantic_field,no,0,0,0,,no
+4112,COMFORT,Emotions and values,Person/Thing,"A state of physical or emotional ease; relief from pain, distress, or worry.",project_semantic_field,no,0,0,0,,no
+4113,OPINION,Cognition,Person/Thing,"A personal belief, judgment, or view about a particular matter, which may or may not be based on fact.",project_semantic_field,no,0,0,0,,no
+4118,CONFIDENCE,Emotions and values,Person/Thing,"A feeling of trust or assurance in oneself, one’s abilities, or the reliability of someone or something.",project_semantic_field,no,0,0,0,,no
+4119,REALITY,Cognition,Person/Thing,"The state of things as they actually exist, rather than as they may appear or be imagined.",project_semantic_field,no,0,0,0,,no
+4122,AGONY,Emotions and values,Person/Thing,Intense physical or mental pain and suffering.,project_semantic_field,no,0,0,0,,no
+4123,COMPETENCE,Cognition,Person/Thing,The ability or skill to perform a task effectively and successfully.,project_semantic_field,no,0,0,0,,no
+4125,GUILT,Emotions and values,Person/Thing,A negative emotional state arising from the belief or awareness that one has committed a wrong or violated a moral or social standard.,project_semantic_field,no,0,0,0,,no
+4148,TENSE,Emotions and values,Property,"Characterized by mental or muscular strain, stress, or heightened alertness; can describe emotions, physical states, or situations.",project_semantic_field,no,0,0,0,,no
+4154,CATHEDRAL,Religion and belief,Person/Thing,A large and principal church that serves as the official seat of a bishop within a Christian diocese.,project_semantic_field,no,0,0,0,,no
+4155,CHAPEL,Religion and belief,Person/Thing,"A small place of Christian worship, typically serving a private community or institution.",project_semantic_field,no,0,0,0,,no
+4181,NEED OR NECESSITY,Cognition,Person/Thing,"A condition or state in which something is required or essential for a person or system to function, survive, or achieve a goal.",project_semantic_field,no,0,0,0,,no

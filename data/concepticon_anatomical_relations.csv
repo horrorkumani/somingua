@@ -1,0 +1,18 @@
+Source_ID,Source_Gloss,Source_Field,Relation,Target_ID,Target_Gloss,Target_Field
+1256,HEAD,The body,partof,523,BACK OF HEAD,The body
+1256,HEAD,The body,partof,1583,BRAIN,The body
+1592,CHEST,The body,partof,1402,BREAST,The body
+1256,HEAD,The body,partof,1247,EAR,The body
+1256,HEAD,The body,partof,1040,HAIR,The body
+1256,HEAD,The body,partof,1393,HORN (ANATOMY),The body
+1251,BELLY,The body,partof,1838,NAVEL,The body
+1592,CHEST,The body,partof,796,NIPPLE,The body
+1256,HEAD,The body,partof,1605,SKULL,The body
+1256,HEAD,The body,partof,1604,TEMPLES,The body
+1256,HEAD,The body,partof,1560,FACE,The body
+1224,LIVER,The body,instanceof,2778,PIG LIVER,The body
+2114,BELLY OR STOMACH,The body,narrower,1251,BELLY,The body
+2114,BELLY OR STOMACH,The body,narrower,819,STOMACH,The body
+2436,GUTS OR HEART,The body,narrower,1223,HEART,The body
+1334,GUTS,The body,instanceof,1991,INTESTINES,The body
+2436,GUTS OR HEART,The body,narrower,1334,GUTS,The body

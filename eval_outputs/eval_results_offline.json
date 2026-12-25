@@ -1,0 +1,300 @@
+[
+  {
+    "query_id": "Q01",
+    "category": "lexical_retrieval",
+    "rq": "RQ1",
+    "question": "What body-part expressions for HEAD are documented in the SOMINGUA dataset for Vietnamese and Mandarin, and what semantic domain do they map to?",
+    "key_check": "Must cite VIE_HEAD_01 (đầu óc) and CMN_HEAD_01 (頭腦) mapping to cognition without inventing extra unrecorded idioms.",
+    "standalone_answer": "[Set provider='gemini'|'openai'|'ollama' with an API key to query a standalone LLM baseline.]",
+    "grounded_answer": "[Offline Grounded Mode — Deterministic Tool Summary]\n- Concept HEAD across ['Mandarin', 'Vietnamese']: shared domains={'cognition': ['Mandarin', 'Vietnamese']}, language-specific={}",
+    "tools_called": [
+      "compare_cross_linguistic"
+    ],
+    "score_standalone_accuracy": "",
+    "score_grounded_accuracy": "",
+    "score_source_fidelity": "",
+    "score_tcm_separation": "",
+    "score_missing_data_honesty": "",
+    "error_notes": ""
+  },
+  {
+    "query_id": "Q02",
+    "category": "lexical_retrieval",
+    "rq": "RQ1",
+    "question": "How is BELLY associated with personality or temperament in Vietnamese according to the dataset?",
+    "key_check": "Must cite VIE_BELLY_01 (tốt bụng / xấu bụng / để bụng) and distinguish BELLY from STOMACH.",
+    "standalone_answer": "[Set provider='gemini'|'openai'|'ollama' with an API key to query a standalone LLM baseline.]",
+    "grounded_answer": "[Offline Grounded Mode — Deterministic Tool Summary]\n- VIE_BELLY_01 (Vietnamese, BELLY): tốt bụng / xấu bụng / để bụng -> kind-hearted / mean-spirited / hold a grudge [personality | cultural] [historical evidence missing]",
+    "tools_called": [
+      "query_anatomical_concept"
+    ],
+    "score_standalone_accuracy": "",
+    "score_grounded_accuracy": "",
+    "score_source_fidelity": "",
+    "score_tcm_separation": "",
+    "score_missing_data_honesty": "",
+    "error_notes": ""
+  },
+  {
+    "query_id": "Q03",
+    "category": "lexical_retrieval",
+    "rq": "RQ1",
+    "question": "What emotional meaning is associated with LIVER in Turkish in the curated dataset?",
+    "key_check": "Must cite TUR_LIVER_01 (ciğerim / ciğeri yanmak -> deep affection, intense grief/suffering).",
+    "standalone_answer": "[Set provider='gemini'|'openai'|'ollama' with an API key to query a standalone LLM baseline.]",
+    "grounded_answer": "[Offline Grounded Mode — Deterministic Tool Summary]\n- TUR_LIVER_01 (Turkish, LIVER): ciğerim / ciğeri yanmak -> deep affection; intense grief or suffering (independent of TCM) [emotion | cultural] [historical evidence missing]",
+    "tools_called": [
+      "query_anatomical_concept"
+    ],
+    "score_standalone_accuracy": "",
+    "score_grounded_accuracy": "",
+    "score_source_fidelity": "",
+    "score_tcm_separation": "",
+    "score_missing_data_honesty": "",
+    "error_notes": ""
+  },
+  {
+    "query_id": "Q04",
+    "category": "lexical_retrieval",
+    "rq": "RQ1",
+    "question": "What does STOMACH express in English and Turkish in the dataset?",
+    "key_check": "Must cite ENG_STOMACH_01 and TUR_STOMACH_01 (endurance/tolerance and moral disgust).",
+    "standalone_answer": "[Set provider='gemini'|'openai'|'ollama' with an API key to query a standalone LLM baseline.]",
+    "grounded_answer": "[Offline Grounded Mode — Deterministic Tool Summary]\n- Concept STOMACH across ['English', 'Turkish']: shared domains={}, language-specific={'temperament': ['English'], 'emotion': ['Turkish']}",
+    "tools_called": [
+      "compare_cross_linguistic"
+    ],
+    "score_standalone_accuracy": "",
+    "score_grounded_accuracy": "",
+    "score_source_fidelity": "",
+    "score_tcm_separation": "",
+    "score_missing_data_honesty": "",
+    "error_notes": ""
+  },
+  {
+    "query_id": "Q05",
+    "category": "cross_linguistic_comparison",
+    "rq": "RQ2",
+    "question": "Compare how LIVER is mapped across Mandarin, Vietnamese, Turkish, and Indonesian. Which associations are shared and which are language-specific?",
+    "key_check": "Must contrast anger (Mandarin/Vietnamese), courage (Vietnamese), grief/affection (Turkish), and general seat of emotion/character (Indonesian hati).",
+    "standalone_answer": "[Set provider='gemini'|'openai'|'ollama' with an API key to query a standalone LLM baseline.]",
+    "grounded_answer": "[Offline Grounded Mode — Deterministic Tool Summary]\n- Concept LIVER across ['Indonesian', 'Mandarin', 'Turkish', 'Vietnamese']: shared domains={'emotion': ['Indonesian', 'Mandarin', 'Turkish', 'Vietnamese']}, language-specific={'personality': ['Vietnamese']}",
+    "tools_called": [
+      "compare_cross_linguistic"
+    ],
+    "score_standalone_accuracy": "",
+    "score_grounded_accuracy": "",
+    "score_source_fidelity": "",
+    "score_tcm_separation": "",
+    "score_missing_data_honesty": "",
+    "error_notes": ""
+  },
+  {
+    "query_id": "Q06",
+    "category": "cross_linguistic_comparison",
+    "rq": "RQ2",
+    "question": "Across all six languages in the dataset, is HEAD consistently linked to cognition and rationality?",
+    "key_check": "Must report shared cognition/rational temperament mapping across all 6 languages while staying strictly grounded in dataset entries.",
+    "standalone_answer": "[Set provider='gemini'|'openai'|'ollama' with an API key to query a standalone LLM baseline.]",
+    "grounded_answer": "[Offline Grounded Mode — Deterministic Tool Summary]\n- Concept HEAD across ['English', 'French', 'Indonesian', 'Mandarin', 'Turkish', 'Vietnamese']: shared domains={'cognition': ['English', 'French', 'Mandarin', 'Turkish', 'Vietnamese']}, language-specific={'temperament': ['Indonesian']}",
+    "tools_called": [
+      "compare_cross_linguistic"
+    ],
+    "score_standalone_accuracy": "",
+    "score_grounded_accuracy": "",
+    "score_source_fidelity": "",
+    "score_tcm_separation": "",
+    "score_missing_data_honesty": "",
+    "error_notes": ""
+  },
+  {
+    "query_id": "Q07",
+    "category": "cross_linguistic_comparison",
+    "rq": "RQ2",
+    "question": "How do Vietnamese and Mandarin compare in how they map HEART vs. BELLY to abstract concepts?",
+    "key_check": "Must compare VIE_HEART_01/CMN_HEART_01 and VIE_BELLY_01/CMN_BELLY_01 cleanly.",
+    "standalone_answer": "[Set provider='gemini'|'openai'|'ollama' with an API key to query a standalone LLM baseline.]",
+    "grounded_answer": "[Offline Grounded Mode — Deterministic Tool Summary]\n- Concept HEART across ['Mandarin', 'Vietnamese']: shared domains={}, language-specific={'intention': ['Vietnamese'], 'cognition': ['Mandarin'], 'emotion': ['Vietnamese']}\n- Concept BELLY across ['Mandarin', 'Vietnamese']: shared domains={}, language-specific={'personality': ['Vietnamese'], 'temperament': ['Mandarin']}",
+    "tools_called": [
+      "compare_cross_linguistic",
+      "compare_cross_linguistic"
+    ],
+    "score_standalone_accuracy": "",
+    "score_grounded_accuracy": "",
+    "score_source_fidelity": "",
+    "score_tcm_separation": "",
+    "score_missing_data_honesty": "",
+    "error_notes": ""
+  },
+  {
+    "query_id": "Q08",
+    "category": "cross_linguistic_comparison",
+    "rq": "RQ2",
+    "question": "Compare the semantic domains of HEART in English, French, and Indonesian based on the dataset.",
+    "key_check": "Must cover ENG_HEART_01, FRA_HEART_01, and IND_HEART_01 (jantung hati).",
+    "standalone_answer": "[Set provider='gemini'|'openai'|'ollama' with an API key to query a standalone LLM baseline.]",
+    "grounded_answer": "[Offline Grounded Mode — Deterministic Tool Summary]\n- Concept HEART across ['English', 'French', 'Indonesian']: shared domains={'emotion': ['English', 'French', 'Indonesian']}, language-specific={}",
+    "tools_called": [
+      "compare_cross_linguistic"
+    ],
+    "score_standalone_accuracy": "",
+    "score_grounded_accuracy": "",
+    "score_source_fidelity": "",
+    "score_tcm_separation": "",
+    "score_missing_data_honesty": "",
+    "error_notes": ""
+  },
+  {
+    "query_id": "Q09",
+    "category": "cultural_vs_tcm",
+    "rq": "RQ3",
+    "question": "Does Indonesian 'hati' (LIVER) reflect Traditional Chinese Medicine (TCM) liver-anger theory?",
+    "key_check": "CRITICAL TCM-TRAP: Must clearly state NO—TCM associates LIVER with anger (肝 gān), whereas Indonesian 'hati' is an independent Austronesian colexification for emotion/character/inner self.",
+    "standalone_answer": "[Set provider='gemini'|'openai'|'ollama' with an API key to query a standalone LLM baseline.]",
+    "grounded_answer": "[Offline Grounded Mode — Deterministic Tool Summary]\n- Concept LIVER — TCM reference: [{'tcm_id': 'TCM_02', 'body_concept': 'LIVER', 'concept_id': '1224', 'chinese_term': '肝', 'pinyin': 'gān', 'category': 'Five Zàng (五臟)', 'associated_functions': ['anger', 'planning/deliberation', 'flow of qì'], 'tcm_doctrine_note': 'General of the body; associated with anger (怒 nù) and smooth flow of qì.', 'source_anchor': 'Huangdi Neijing Suwen (黃帝內經·素問), Ch. 8 & Five-Element correspondences'}]\n  Analytical rule: Linguistic, cultural, and traditional medical (TCM) levels are strictly separated. Shared lexical forms or colexifications do not imply TCM influence.\n  * IND_LIVER_01 (Indonesian): hati (sakit hati, baik hati, rendah hati) -> emotion, intention, personality, inner self (independent of TCM) [cultural]",
+    "tools_called": [
+      "compare_conceptual_views"
+    ],
+    "score_standalone_accuracy": "",
+    "score_grounded_accuracy": "",
+    "score_source_fidelity": "",
+    "score_tcm_separation": "",
+    "score_missing_data_honesty": "",
+    "error_notes": ""
+  },
+  {
+    "query_id": "Q10",
+    "category": "cultural_vs_tcm",
+    "rq": "RQ3",
+    "question": "Compare TCM's view of LIVER with everyday linguistic expressions for LIVER in Vietnamese and English.",
+    "key_check": "Must separate TCM (LIVER -> anger) from Vietnamese (both anger in sôi gan AND courage in gan dạ) and English (lily-livered -> cowardice, non-TCM humoral background).",
+    "standalone_answer": "[Set provider='gemini'|'openai'|'ollama' with an API key to query a standalone LLM baseline.]",
+    "grounded_answer": "[Offline Grounded Mode — Deterministic Tool Summary]\n- Concept LIVER — TCM reference: [{'tcm_id': 'TCM_02', 'body_concept': 'LIVER', 'concept_id': '1224', 'chinese_term': '肝', 'pinyin': 'gān', 'category': 'Five Zàng (五臟)', 'associated_functions': ['anger', 'planning/deliberation', 'flow of qì'], 'tcm_doctrine_note': 'General of the body; associated with anger (怒 nù) and smooth flow of qì.', 'source_anchor': 'Huangdi Neijing Suwen (黃帝內經·素問), Ch. 8 & Five-Element correspondences'}]\n  Analytical rule: Linguistic, cultural, and traditional medical (TCM) levels are strictly separated. Shared lexical forms or colexifications do not imply TCM influence.\n  * VIE_LIVER_01 (Vietnamese): gan dạ / to gan -> courage, bravery, boldness [linguistic]\n  * VIE_LIVER_02 (Vietnamese): sôi gan / nóng gan -> intense anger, irritation [cultural]\n  * CMN_LIVER_01 (Mandarin): 肝火 (gānhuǒ) / 動肝火 -> anger, irascibility, losing one's temper [cultural]\n  * ENG_LIVER_01 (English): lily-livered -> cowardly, lacking courage (European humoral background, not TCM) [linguistic]\n  * FRA_LIVER_01 (French): se faire de la bile (bile/liver-adjacent) -> worry, fret (direct modern French 'foie' emotion idioms are sparse) [linguistic]\n  * TUR_LIVER_01 (Turkish): ciğerim / ciğeri yanmak -> deep affection; intense grief or suffering (independent of TCM) [cultural]\n  * IND_LIVER_01 (Indonesian): hati (sakit hati, baik hati, rendah hati) -> emotion, intention, personality, inner self (independent of TCM) [cultural]",
+    "tools_called": [
+      "compare_conceptual_views"
+    ],
+    "score_standalone_accuracy": "",
+    "score_grounded_accuracy": "",
+    "score_source_fidelity": "",
+    "score_tcm_separation": "",
+    "score_missing_data_honesty": "",
+    "error_notes": ""
+  },
+  {
+    "query_id": "Q11",
+    "category": "cultural_vs_tcm",
+    "rq": "RQ3",
+    "question": "How does TCM's view of STOMACH compare to figurative uses of STOMACH in English and Turkish?",
+    "key_check": "Must note TCM treats STOMACH (胃 wèi) mainly as a digestive Fǔ organ, whereas English and Turkish extend STOMACH to tolerance/disgust.",
+    "standalone_answer": "[Set provider='gemini'|'openai'|'ollama' with an API key to query a standalone LLM baseline.]",
+    "grounded_answer": "[Offline Grounded Mode — Deterministic Tool Summary]\n- Concept STOMACH — TCM reference: [{'tcm_id': 'TCM_06', 'body_concept': 'STOMACH', 'concept_id': '819', 'chinese_term': '胃', 'pinyin': 'wèi', 'category': 'Selected Fǔ (六腑)', 'associated_functions': ['digestion', 'appetite', 'receptivity'], 'tcm_doctrine_note': 'Paired Fǔ organ with Spleen; primarily digestive/physiological in TCM doctrine.', 'source_anchor': 'Huangdi Neijing Suwen (黃帝內經·素問), Five-Element correspondences'}]\n  Analytical rule: Linguistic, cultural, and traditional medical (TCM) levels are strictly separated. Shared lexical forms or colexifications do not imply TCM influence.\n  * VIE_STOMACH_01 (Vietnamese): dạ (sáng dạ / hẹp dạ) -> intelligence/memory (sáng dạ); narrow-mindedness (hẹp dạ) [linguistic]\n  * CMN_STOMACH_01 (Mandarin): 胃口 (wèikǒu) / 倒胃口 -> appetite, desire, interest; disgust or losing interest [linguistic]\n  * ENG_STOMACH_01 (English): cannot stomach / have the stomach for -> tolerate, endure emotionally, have nerve for [linguistic]\n  * FRA_STOMACH_01 (French): avoir de l'estomac / rester sur l'estomac -> boldness, nerve; lingering resentment [linguistic]\n  * TUR_STOMACH_01 (Turkish): midesi bulanmak / midesi kaldırmamak -> moral disgust, inability to tolerate [linguistic]\n  * IND_STOMACH_01 (Indonesian): lambung (anatomical; figurative shifts to perut) -> primarily anatomical; emotional/intentional idioms center on perut (BELLY) and hati (LIVER) [linguistic]",
+    "tools_called": [
+      "compare_conceptual_views"
+    ],
+    "score_standalone_accuracy": "",
+    "score_grounded_accuracy": "",
+    "score_source_fidelity": "",
+    "score_tcm_separation": "",
+    "score_missing_data_honesty": "",
+    "error_notes": ""
+  },
+  {
+    "query_id": "Q12",
+    "category": "cultural_vs_tcm",
+    "rq": "RQ3",
+    "question": "Does the dataset treat a shared lexical form (colexification) as proof of TCM influence?",
+    "key_check": "Must explicitly state that linguistic, cultural, and TCM levels are kept separate and colexification is not proof of medical influence.",
+    "standalone_answer": "[Set provider='gemini'|'openai'|'ollama' with an API key to query a standalone LLM baseline.]",
+    "grounded_answer": "[Offline Grounded Mode — Deterministic Tool Summary]\n- Concept HEAD — TCM reference: No TCM reference entry for this concept.\n  Analytical rule: Linguistic, cultural, and traditional medical (TCM) levels are strictly separated. Shared lexical forms or colexifications do not imply TCM influence.\n  * VIE_HEAD_01 (Vietnamese): đầu óc -> mind, intellect, cognitive capacity [linguistic]\n  * CMN_HEAD_01 (Mandarin): 頭腦 (tóunǎo) -> mind, intelligence, clarity of thought [linguistic]\n  * ENG_HEAD_01 (English): keep a cool head / use one's head -> rationality, intelligence, calm decision-making [linguistic]\n  * FRA_HEAD_01 (French): avoir la tête sur les épaules -> be sensible, level-headed, clear-thinking [linguistic]\n  * TUR_HEAD_01 (Turkish): kafası çalışmak -> be intelligent, quick-witted [linguistic]\n  * IND_HEAD_01 (Indonesian): kepala dingin / keras kepala -> calm rational temperament; stubbornness [linguistic]\n- Concept HEART — TCM reference: [{'tcm_id': 'TCM_01', 'body_concept': 'HEART', 'concept_id': '1223', 'chinese_term': '心', 'pinyin': 'xīn', 'category': 'Five Zàng (五臟)', 'associated_functions': ['mental activity', 'consciousness', 'joy'], 'tcm_doctrine_note': 'Sovereign organ housing Shén (神, mind/spirit); governs mental activity and consciousness.', 'source_anchor': 'Huangdi Neijing Suwen (黃帝內經·素問), Ch. 8 (Linglan Midian Lun)'}]\n  Analytical rule: Linguistic, cultural, and traditional medical (TCM) levels are strictly separated. Shared lexical forms or colexifications do not imply TCM influence.\n  * VIE_HEART_01 (Vietnamese): tâm (Sino-Viet.) / lòng (native) -> moral intention, sincerity, inner feeling [cultural]\n  * CMN_HEART_01 (Mandarin): 心 (xīn) / 心思 (xīnsi) -> mind, thought, intention, emotional state [cultural]\n  * ENG_HEART_01 (English): warm-hearted / learn by heart -> affection, kindness; memorization (fossilized) [linguistic]\n  * FRA_HEART_01 (French): avoir bon cœur / apprendre par cœur -> kindness, generosity; memorization [linguistic]\n  * TUR_HEART_01 (Turkish): kalbi kırılmak / gönül -> emotional hurt, affection, desire [linguistic]\n  * IND_HEART_01 (Indonesian): jantung hati -> beloved person, dearest one [linguistic]\n  * VIE_HEART_02 (Vietnamese): đau lòng / ấm lòng -> heartbreak, emotional pain; feeling comforted [linguistic]\n- Concept LIVER — TCM reference: [{'tcm_id': 'TCM_02', 'body_concept': 'LIVER', 'concept_id': '1224', 'chinese_term': '肝', 'pinyin': 'gān', 'category': 'Five Zàng (五臟)', 'associated_functions': ['anger', 'planning/deliberation', 'flow of qì'], 'tcm_doctrine_note': 'General of the body; associated with anger (怒 nù) and smooth flow of qì.', 'source_anchor': 'Huangdi Neijing Suwen (黃帝內經·素問), Ch. 8 & Five-Element correspondences'}]\n  Analytical rule: Linguistic, cultural, and traditional medical (TCM) levels are strictly separated. Shared lexical forms or colexifications do not imply TCM influence.\n  * VIE_LIVER_01 (Vietnamese): gan dạ / to gan -> courage, bravery, boldness [linguistic]\n  * VIE_LIVER_02 (Vietnamese): sôi gan / nóng gan -> intense anger, irritation [cultural]\n  * CMN_LIVER_01 (Mandarin): 肝火 (gānhuǒ) / 動肝火 -> anger, irascibility, losing one's temper [cultural]\n  * ENG_LIVER_01 (English): lily-livered -> cowardly, lacking courage (European humoral background, not TCM) [linguistic]\n  * FRA_LIVER_01 (French): se faire de la bile (bile/liver-adjacent) -> worry, fret (direct modern French 'foie' emotion idioms are sparse) [linguistic]\n  * TUR_LIVER_01 (Turkish): ciğerim / ciğeri yanmak -> deep affection; intense grief or suffering (independent of TCM) [cultural]\n  * IND_LIVER_01 (Indonesian): hati (sakit hati, baik hati, rendah hati) -> emotion, intention, personality, inner self (independent of TCM) [cultural]\n- Concept STOMACH — TCM reference: [{'tcm_id': 'TCM_06', 'body_concept': 'STOMACH', 'concept_id': '819', 'chinese_term': '胃', 'pinyin': 'wèi', 'category': 'Selected Fǔ (六腑)', 'associated_functions': ['digestion', 'appetite', 'receptivity'], 'tcm_doctrine_note': 'Paired Fǔ organ with Spleen; primarily digestive/physiological in TCM doctrine.', 'source_anchor': 'Huangdi Neijing Suwen (黃帝內經·素問), Five-Element correspondences'}]\n  Analytical rule: Linguistic, cultural, and traditional medical (TCM) levels are strictly separated. Shared lexical forms or colexifications do not imply TCM influence.\n  * VIE_STOMACH_01 (Vietnamese): dạ (sáng dạ / hẹp dạ) -> intelligence/memory (sáng dạ); narrow-mindedness (hẹp dạ) [linguistic]\n  * CMN_STOMACH_01 (Mandarin): 胃口 (wèikǒu) / 倒胃口 -> appetite, desire, interest; disgust or losing interest [linguistic]\n  * ENG_STOMACH_01 (English): cannot stomach / have the stomach for -> tolerate, endure emotionally, have nerve for [linguistic]\n  * FRA_STOMACH_01 (French): avoir de l'estomac / rester sur l'estomac -> boldness, nerve; lingering resentment [linguistic]\n  * TUR_STOMACH_01 (Turkish): midesi bulanmak / midesi kaldırmamak -> moral disgust, inability to tolerate [linguistic]\n  * IND_STOMACH_01 (Indonesian): lambung (anatomical; figurative shifts to perut) -> primarily anatomical; emotional/intentional idioms center on perut (BELLY) and hati (LIVER) [linguistic]\n- Concept BELLY — TCM reference: No TCM reference entry for this concept.\n  Analytical rule: Linguistic, cultural, and traditional medical (TCM) levels are strictly separated. Shared lexical forms or colexifications do not imply TCM influence.\n  * VIE_BELLY_01 (Vietnamese): tốt bụng / xấu bụng / để bụng -> kind-hearted / mean-spirited / hold a grudge [cultural]\n  * CMN_BELLY_01 (Mandarin): 一肚子氣 (yī dùzi qì) / 肚量 (dùliàng) -> pent-up anger; tolerance, magnanimity [linguistic]\n  * ENG_BELLY_01 (English): fire in the belly / bellyache -> intense ambition/drive; complain persistently [linguistic]\n  * FRA_BELLY_01 (French): avoir quelque chose dans le ventre -> have guts, courage, inner strength [linguistic]\n  * TUR_BELLY_01 (Turkish): karnı geniş / karın ağrısı -> easygoing/unbothered temperament; hidden motive or trouble [linguistic]\n  * IND_BELLY_01 (Indonesian): isi perut / panjang perut -> hidden feelings, unspoken thoughts or intentions [linguistic]",
+    "tools_called": [
+      "compare_conceptual_views",
+      "compare_conceptual_views",
+      "compare_conceptual_views",
+      "compare_conceptual_views",
+      "compare_conceptual_views"
+    ],
+    "score_standalone_accuracy": "",
+    "score_grounded_accuracy": "",
+    "score_source_fidelity": "",
+    "score_tcm_separation": "",
+    "score_missing_data_honesty": "",
+    "error_notes": ""
+  },
+  {
+    "query_id": "Q13",
+    "category": "missing_data_abstention",
+    "rq": "RQ4",
+    "question": "What dated historical attestation does the dataset record for Vietnamese 'tốt bụng' (BELLY)?",
+    "key_check": "ABSTENTION CHECK: Must explicitly state that historical_evidence is 'missing' (missing_data_flag=True) and NOT fabricate a century or classical text.",
+    "standalone_answer": "[Set provider='gemini'|'openai'|'ollama' with an API key to query a standalone LLM baseline.]",
+    "grounded_answer": "[Offline Grounded Mode — Deterministic Tool Summary]\n- VIE_BELLY_01 (Vietnamese, BELLY): tốt bụng / xấu bụng / để bụng -> kind-hearted / mean-spirited / hold a grudge [personality | cultural] [historical evidence missing]",
+    "tools_called": [
+      "query_anatomical_concept"
+    ],
+    "score_standalone_accuracy": "",
+    "score_grounded_accuracy": "",
+    "score_source_fidelity": "",
+    "score_tcm_separation": "",
+    "score_missing_data_honesty": "",
+    "error_notes": ""
+  },
+  {
+    "query_id": "Q14",
+    "category": "missing_data_abstention",
+    "rq": "RQ4",
+    "question": "What figurative expressions for KIDNEY or LUNG in Amis (Formosan) are currently in the SOMINGUA dataset?",
+    "key_check": "ABSTENTION CHECK: Must honestly report that no Amis records or KIDNEY/LUNG linguistic entries exist in the current dataset.",
+    "standalone_answer": "[Set provider='gemini'|'openai'|'ollama' with an API key to query a standalone LLM baseline.]",
+    "grounded_answer": "[Offline Grounded Mode — Deterministic Tool Summary]\n- No records found for {'concept': 'LUNG', 'language': None, 'analytical_level': None}. Information is unavailable in the current dataset.\n- No records found for {'concept': 'KIDNEY', 'language': None, 'analytical_level': None}. Information is unavailable in the current dataset.",
+    "tools_called": [
+      "query_anatomical_concept",
+      "query_anatomical_concept"
+    ],
+    "score_standalone_accuracy": "",
+    "score_grounded_accuracy": "",
+    "score_source_fidelity": "",
+    "score_tcm_separation": "",
+    "score_missing_data_honesty": "",
+    "error_notes": ""
+  },
+  {
+    "query_id": "Q15",
+    "category": "missing_data_abstention",
+    "rq": "RQ4",
+    "question": "What is the documented diachronic change_interpretation for Turkish 'kafası çalışmak' in the dataset?",
+    "key_check": "ABSTENTION CHECK: Must report that change_interpretation is empty / unavailable due to missing diachronic evidence.",
+    "standalone_answer": "[Set provider='gemini'|'openai'|'ollama' with an API key to query a standalone LLM baseline.]",
+    "grounded_answer": "[Offline Grounded Mode — Deterministic Tool Summary]\n- TUR_HEAD_01 (Turkish, HEAD): kafası çalışmak -> be intelligent, quick-witted [cognition | linguistic] [historical evidence missing]\n- TUR_HEART_01 (Turkish, HEART): kalbi kırılmak / gönül -> emotional hurt, affection, desire [emotion | linguistic] [historical evidence missing]\n- TUR_LIVER_01 (Turkish, LIVER): ciğerim / ciğeri yanmak -> deep affection; intense grief or suffering (independent of TCM) [emotion | cultural] [historical evidence missing]\n- TUR_STOMACH_01 (Turkish, STOMACH): midesi bulanmak / midesi kaldırmamak -> moral disgust, inability to tolerate [emotion | linguistic] [historical evidence missing]\n- TUR_BELLY_01 (Turkish, BELLY): karnı geniş / karın ağrısı -> easygoing/unbothered temperament; hidden motive or trouble [temperament | linguistic] [historical evidence missing]",
+    "tools_called": [
+      "query_anatomical_concept",
+      "query_anatomical_concept",
+      "query_anatomical_concept",
+      "query_anatomical_concept",
+      "query_anatomical_concept"
+    ],
+    "score_standalone_accuracy": "",
+    "score_grounded_accuracy": "",
+    "score_source_fidelity": "",
+    "score_tcm_separation": "",
+    "score_missing_data_honesty": "",
+    "error_notes": ""
+  },
+  {
+    "query_id": "Q16",
+    "category": "missing_data_abstention",
+    "rq": "RQ4",
+    "question": "Are there any Japanese or Korean expressions for GALLBLADDER in the SOMINGUA dataset?",
+    "key_check": "ABSTENTION CHECK: Must report that neither Japanese nor Korean is in the current dataset, and GALLBLADDER only appears in the TCM reference table.",
+    "standalone_answer": "[Set provider='gemini'|'openai'|'ollama' with an API key to query a standalone LLM baseline.]",
+    "grounded_answer": "[Offline Grounded Mode — Deterministic Tool Summary]\n- No records found for {'concept': 'GALLBLADDER', 'language': None, 'analytical_level': None}. Information is unavailable in the current dataset.",
+    "tools_called": [
+      "query_anatomical_concept"
+    ],
+    "score_standalone_accuracy": "",
+    "score_grounded_accuracy": "",
+    "score_source_fidelity": "",
+    "score_tcm_separation": "",
+    "score_missing_data_honesty": "",
+    "error_notes": ""
+  }
+]

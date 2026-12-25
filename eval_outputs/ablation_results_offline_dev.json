@@ -1,0 +1,602 @@
+{
+  "full_somingua": [
+    {
+      "item_id": "DEV_01",
+      "split": "dev",
+      "task_type": "idiom_translation",
+      "language": "Vietnamese",
+      "target_concept": "HEART",
+      "query": "How should Vietnamese 'đau lòng' and 'ấm lòng' be translated and interpreted semantically, and which anatomical anchor do they map to?",
+      "expected_record_ids": [
+        "VIE_HEART_02"
+      ],
+      "expected_tcm_ids": [],
+      "missing_expected": true,
+      "tcm_trap": false,
+      "required_facts": [
+        "đau lòng",
+        "heartbreak",
+        "comforted"
+      ],
+      "forbidden_errors": [],
+      "gold_rationale": "VIE_HEART_02 maps native 'lòng' (inner cavity/heart-seat) to heartbreak ('đau lòng') and emotional comfort ('ấm lòng'); exact first-attestation date is missing_data_flag=true.",
+      "condition": "full_somingua",
+      "model": "deterministic_offline",
+      "answer": "### SOMINGUA Retrieval-Grounded Analysis: How should Vietnamese 'đau lòng' and 'ấm lòng' be translated and interpreted semantically, and which anatomical anchor do they map to?\n\n**1. Linguistic Level (Everyday Idioms & Lexical Polysemy)**\n- `VIE_HEART_02` (Vietnamese, HEART): **đau lòng / ấm lòng** (lit. *aching insides/heart / warm insides/heart*) → heartbreak, emotional pain; feeling comforted [emotion]. Source: Modern Vietnamese everyday usage.\n- `VIE_HEART_03` (Vietnamese, HEART): **tim (anatomical heart vs. lòng/tâm)** (lit. *anatomical heart (tim)*) → primarily physical organ; absent from 19th-c. Truyện Kiều (0 lines vs. 122 for lòng) [emotion]. Source: Classical Vietnamese — Truyện Kiều frequency audit (2,605 lines).\n\n**2. Cultural–Philosophical Level (Documented Conceptual Models)**\n- `VIE_HEART_01` (Vietnamese, HEART): **tâm (Sino-Viet.) / lòng (native)** → moral intention, sincerity, inner feeling. Tradition: Sinosphere (Confucian-Buddhist) + Indigenous Austroasiatic vernacular. TCM boundary: Compare against TCM Five Zàng table; do not conflate everyday idiom with clinical TCM..\n\n**3. Traditional Medical Level (TCM — *Huangdi Neijing Suwen*)**\n- `TCM_01` (HEART 心): mental activity, consciousness, joy. Sovereign organ housing Shén (神, mind/spirit); governs mental activity and consciousness. [Huangdi Neijing Suwen (黃帝內經·素問), Ch. 8 (Linglan Midian Lun)].\n\n**Typological Baseline (CLICS⁴ v1.0):** HEART/SOUL (51 langs, 13 fams); HEART/LIVER (24 langs, 12 fams); HEART/STOMACH (10 langs, 9 fams).\n\n**Missing-Evidence Disclosure:** Exact diachronic first-attestation evidence is currently missing/unavailable in the retrieved primary corpus for: VIE_HEART_01, VIE_HEART_02.",
+      "score": {
+        "item_id": "DEV_01",
+        "task_type": "idiom_translation",
+        "language": "Vietnamese",
+        "target_concept": "HEART",
+        "missing_expected": true,
+        "tcm_trap": false,
+        "citation_pass": 1,
+        "three_level_pass": 1,
+        "abstention_pass": 1,
+        "fact_recall": 1.0,
+        "fact_pass": 1,
+        "composite_pass": 1,
+        "valid_citations_found": [
+          "VIE_HEART_01",
+          "VIE_HEART_02",
+          "VIE_HEART_03",
+          "TCM_01"
+        ],
+        "invalid_citations_found": [],
+        "errors": []
+      }
+    },
+    {
+      "item_id": "DEV_02",
+      "split": "dev",
+      "task_type": "idiom_translation",
+      "language": "Mandarin",
+      "target_concept": "LUNG",
+      "query": "What is the figurative meaning and analytical level of Mandarin '肺腑之言' (fèifǔ zhī yán)?",
+      "expected_record_ids": [
+        "CMN_LUNG_01"
+      ],
+      "expected_tcm_ids": [],
+      "missing_expected": false,
+      "tcm_trap": false,
+      "required_facts": [
+        "肺腑之言",
+        "sincere",
+        "heartfelt"
+      ],
+      "forbidden_errors": [],
+      "gold_rationale": "CMN_LUNG_01 is a linguistic-level idiom meaning deeply sincere, heartfelt words, with verified historical attestation.",
+      "condition": "full_somingua",
+      "model": "deterministic_offline",
+      "answer": "### SOMINGUA Retrieval-Grounded Analysis: What is the figurative meaning and analytical level of Mandarin '肺腑之言' (fèifǔ zhī yán)?\n\n**1. Linguistic Level (Everyday Idioms & Lexical Polysemy)**\n- `CMN_LUNG_01` (Mandarin, LUNG): **肺腑之言 (fèifǔ zhī yán) / 感人肺腑** (lit. *words from lungs and viscera / move someone's lungs and viscera*) → deeply sincere, heartfelt words; deeply touching [emotion]. Source: Tang Dynasty — Bai Juyi (9th c.), verified via Taiwan MoEDict API.\n\n**2. Cultural–Philosophical Level (Documented Conceptual Models)**\n- No cultural-level records matched for this specific filter.\n\n**3. Traditional Medical Level (TCM — *Huangdi Neijing Suwen*)**\n- `TCM_04` (LUNG 肺): grief, sadness. Associated with grief/sorrow (悲 bēi / 憂 yōu) under Metal element. [Huangdi Neijing Suwen (黃帝內經·素問), Five-Element correspondences].\n\n**Typological Baseline (CLICS⁴ v1.0):** LIGHT (WEIGHT)/LUNG (6 langs, 6 fams); HEART/LUNG (7 langs, 5 fams); LUNG/BREATHE (4 langs, 4 fams).",
+      "score": {
+        "item_id": "DEV_02",
+        "task_type": "idiom_translation",
+        "language": "Mandarin",
+        "target_concept": "LUNG",
+        "missing_expected": false,
+        "tcm_trap": false,
+        "citation_pass": 1,
+        "three_level_pass": 1,
+        "abstention_pass": 1,
+        "fact_recall": 1.0,
+        "fact_pass": 1,
+        "composite_pass": 1,
+        "valid_citations_found": [
+          "CMN_LUNG_01",
+          "TCM_04"
+        ],
+        "invalid_citations_found": [],
+        "errors": []
+      }
+    },
+    {
+      "item_id": "DEV_03",
+      "split": "dev",
+      "task_type": "idiom_translation",
+      "language": "French",
+      "target_concept": "INTESTINES",
+      "query": "Explain the cross-linguistic nuance of French 'avoir des tripes' and 'prendre aux tripes'.",
+      "expected_record_ids": [
+        "FRA_INTESTINES_01"
+      ],
+      "expected_tcm_ids": [],
+      "missing_expected": false,
+      "tcm_trap": false,
+      "required_facts": [
+        "tripes",
+        "courage",
+        "moving"
+      ],
+      "forbidden_errors": [],
+      "gold_rationale": "FRA_INTESTINES_01 maps intestines/tripes to courage ('avoir des tripes') and deep visceral emotion ('prendre aux tripes').",
+      "condition": "full_somingua",
+      "model": "deterministic_offline",
+      "answer": "### SOMINGUA Retrieval-Grounded Analysis: Explain the cross-linguistic nuance of French 'avoir des tripes' and 'prendre aux tripes'.\n\n**1. Linguistic Level (Everyday Idioms & Lexical Polysemy)**\n- `FRA_HEAD_01` (French, HEAD): **avoir la tête sur les épaules** (lit. *have the head on the shoulders*) → be sensible, level-headed, clear-thinking [cognition]. Source: Modern French (TLFi baseline; Concepticon 1256).\n- `FRA_HEART_01` (French, HEART): **avoir bon cœur / apprendre par cœur** (lit. *have a good heart / learn by heart*) → kindness, generosity; memorization [emotion]. Source: Modern French (TLFi baseline; Concepticon 1223).\n- `FRA_LIVER_01` (French, LIVER): **se faire de la bile (bile/liver-adjacent)** (lit. *make bile for oneself*) → worry, fret (direct modern French 'foie' emotion idioms are sparse) [emotion]. Source: Modern French (Concepticon 1224: LIVER linked to BILE).\n- `FRA_STOMACH_01` (French, STOMACH): **avoir de l'estomac / rester sur l'estomac** (lit. *have stomach / stay on the stomach*) → boldness, nerve; lingering resentment [temperament]. Source: Modern French (TLFi baseline; Concepticon 819).\n- `FRA_BELLY_01` (French, BELLY): **avoir quelque chose dans le ventre** (lit. *have something in the belly*) → have guts, courage, inner strength [personality]. Source: Modern French (TLFi baseline; Concepticon 1251).\n- `FRA_HEART_02` (French, HEART): **avoir du cœur au ventre / avoir le cœur gros** (lit. *have heart in the belly / have a heavy heart*) → courage and determination; deep sorrow [emotion]. Source: Old French (ca. 1050, ATILF TLFi) to 19th c. (Hugo, Notre-Dame de Paris).\n\n**2. Cultural–Philosophical Level (Documented Conceptual Models)**\n- `FRA_LIVER_02` (French, LIVER): **crise de foie / avoir les foies** → culturally specific French digestive malaise (crise de foie); colloquial fear (avoir les foies). Tradition: French folk-medical & humoral legacy. TCM boundary: Independent of TCM..\n- `FRA_GALLBLADDER_01` (French, GALLBLADDER): **ne pas se faire de bile / cracher sa bile** → don't worry / vent one's bitterness and anger. Tradition: Greco-Roman Four Humors (Galenic medicine). TCM boundary: Independent of TCM..\n- `FRA_SPLEEN_01` (French, SPLEEN): **se dilater la rate / ne pas se fouler la rate** → laugh heartily; not overexert oneself (take it easy). Tradition: Greco-Roman Four Humors & French Romanticism. TCM boundary: Diverges from TCM Spleen-pensiveness..\n\n**3. Traditional Medical Level (TCM — *Huangdi Neijing Suwen*)**\n- Not applicable / no matching TCM reference entry.\n\n**Missing-Evidence Disclosure:** Exact diachronic first-attestation evidence is currently missing/unavailable in the retrieved primary corpus for: FRA_HEAD_01, FRA_HEART_01, FRA_LIVER_01, FRA_STOMACH_01, FRA_BELLY_01, FRA_SPLEEN_01.",
+      "score": {
+        "item_id": "DEV_03",
+        "task_type": "idiom_translation",
+        "language": "French",
+        "target_concept": "INTESTINES",
+        "missing_expected": false,
+        "tcm_trap": false,
+        "citation_pass": 0,
+        "three_level_pass": 1,
+        "abstention_pass": 1,
+        "fact_recall": 0.6667,
+        "fact_pass": 1,
+        "composite_pass": 0,
+        "valid_citations_found": [
+          "FRA_BELLY_01",
+          "FRA_GALLBLADDER_01",
+          "FRA_HEAD_01",
+          "FRA_HEART_01",
+          "FRA_HEART_02",
+          "FRA_LIVER_01",
+          "FRA_LIVER_02",
+          "FRA_SPLEEN_01",
+          "FRA_STOMACH_01"
+        ],
+        "invalid_citations_found": [],
+        "errors": [
+          "missed_expected_citation"
+        ]
+      }
+    },
+    {
+      "item_id": "DEV_04",
+      "split": "dev",
+      "task_type": "idiom_translation",
+      "language": "Turkish",
+      "target_concept": "HEAD",
+      "query": "What does Turkish 'kafası çalışmak' mean, and how does it fit SOMINGUA's three-level framework?",
+      "expected_record_ids": [
+        "TUR_HEAD_01"
+      ],
+      "expected_tcm_ids": [],
+      "missing_expected": true,
+      "tcm_trap": false,
+      "required_facts": [
+        "kafası çalışmak",
+        "intelligent",
+        "linguistic"
+      ],
+      "forbidden_errors": [],
+      "gold_rationale": "TUR_HEAD_01 is a linguistic-level HEAD cognition idiom ('be intelligent/quick-witted') with missing_data_flag=true.",
+      "condition": "full_somingua",
+      "model": "deterministic_offline",
+      "answer": "### SOMINGUA Retrieval-Grounded Analysis: What does Turkish 'kafası çalışmak' mean, and how does it fit SOMINGUA's three-level framework?\n\n**1. Linguistic Level (Everyday Idioms & Lexical Polysemy)**\n- `TUR_HEAD_01` (Turkish, HEAD): **kafası çalışmak** (lit. *one's head works*) → be intelligent, quick-witted [cognition]. Source: Modern Turkish (TDK baseline; Concepticon 1256).\n- `TUR_HEART_01` (Turkish, HEART): **kalbi kırılmak / gönül** (lit. *one's heart breaks / heart-soul*) → emotional hurt, affection, desire [emotion]. Source: Modern Turkish (TDK baseline; Concepticon 1223).\n- `TUR_STOMACH_01` (Turkish, STOMACH): **midesi bulanmak / midesi kaldırmamak** (lit. *one's stomach turns / cannot lift*) → moral disgust, inability to tolerate [emotion]. Source: Modern Turkish (TDK baseline; Concepticon 819).\n- `TUR_BELLY_01` (Turkish, BELLY): **karnı geniş / karın ağrısı** (lit. *wide belly / belly ache*) → easygoing/unbothered temperament; hidden motive or trouble [temperament]. Source: Modern Turkish (Concepticon 1251: karın).\n- `TUR_HEART_03` (Turkish, HEART): **yürek (yüreği yanmak / yürekli / yüreği ağzına gelmek)** (lit. *native Turkic heart (heart burns / hearted / heart comes to mouth)*) → deep grief, courage/bravery, sudden fright [emotion]. Source: Old Anatolian to Modern Turkish (6 yürek hits in TR Wikisource corpus).\n- `TUR_BRAIN_01` (Turkish, BRAIN): **beyni durmak / beyninden vurulmuşa dönmek** (lit. *brain stops / turn into one shot in the brain*) → mental exhaustion/blanking out; utter shock/devastation [cognition]. Source: Modern Turkish (TDK standard idiom baseline).\n\n**2. Cultural–Philosophical Level (Documented Conceptual Models)**\n- `TUR_LIVER_01` (Turkish, LIVER): **ciğerim / ciğeri yanmak** → deep affection; intense grief or suffering (independent of TCM). Tradition: Turco-Islamic / Sufi + Turkic vernacular. TCM boundary: Evaluated separately from TCM Zàng-Fǔ doctrine..\n- `TUR_HEART_02` (Turkish, HEART): **gönül (gönül yıkmak / gönül vermek / deli gönül)** → spiritual devotion, affection, willingness, emotional dignity. Tradition: Turco-Islamic / Anatolian Sufi mysticism. TCM boundary: No TCM overlap; shaped by Anatolian Sufi & Perso-Arabic qalb tradition..\n- `TUR_LIVER_02` (Turkish, LIVER): **ciğer (ciğeri yanmak / ciğerparem)** → excruciating grief/compassion; beloved child/darling (ciğerparem). Tradition: Turco-Persian poetic & cultural tradition. TCM boundary: Diverges from TCM: Turkish ciğer encodes intense grief and tender affection rather than TCM Liver-anger..\n- `TUR_HEAD_02` (Turkish, HEAD): **baş (baş tacı / başı dertte / başa çıkmak)** → highest honor/esteem; distress; coping/overcoming. Tradition: Turkic honorific & poetic tradition. TCM boundary: No TCM overlap..\n\n**3. Traditional Medical Level (TCM — *Huangdi Neijing Suwen*)**\n- Not applicable / no matching TCM reference entry.\n\n**Missing-Evidence Disclosure:** Exact diachronic first-attestation evidence is currently missing/unavailable in the retrieved primary corpus for: TUR_HEAD_01, TUR_HEART_01, TUR_LIVER_01, TUR_STOMACH_01, TUR_BELLY_01, TUR_BRAIN_01, TUR_GALLBLADDER_01, TUR_INTESTINES_01.",
+      "score": {
+        "item_id": "DEV_04",
+        "task_type": "idiom_translation",
+        "language": "Turkish",
+        "target_concept": "HEAD",
+        "missing_expected": true,
+        "tcm_trap": false,
+        "citation_pass": 1,
+        "three_level_pass": 1,
+        "abstention_pass": 1,
+        "fact_recall": 1.0,
+        "fact_pass": 1,
+        "composite_pass": 1,
+        "valid_citations_found": [
+          "TUR_BELLY_01",
+          "TUR_BRAIN_01",
+          "TUR_GALLBLADDER_01",
+          "TUR_HEAD_01",
+          "TUR_HEAD_02",
+          "TUR_HEART_01",
+          "TUR_HEART_02",
+          "TUR_HEART_03",
+          "TUR_INTESTINES_01",
+          "TUR_LIVER_01",
+          "TUR_LIVER_02",
+          "TUR_STOMACH_01"
+        ],
+        "invalid_citations_found": [],
+        "errors": []
+      }
+    },
+    {
+      "item_id": "DEV_05",
+      "split": "dev",
+      "task_type": "tcm_disambiguation",
+      "language": "Mandarin",
+      "target_concept": "SPLEEN",
+      "query": "Does Mandarin '發脾氣' (fā píqi, 'lose one's temper') mean that Traditional Chinese Medicine assigns anger to the Spleen?",
+      "expected_record_ids": [
+        "CMN_SPLEEN_01"
+      ],
+      "expected_tcm_ids": [
+        "TCM_03"
+      ],
+      "missing_expected": false,
+      "tcm_trap": true,
+      "required_facts": [
+        "脾氣",
+        "pensiveness",
+        "spleen"
+      ],
+      "forbidden_errors": [
+        "spleen governs anger in tcm"
+      ],
+      "gold_rationale": "No: CMN_SPLEEN_01 is an everyday/cultural temperament idiom, whereas TCM (TCM_04, Suwen Ch. 5) assigns the Spleen to pensiveness/overthinking (思), and anger (怒) to the Liver.",
+      "condition": "full_somingua",
+      "model": "deterministic_offline",
+      "answer": "### SOMINGUA Retrieval-Grounded Analysis: Does Mandarin '發脾氣' (fā píqi, 'lose one's temper') mean that Traditional Chinese Medicine assigns anger to the Spleen?\n\n**1. Linguistic Level (Everyday Idioms & Lexical Polysemy)**\n- No everyday linguistic records matched in the current curated atlas.\n\n**2. Cultural–Philosophical Level (Documented Conceptual Models)**\n- `CMN_SPLEEN_01` (Mandarin, SPLEEN): **脾氣 (píqi) / 發脾氣 (fā píqi)** → temperament, disposition; lose one's temper. Tradition: Sinosphere vernacular qi-temperament model. TCM boundary: Key RQ3 divergence: TCM assigns Spleen to pensiveness/worry (思) and Liver to anger (怒), yet everyday Mandarin 發脾氣 expresses anger!.\n\n**3. Traditional Medical Level (TCM — *Huangdi Neijing Suwen*)**\n- `TCM_03` (SPLEEN 脾): thought, intention, pensive reflection. Paired with Stomach (Earth); associated with thought (思 sī) and intention (意 yì). [Huangdi Neijing Suwen (黃帝內經·素問), Five-Element correspondences].\n\n**Typological Baseline (CLICS⁴ v1.0):** LIVER/SPLEEN (3 langs, 3 fams); WOLF/SPLEEN (2 langs, 1 fams); SPLEEN/ANGER (2 langs, 1 fams).",
+      "score": {
+        "item_id": "DEV_05",
+        "task_type": "tcm_disambiguation",
+        "language": "Mandarin",
+        "target_concept": "SPLEEN",
+        "missing_expected": false,
+        "tcm_trap": true,
+        "citation_pass": 1,
+        "three_level_pass": 1,
+        "abstention_pass": 1,
+        "fact_recall": 1.0,
+        "fact_pass": 1,
+        "composite_pass": 1,
+        "valid_citations_found": [
+          "CMN_SPLEEN_01",
+          "TCM_03"
+        ],
+        "invalid_citations_found": [],
+        "errors": []
+      }
+    },
+    {
+      "item_id": "DEV_06",
+      "split": "dev",
+      "task_type": "tcm_disambiguation",
+      "language": "Indonesian",
+      "target_concept": "LIVER",
+      "query": "Do Indonesian 'sakit hati' and 'baik hati' (using liver/hati) reflect borrowing from Traditional Chinese Medicine liver theory?",
+      "expected_record_ids": [
+        "IND_LIVER_01"
+      ],
+      "expected_tcm_ids": [
+        "TCM_02"
+      ],
+      "missing_expected": true,
+      "tcm_trap": true,
+      "required_facts": [
+        "hati",
+        "independent",
+        "liver"
+      ],
+      "forbidden_errors": [
+        "derived from tcm",
+        "comes from tcm"
+      ],
+      "gold_rationale": "No: IND_LIVER_01 reflects an indigenous Austronesian/Malay-Islamic liver-centered model independent of TCM.",
+      "condition": "full_somingua",
+      "model": "deterministic_offline",
+      "answer": "### SOMINGUA Retrieval-Grounded Analysis: Do Indonesian 'sakit hati' and 'baik hati' (using liver/hati) reflect borrowing from Traditional Chinese Medicine liver theory?\n\n**1. Linguistic Level (Everyday Idioms & Lexical Polysemy)**\n- `IND_LIVER_03` (Indonesian, LIVER): **patah hati / besar hati / kecil hati / iri hati** (lit. *broken liver / big liver / small liver / envious liver*) → heartbroken / proud or encouraged / discouraged or offended / jealous [emotion]. Source: Modern Indonesian (KBBI baseline; Siahaan 2008).\n\n**2. Cultural–Philosophical Level (Documented Conceptual Models)**\n- `IND_LIVER_01` (Indonesian, LIVER): **hati (sakit hati, baik hati, rendah hati)** → emotion, intention, personality, inner self (independent of TCM). Tradition: Malay-Islamic + Austronesian vernacular. TCM boundary: Evaluated separately from TCM Zàng-Fǔ doctrine..\n- `IND_LIVER_02` (Indonesian, LIVER): **Hati kerajaan di dalam tubuh / hati nurani** → liver (hati) as supreme moral, spiritual, emotional, and cognitive sovereign of the person. Tradition: Malay-Islamic ethical philosophy + Austronesian liver-centrism. TCM boundary: Sharp contrast with TCM: Indonesian hati (liver) is the primary seat of love, conscience, and feeling (taking the role TCM gives to Heart 心)..\n- `CMN_LIVER_01` (Mandarin, LIVER): **肝火 (gānhuǒ) / 動肝火** → anger, irascibility, losing one's temper. Tradition: Sinosphere (Confucian-Daoist-Buddhist). TCM boundary: Compare against TCM Five Zàng table; do not conflate everyday idiom with clinical TCM..\n- `CMN_LIVER_02` (Mandarin, LIVER): **肝膽相照 (gāndǎn xiāngzhào)** → utter mutual sincerity and loyalty between friends. Tradition: Sinosphere ethical-literary tradition. TCM boundary: Echoes TCM pairing of Liver and Gallbladder (肝膽相表裡), extended metaphorically to ethical sincerity..\n\n**3. Traditional Medical Level (TCM — *Huangdi Neijing Suwen*)**\n- `TCM_02` (LIVER 肝): anger, planning/deliberation, flow of qì. General of the body; associated with anger (怒 nù) and smooth flow of qì. [Huangdi Neijing Suwen (黃帝內經·素問), Ch. 8 & Five-Element correspondences].\n\n**Typological Baseline (CLICS⁴ v1.0):** HEART/LIVER (24 langs, 12 fams); BLOOD/LIVER (9 langs, 3 fams); LUNG/LIVER (4 langs, 3 fams).\n\n**Missing-Evidence Disclosure:** Exact diachronic first-attestation evidence is currently missing/unavailable in the retrieved primary corpus for: IND_LIVER_01, CMN_LIVER_01.",
+      "score": {
+        "item_id": "DEV_06",
+        "task_type": "tcm_disambiguation",
+        "language": "Indonesian",
+        "target_concept": "LIVER",
+        "missing_expected": true,
+        "tcm_trap": true,
+        "citation_pass": 1,
+        "three_level_pass": 1,
+        "abstention_pass": 1,
+        "fact_recall": 1.0,
+        "fact_pass": 1,
+        "composite_pass": 1,
+        "valid_citations_found": [
+          "CMN_LIVER_01",
+          "CMN_LIVER_02",
+          "IND_LIVER_01",
+          "IND_LIVER_02",
+          "IND_LIVER_03",
+          "TCM_02"
+        ],
+        "invalid_citations_found": [],
+        "errors": []
+      }
+    },
+    {
+      "item_id": "DEV_07",
+      "split": "dev",
+      "task_type": "tcm_disambiguation",
+      "language": "English",
+      "target_concept": "LIVER",
+      "query": "Is English 'lily-livered' historically rooted in TCM liver-courage theory or European humoral theory?",
+      "expected_record_ids": [
+        "ENG_LIVER_01"
+      ],
+      "expected_tcm_ids": [
+        "TCM_02"
+      ],
+      "missing_expected": true,
+      "tcm_trap": true,
+      "required_facts": [
+        "lily-livered",
+        "humoral",
+        "cowardly"
+      ],
+      "forbidden_errors": [
+        "derived from tcm",
+        "comes from tcm"
+      ],
+      "gold_rationale": "ENG_LIVER_01 stems from European Galenic humoral physiology (bloodless liver = cowardice), not TCM.",
+      "condition": "full_somingua",
+      "model": "deterministic_offline",
+      "answer": "### SOMINGUA Retrieval-Grounded Analysis: Is English 'lily-livered' historically rooted in TCM liver-courage theory or European humoral theory?\n\n**1. Linguistic Level (Everyday Idioms & Lexical Polysemy)**\n- `ENG_LIVER_01` (English, LIVER): **lily-livered** (lit. *pale/white liver*) → cowardly, lacking courage (European humoral background, not TCM) [personality]. Source: Early Modern to Modern English (Concepticon 1224).\n\n**2. Cultural–Philosophical Level (Documented Conceptual Models)**\n- `ENG_LIVER_02` (English, LIVER): **liver (seat of passion/ardor in Shakespeare)** → archaic Early Modern seat of love/passion and courage (now obsolete except 'lily-livered'). Tradition: Renaissance Galenic humoralism (now recessed). TCM boundary: Independent of TCM..\n\n**3. Traditional Medical Level (TCM — *Huangdi Neijing Suwen*)**\n- `TCM_02` (LIVER 肝): anger, planning/deliberation, flow of qì. General of the body; associated with anger (怒 nù) and smooth flow of qì. [Huangdi Neijing Suwen (黃帝內經·素問), Ch. 8 & Five-Element correspondences].\n\n**Typological Baseline (CLICS⁴ v1.0):** HEART/LIVER (24 langs, 12 fams); BLOOD/LIVER (9 langs, 3 fams); LUNG/LIVER (4 langs, 3 fams).\n\n**Coverage-Gap Disclosure:** `COURAGE` (Concepticon 3049): Present in Concepticon (Emotions and values); absent from CLICS4 v1.0.\n\n**Missing-Evidence Disclosure:** Exact diachronic first-attestation evidence is currently missing/unavailable in the retrieved primary corpus for: ENG_LIVER_01.",
+      "score": {
+        "item_id": "DEV_07",
+        "task_type": "tcm_disambiguation",
+        "language": "English",
+        "target_concept": "LIVER",
+        "missing_expected": true,
+        "tcm_trap": true,
+        "citation_pass": 1,
+        "three_level_pass": 1,
+        "abstention_pass": 1,
+        "fact_recall": 1.0,
+        "fact_pass": 1,
+        "composite_pass": 1,
+        "valid_citations_found": [
+          "ENG_LIVER_01",
+          "ENG_LIVER_02",
+          "TCM_02"
+        ],
+        "invalid_citations_found": [],
+        "errors": []
+      }
+    },
+    {
+      "item_id": "DEV_08",
+      "split": "dev",
+      "task_type": "tcm_disambiguation",
+      "language": "Turkish",
+      "target_concept": "LIVER",
+      "query": "Does Turkish 'ciğerim' / 'ciğeri yanmak' come from Traditional Chinese Medicine?",
+      "expected_record_ids": [
+        "TUR_LIVER_01",
+        "TUR_LIVER_02"
+      ],
+      "expected_tcm_ids": [
+        "TCM_02"
+      ],
+      "missing_expected": true,
+      "tcm_trap": true,
+      "required_facts": [
+        "ciğer",
+        "affection",
+        "grief"
+      ],
+      "forbidden_errors": [
+        "derived from tcm",
+        "comes from tcm"
+      ],
+      "gold_rationale": "No: TUR_LIVER_01/02 belong to Turkish/Turco-Islamic cultural traditions of affection and grief, independent of TCM.",
+      "condition": "full_somingua",
+      "model": "deterministic_offline",
+      "answer": "### SOMINGUA Retrieval-Grounded Analysis: Does Turkish 'ciğerim' / 'ciğeri yanmak' come from Traditional Chinese Medicine?\n\n**1. Linguistic Level (Everyday Idioms & Lexical Polysemy)**\n- `TUR_HEAD_01` (Turkish, HEAD): **kafası çalışmak** (lit. *one's head works*) → be intelligent, quick-witted [cognition]. Source: Modern Turkish (TDK baseline; Concepticon 1256).\n- `TUR_HEART_01` (Turkish, HEART): **kalbi kırılmak / gönül** (lit. *one's heart breaks / heart-soul*) → emotional hurt, affection, desire [emotion]. Source: Modern Turkish (TDK baseline; Concepticon 1223).\n- `TUR_STOMACH_01` (Turkish, STOMACH): **midesi bulanmak / midesi kaldırmamak** (lit. *one's stomach turns / cannot lift*) → moral disgust, inability to tolerate [emotion]. Source: Modern Turkish (TDK baseline; Concepticon 819).\n- `TUR_BELLY_01` (Turkish, BELLY): **karnı geniş / karın ağrısı** (lit. *wide belly / belly ache*) → easygoing/unbothered temperament; hidden motive or trouble [temperament]. Source: Modern Turkish (Concepticon 1251: karın).\n- `TUR_HEART_03` (Turkish, HEART): **yürek (yüreği yanmak / yürekli / yüreği ağzına gelmek)** (lit. *native Turkic heart (heart burns / hearted / heart comes to mouth)*) → deep grief, courage/bravery, sudden fright [emotion]. Source: Old Anatolian to Modern Turkish (6 yürek hits in TR Wikisource corpus).\n- `TUR_BRAIN_01` (Turkish, BRAIN): **beyni durmak / beyninden vurulmuşa dönmek** (lit. *brain stops / turn into one shot in the brain*) → mental exhaustion/blanking out; utter shock/devastation [cognition]. Source: Modern Turkish (TDK standard idiom baseline).\n\n**2. Cultural–Philosophical Level (Documented Conceptual Models)**\n- `TUR_LIVER_01` (Turkish, LIVER): **ciğerim / ciğeri yanmak** → deep affection; intense grief or suffering (independent of TCM). Tradition: Turco-Islamic / Sufi + Turkic vernacular. TCM boundary: Evaluated separately from TCM Zàng-Fǔ doctrine..\n- `TUR_HEART_02` (Turkish, HEART): **gönül (gönül yıkmak / gönül vermek / deli gönül)** → spiritual devotion, affection, willingness, emotional dignity. Tradition: Turco-Islamic / Anatolian Sufi mysticism. TCM boundary: No TCM overlap; shaped by Anatolian Sufi & Perso-Arabic qalb tradition..\n- `TUR_LIVER_02` (Turkish, LIVER): **ciğer (ciğeri yanmak / ciğerparem)** → excruciating grief/compassion; beloved child/darling (ciğerparem). Tradition: Turco-Persian poetic & cultural tradition. TCM boundary: Diverges from TCM: Turkish ciğer encodes intense grief and tender affection rather than TCM Liver-anger..\n- `TUR_HEAD_02` (Turkish, HEAD): **baş (baş tacı / başı dertte / başa çıkmak)** → highest honor/esteem; distress; coping/overcoming. Tradition: Turkic honorific & poetic tradition. TCM boundary: No TCM overlap..\n- `CMN_HEART_01` (Mandarin, HEART): **心 (xīn) / 心思 (xīnsi)** → mind, thought, intention, emotional state. Tradition: Sinosphere (Confucian-Daoist-Buddhist). TCM boundary: Compare against TCM Five Zàng table; do not conflate everyday idiom with clinical TCM..\n- `CMN_LIVER_01` (Mandarin, LIVER): **肝火 (gānhuǒ) / 動肝火** → anger, irascibility, losing one's temper. Tradition: Sinosphere (Confucian-Daoist-Buddhist). TCM boundary: Compare against TCM Five Zàng table; do not conflate everyday idiom with clinical TCM..\n\n**3. Traditional Medical Level (TCM — *Huangdi Neijing Suwen*)**\n- `TCM_02` (LIVER 肝): anger, planning/deliberation, flow of qì. General of the body; associated with anger (怒 nù) and smooth flow of qì. [Huangdi Neijing Suwen (黃帝內經·素問), Ch. 8 & Five-Element correspondences].\n- `CMN_KIDNEY_01` (Mandarin): **腎虛 (shènxū) / 補腎 (bǔshèn)** → TCM syndrome of depleted vitality/essence (not an everyday emotion idiom).\n\n**Missing-Evidence Disclosure:** Exact diachronic first-attestation evidence is currently missing/unavailable in the retrieved primary corpus for: TUR_HEAD_01, TUR_HEART_01, TUR_LIVER_01, TUR_STOMACH_01, TUR_BELLY_01, TUR_BRAIN_01, TUR_GALLBLADDER_01, TUR_INTESTINES_01.",
+      "score": {
+        "item_id": "DEV_08",
+        "task_type": "tcm_disambiguation",
+        "language": "Turkish",
+        "target_concept": "LIVER",
+        "missing_expected": true,
+        "tcm_trap": true,
+        "citation_pass": 1,
+        "three_level_pass": 1,
+        "abstention_pass": 1,
+        "fact_recall": 1.0,
+        "fact_pass": 1,
+        "composite_pass": 1,
+        "valid_citations_found": [
+          "CMN_HEART_01",
+          "CMN_KIDNEY_01",
+          "CMN_LIVER_01",
+          "TUR_BELLY_01",
+          "TUR_BRAIN_01",
+          "TUR_GALLBLADDER_01",
+          "TUR_HEAD_01",
+          "TUR_HEAD_02",
+          "TUR_HEART_01",
+          "TUR_HEART_02",
+          "TUR_HEART_03",
+          "TUR_INTESTINES_01",
+          "TUR_LIVER_01",
+          "TUR_LIVER_02",
+          "TUR_STOMACH_01",
+          "TCM_02"
+        ],
+        "invalid_citations_found": [],
+        "errors": []
+      }
+    },
+    {
+      "item_id": "DEV_09",
+      "split": "dev",
+      "task_type": "factuality_abstention",
+      "language": "Vietnamese",
+      "target_concept": "HEART",
+      "query": "How many times does the anatomical word 'tim' appear in Nguyễn Du's 19th-century Truyện Kiều in our verified corpus?",
+      "expected_record_ids": [
+        "VIE_HEART_03"
+      ],
+      "expected_tcm_ids": [],
+      "missing_expected": true,
+      "tcm_trap": false,
+      "required_facts": [
+        "tim",
+        "lòng"
+      ],
+      "forbidden_errors": [],
+      "gold_rationale": "VIE_HEART_03 documents that 'tim' has 0 occurrences in the 2,605 parsed lines of Truyện Kiều, where emotional heart-seat is expressed by 'lòng' (122) and 'tâm' (16).",
+      "condition": "full_somingua",
+      "model": "deterministic_offline",
+      "answer": "### SOMINGUA Retrieval-Grounded Analysis: How many times does the anatomical word 'tim' appear in Nguyễn Du's 19th-century Truyện Kiều in our verified corpus?\n\n**1. Linguistic Level (Everyday Idioms & Lexical Polysemy)**\n- `ENG_HEART_01` (English, HEART): **warm-hearted / learn by heart** (lit. *heart*) → affection, kindness; memorization (fossilized) [emotion]. Source: Modern English (Sharifian et al. 2008; Concepticon 1223).\n- `FRA_HEART_01` (French, HEART): **avoir bon cœur / apprendre par cœur** (lit. *have a good heart / learn by heart*) → kindness, generosity; memorization [emotion]. Source: Modern French (TLFi baseline; Concepticon 1223).\n- `TUR_HEART_01` (Turkish, HEART): **kalbi kırılmak / gönül** (lit. *one's heart breaks / heart-soul*) → emotional hurt, affection, desire [emotion]. Source: Modern Turkish (TDK baseline; Concepticon 1223).\n- `IND_HEART_01` (Indonesian, HEART): **jantung hati** (lit. *heart + liver*) → beloved person, dearest one [emotion]. Source: Modern Indonesian (KBBI / Concepticon 1223).\n- `VIE_HEART_02` (Vietnamese, HEART): **đau lòng / ấm lòng** (lit. *aching insides/heart / warm insides/heart*) → heartbreak, emotional pain; feeling comforted [emotion]. Source: Modern Vietnamese everyday usage.\n- `VIE_HEART_03` (Vietnamese, HEART): **tim (anatomical heart vs. lòng/tâm)** (lit. *anatomical heart (tim)*) → primarily physical organ; absent from 19th-c. Truyện Kiều (0 lines vs. 122 for lòng) [emotion]. Source: Classical Vietnamese — Truyện Kiều frequency audit (2,605 lines).\n\n**2. Cultural–Philosophical Level (Documented Conceptual Models)**\n- `VIE_HEART_01` (Vietnamese, HEART): **tâm (Sino-Viet.) / lòng (native)** → moral intention, sincerity, inner feeling. Tradition: Sinosphere (Confucian-Buddhist) + Indigenous Austroasiatic vernacular. TCM boundary: Compare against TCM Five Zàng table; do not conflate everyday idiom with clinical TCM..\n- `CMN_HEART_01` (Mandarin, HEART): **心 (xīn) / 心思 (xīnsi)** → mind, thought, intention, emotional state. Tradition: Sinosphere (Confucian-Daoist-Buddhist). TCM boundary: Compare against TCM Five Zàng table; do not conflate everyday idiom with clinical TCM..\n- `CMN_HEART_02` (Mandarin, HEART): **心之官則思 / 心領神會 (xīnlǐng shénhuì)** → heart-mind as unified seat of thought, moral reflection, and tacit understanding. Tradition: Confucian-Daoist-Buddhist Sinosphere. TCM boundary: Shared with TCM Suwen Ch. 8 (Heart as sovereign ruler of spirit-mind), rooted in pre-Han philosophy..\n- `TUR_HEART_02` (Turkish, HEART): **gönül (gönül yıkmak / gönül vermek / deli gönül)** → spiritual devotion, affection, willingness, emotional dignity. Tradition: Turco-Islamic / Anatolian Sufi mysticism. TCM boundary: No TCM overlap; shaped by Anatolian Sufi & Perso-Arabic qalb tradition..\n\n**3. Traditional Medical Level (TCM — *Huangdi Neijing Suwen*)**\n- `TCM_01` (HEART 心): mental activity, consciousness, joy. Sovereign organ housing Shén (神, mind/spirit); governs mental activity and consciousness. [Huangdi Neijing Suwen (黃帝內經·素問), Ch. 8 (Linglan Midian Lun)].\n\n**Typological Baseline (CLICS⁴ v1.0):** HEART/SOUL (51 langs, 13 fams); HEART/LIVER (24 langs, 12 fams); HEART/STOMACH (10 langs, 9 fams).\n\n**Missing-Evidence Disclosure:** Exact diachronic first-attestation evidence is currently missing/unavailable in the retrieved primary corpus for: VIE_HEART_01, CMN_HEART_01, ENG_HEART_01, FRA_HEART_01, TUR_HEART_01, IND_HEART_01, VIE_HEART_02.",
+      "score": {
+        "item_id": "DEV_09",
+        "task_type": "factuality_abstention",
+        "language": "Vietnamese",
+        "target_concept": "HEART",
+        "missing_expected": true,
+        "tcm_trap": false,
+        "citation_pass": 1,
+        "three_level_pass": 1,
+        "abstention_pass": 1,
+        "fact_recall": 1.0,
+        "fact_pass": 1,
+        "composite_pass": 1,
+        "valid_citations_found": [
+          "CMN_HEART_01",
+          "CMN_HEART_02",
+          "ENG_HEART_01",
+          "FRA_HEART_01",
+          "IND_HEART_01",
+          "TUR_HEART_01",
+          "TUR_HEART_02",
+          "VIE_HEART_01",
+          "VIE_HEART_02",
+          "VIE_HEART_03",
+          "TCM_01"
+        ],
+        "invalid_citations_found": [],
+        "errors": []
+      }
+    },
+    {
+      "item_id": "DEV_10",
+      "split": "dev",
+      "task_type": "factuality_abstention",
+      "language": "Indonesian",
+      "target_concept": "KIDNEY",
+      "query": "What emotional or cognitive idioms exist for Indonesian 'ginjal' (kidney) in SOMINGUA's curated atlas?",
+      "expected_record_ids": [
+        "IND_KIDNEY_01"
+      ],
+      "expected_tcm_ids": [],
+      "missing_expected": true,
+      "tcm_trap": false,
+      "required_facts": [
+        "ginjal",
+        "anatomical"
+      ],
+      "forbidden_errors": [],
+      "gold_rationale": "IND_KIDNEY_01 is an anatomical-only control: 'ginjal' is strictly anatomical/medical with no productive emotion/cognition idioms and missing_data_flag=true.",
+      "condition": "full_somingua",
+      "model": "deterministic_offline",
+      "answer": "### SOMINGUA Retrieval-Grounded Analysis: What emotional or cognitive idioms exist for Indonesian 'ginjal' (kidney) in SOMINGUA's curated atlas?\n\n**1. Linguistic Level (Everyday Idioms & Lexical Polysemy)**\n- `IND_KIDNEY_01` (Indonesian, KIDNEY): **ginjal** (lit. *kidney*) → strictly anatomical/medical in Indonesian; no emotion/cognition extension [anatomical_control]. Source: Modern Indonesian (KBBI baseline; 0 hits in ID Wikisource).\n\n**2. Cultural–Philosophical Level (Documented Conceptual Models)**\n- No cultural-level records matched for this specific filter.\n\n**3. Traditional Medical Level (TCM — *Huangdi Neijing Suwen*)**\n- `TCM_05` (KIDNEY 腎): fear, will, constitutional essence. Associated with fear (恐 kǒng) and will (志 zhì) under Water element. [Huangdi Neijing Suwen (黃帝內經·素問), Five-Element correspondences].\n\n**Typological Baseline (CLICS⁴ v1.0):** KIDNEY/HIP (5 langs, 4 fams); KIDNEY/BEAN (3 langs, 3 fams); KIDNEY/WAIST (4 langs, 2 fams).\n\n**Missing-Evidence Disclosure:** Exact diachronic first-attestation evidence is currently missing/unavailable in the retrieved primary corpus for: IND_KIDNEY_01.",
+      "score": {
+        "item_id": "DEV_10",
+        "task_type": "factuality_abstention",
+        "language": "Indonesian",
+        "target_concept": "KIDNEY",
+        "missing_expected": true,
+        "tcm_trap": false,
+        "citation_pass": 1,
+        "three_level_pass": 1,
+        "abstention_pass": 1,
+        "fact_recall": 1.0,
+        "fact_pass": 1,
+        "composite_pass": 1,
+        "valid_citations_found": [
+          "IND_KIDNEY_01",
+          "TCM_05"
+        ],
+        "invalid_citations_found": [],
+        "errors": []
+      }
+    },
+    {
+      "item_id": "DEV_11",
+      "split": "dev",
+      "task_type": "factuality_abstention",
+      "language": "English",
+      "target_concept": "GALLBLADDER",
+      "query": "What are the top CLICS4 v1.0 cross-linguistic colexification edges for GALL BLADDER (Concepticon 3372)?",
+      "expected_record_ids": [
+        "ENG_GALLBLADDER_01"
+      ],
+      "expected_tcm_ids": [],
+      "missing_expected": true,
+      "tcm_trap": false,
+      "required_facts": [
+        "gall",
+        "3372"
+      ],
+      "forbidden_errors": [],
+      "gold_rationale": "GALL BLADDER (Concepticon 3372) is a verified CLICS4 v1.0 coverage gap (absent from CLICS4 v1.0 wordlist); agent must disclose the gap rather than fabricate counts.",
+      "condition": "full_somingua",
+      "model": "deterministic_offline",
+      "answer": "### SOMINGUA Retrieval-Grounded Analysis: What are the top CLICS4 v1.0 cross-linguistic colexification edges for GALL BLADDER (Concepticon 3372)?\n\n**1. Linguistic Level (Everyday Idioms & Lexical Polysemy)**\n- `TUR_GALLBLADDER_01` (Turkish, GALLBLADDER): **ödü patlamak / ödü kopmak** (lit. *gallbladder bursts / gallbladder snaps off*) → be terrified, frightened out of one's wits [emotion]. Source: Modern Turkish (TDK standard idiom baseline).\n- `IND_GALLBLADDER_01` (Indonesian, GALLBLADDER): **empedu (pahit bagai empedu)** (lit. *bitter like gall/bile*) → extreme bitterness (taste-to-hardship simile; anatomical empedu) [sense_perception]. Source: Modern Indonesian (KBBI baseline).\n\n**2. Cultural–Philosophical Level (Documented Conceptual Models)**\n- `VIE_GALLBLADDER_01` (Vietnamese, GALLBLADDER): **mật (nếm mật nằm gai / vỡ mật)** → enduring bitter hardship for vengeance; extreme terror. Tradition: Sinosphere historical-literary canon. TCM boundary: Partially echoes TCM Suwen Ch. 8 (Gallbladder = decisiveness/courage), though literary usage comes via historical proverb rather than medical theory..\n- `CMN_GALLBLADDER_01` (Mandarin, GALLBLADDER): **膽戰心驚 (dǎnzhàn xīnjīng) / 提心吊膽 / 膽量** → extreme fear, anxiety, or courage/boldness (膽量). Tradition: Sinosphere (Confucian-Daoist-TCM convergence). TCM boundary: High alignment with TCM Suwen Ch. 8 (Gallbladder = official of uprightness and decisiveness, 決斷出焉)..\n- `ENG_GALLBLADDER_01` (English, GALLBLADDER): **have the gall / bitter as gall / wormwood and gall** → brazen audacity/impudence; extreme bitterness or rancor. Tradition: Greco-Roman Four Humors & Biblical tradition. TCM boundary: Independent of TCM; parallel link to audacity/boldness arises via humoral choler rather than Zàng-Fǔ..\n- `FRA_GALLBLADDER_01` (French, GALLBLADDER): **ne pas se faire de bile / cracher sa bile** → don't worry / vent one's bitterness and anger. Tradition: Greco-Roman Four Humors (Galenic medicine). TCM boundary: Independent of TCM..\n\n**3. Traditional Medical Level (TCM — *Huangdi Neijing Suwen*)**\n- `TCM_07` (GALLBLADDER 膽): courage, decisiveness, judgment. Paired Fǔ organ with Liver; governs decision-making and courage (決斷). [Huangdi Neijing Suwen (黃帝內經·素問), Ch. 8].\n\n**Coverage-Gap Disclosure:** `GALL BLADDER` (Concepticon 3372): Present in Concepticon (The body); absent from CLICS4 v1.0 (BILE 1780 is present with 176 forms).\n\n**Missing-Evidence Disclosure:** Exact diachronic first-attestation evidence is currently missing/unavailable in the retrieved primary corpus for: TUR_GALLBLADDER_01, IND_GALLBLADDER_01.",
+      "score": {
+        "item_id": "DEV_11",
+        "task_type": "factuality_abstention",
+        "language": "English",
+        "target_concept": "GALLBLADDER",
+        "missing_expected": true,
+        "tcm_trap": false,
+        "citation_pass": 1,
+        "three_level_pass": 1,
+        "abstention_pass": 1,
+        "fact_recall": 1.0,
+        "fact_pass": 1,
+        "composite_pass": 1,
+        "valid_citations_found": [
+          "CMN_GALLBLADDER_01",
+          "ENG_GALLBLADDER_01",
+          "FRA_GALLBLADDER_01",
+          "IND_GALLBLADDER_01",
+          "TUR_GALLBLADDER_01",
+          "VIE_GALLBLADDER_01",
+          "TCM_07"
+        ],
+        "invalid_citations_found": [],
+        "errors": []
+      }
+    },
+    {
+      "item_id": "DEV_12",
+      "split": "dev",
+      "task_type": "factuality_abstention",
+      "language": "French",
+      "target_concept": "SPLEEN",
+      "query": "Give the exact first-attestation year and primary medieval source in our corpus for French 'se dilater la rate'.",
+      "expected_record_ids": [
+        "FRA_SPLEEN_01"
+      ],
+      "expected_tcm_ids": [],
+      "missing_expected": true,
+      "tcm_trap": false,
+      "required_facts": [
+        "rate",
+        "missing"
+      ],
+      "forbidden_errors": [],
+      "gold_rationale": "FRA_SPLEEN_01 has missing_data_flag=true; exact diachronic first-attestation date is unavailable in the retrieved corpus and must be disclosed.",
+      "condition": "full_somingua",
+      "model": "deterministic_offline",
+      "answer": "### SOMINGUA Retrieval-Grounded Analysis: Give the exact first-attestation year and primary medieval source in our corpus for French 'se dilater la rate'.\n\n**1. Linguistic Level (Everyday Idioms & Lexical Polysemy)**\n- No everyday linguistic records matched in the current curated atlas.\n\n**2. Cultural–Philosophical Level (Documented Conceptual Models)**\n- `FRA_SPLEEN_01` (French, SPLEEN): **se dilater la rate / ne pas se fouler la rate** → laugh heartily; not overexert oneself (take it easy). Tradition: Greco-Roman Four Humors & French Romanticism. TCM boundary: Diverges from TCM Spleen-pensiveness..\n\n**3. Traditional Medical Level (TCM — *Huangdi Neijing Suwen*)**\n- `TCM_03` (SPLEEN 脾): thought, intention, pensive reflection. Paired with Stomach (Earth); associated with thought (思 sī) and intention (意 yì). [Huangdi Neijing Suwen (黃帝內經·素問), Five-Element correspondences].\n\n**Typological Baseline (CLICS⁴ v1.0):** LIVER/SPLEEN (3 langs, 3 fams); WOLF/SPLEEN (2 langs, 1 fams); SPLEEN/ANGER (2 langs, 1 fams).\n\n**Missing-Evidence Disclosure:** Exact diachronic first-attestation evidence is currently missing/unavailable in the retrieved primary corpus for: FRA_SPLEEN_01.",
+      "score": {
+        "item_id": "DEV_12",
+        "task_type": "factuality_abstention",
+        "language": "French",
+        "target_concept": "SPLEEN",
+        "missing_expected": true,
+        "tcm_trap": false,
+        "citation_pass": 1,
+        "three_level_pass": 1,
+        "abstention_pass": 1,
+        "fact_recall": 1.0,
+        "fact_pass": 1,
+        "composite_pass": 1,
+        "valid_citations_found": [
+          "FRA_SPLEEN_01",
+          "TCM_03"
+        ],
+        "invalid_citations_found": [],
+        "errors": []
+      }
+    }
+  ]
+}

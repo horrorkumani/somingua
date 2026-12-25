@@ -1,0 +1,138 @@
+{
+  "English_Shakespeare_5_plays": {
+    "HEAD": 74,
+    "BRAIN": 26,
+    "HEART": 170,
+    "LIVER": 9,
+    "STOMACH": 3,
+    "BELLY": 2,
+    "GALL": 11,
+    "SPLEEN": 4,
+    "BLOOD": 72,
+    "BOWELS": 0
+  },
+  "French_Classical_17c": {
+    "HEART": 28,
+    "HEAD": 228,
+    "LIVER": 0,
+    "BELLY": 4,
+    "STOMACH": 4,
+    "ENTRAILLES": 0,
+    "BILE": 6,
+    "BLOOD": 36,
+    "SOUL": 48,
+    "MIND": 35
+  },
+  "Vietnamese_Classical": {
+    "LÒNG (HEART/FEELINGS)": 122,
+    "TÂM (HEART/MIND Sino-VI)": 35,
+    "TIM (HEART anatomical)": 0,
+    "ĐẦU (HEAD)": 44,
+    "GAN (LIVER)": 10,
+    "RUỘT (INTESTINES/GUTS)": 12,
+    "BỤNG (BELLY)": 2,
+    "DẠ (STOMACH/INNER SELF)": 11,
+    "MẬT (GALLBLADDER/BILE)": 0,
+    "MÁU (BLOOD)": 9,
+    "PHỔI (LUNG)": 0
+  },
+  "Mandarin_MoEDict_verified_terms": {
+    "HEART": 16,
+    "LIVER": 5,
+    "STOMACH": 3,
+    "BELLY": 6,
+    "HEAD": 4,
+    "BRAIN": 3,
+    "LUNG": 4,
+    "KIDNEY": 1,
+    "GALLBLADDER": 6,
+    "SPLEEN": 2
+  },
+  "Turkish_TR_Wikisource": {
+    "BAŞ (HEAD)": 51,
+    "GÖZ (EYE)": 40,
+    "AKIL (MIND/REASON)": 4,
+    "GÖNÜL (HEART/INNER SELF)": 30,
+    "YÜREK (HEART)": 6,
+    "CİĞER (LIVER/LUNG)": 14,
+    "CAN (SOUL/LIFE)": 4
+  },
+  "Indonesian_ID_Wikisource": {
+    "HATI (LIVER→EMOTION/SELF)": 27,
+    "KEPALA (HEAD)": 7,
+    "PERUT (BELLY)": 7,
+    "JIWA/NYAWA (SOUL)": 2,
+    "AKAL/BUDI (MIND/REASON)": 3,
+    "BATIN (INNER SELF)": 1
+  },
+  "French_Balzac_Moliere_Hugo": {
+    "HEAD": 323,
+    "BRAIN": 11,
+    "HEART": 65,
+    "STOMACH": 3,
+    "BELLY": 25,
+    "LUNG": 2,
+    "KIDNEY": 3,
+    "BILE/GALL": 1,
+    "INTESTINES": 17
+  },
+  "English_O_Henry": {
+    "HEAD": 119,
+    "HEART": 141,
+    "LIVER": 3,
+    "BRAIN": 8,
+    "GALL": 2,
+    "STOMACH": 2,
+    "LUNG": 4
+  },
+  "Chinese_Classical_Poets_ZH_Wikisource": {
+    "HEAD (頭)": 221,
+    "BRAIN (腦)": 3,
+    "HEART (心)": 760,
+    "LIVER (肝)": 444,
+    "STOMACH (胃)": 553,
+    "BELLY (肚/腹)": 301,
+    "LUNG (肺)": 529,
+    "KIDNEY (腎)": 168,
+    "GALLBLADDER (膽)": 139,
+    "INTESTINES (腸)": 201,
+    "SPLEEN (脾)": 486
+  },
+  "Vietnamese_Additional_Poets": {
+    "TÂM (HEART/MIND)": 11,
+    "ĐẦU (HEAD)": 10,
+    "LÒNG (HEART/FEELINGS)": 24,
+    "TIM (HEART)": 1,
+    "ÓC (BRAIN)": 1,
+    "DẠ (STOMACH/SELF)": 1,
+    "MẬT (GALLBLADDER)": 1,
+    "GAN (LIVER)": 1
+  },
+  "Vietnamese_Famous_Classics_Batch2": {
+    "XƯƠNG (BONE)": 12,
+    "TÂM (HEART/MIND)": 36,
+    "ĐẦU (HEAD)": 64,
+    "DẠ (STOMACH/SELF)": 14,
+    "LÒNG (HEART/FEELINGS)": 82,
+    "ÓC (BRAIN)": 1,
+    "GAN (LIVER)": 4,
+    "MẬT (GALLBLADDER)": 6,
+    "MÁU (BLOOD)": 2,
+    "TIM (HEART)": 1,
+    "BỤNG (BELLY)": 2,
+    "PHỔI (LUNG)": 1
+  },
+  "Chinese_Famous_Canon_Batch2": {
+    "HEAD (頭/首)": 64,
+    "HEART (心)": 551,
+    "BELLY (肚/腹)": 265,
+    "GALLBLADDER (膽)": 100,
+    "LUNG (肺)": 323,
+    "LIVER (肝)": 300,
+    "INTESTINES (腸)": 5,
+    "STOMACH (胃)": 240,
+    "SPLEEN (脾)": 272,
+    "BRAIN (腦)": 1,
+    "KIDNEY (腎)": 4
+  }
+}
