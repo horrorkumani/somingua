@@ -24,12 +24,12 @@ The project's initial inspiration came from Traditional Chinese Medicine (TCM), 
 
 Deployed publicly at [https://somingua.streamlit.app/](https://somingua.streamlit.app/):
 
-1. **Overview & Name Origin:** Project architecture, Core Research Questions (RQ1 to RQ4), Five-Element (*Wǔ Xíng*) reference strip with expandable 11-organ *Suwen* Five-Phase & Five-Emotion (*Wǔ Zhì*) table, and Guided Demo Tour.
+1. **Overview & Name Origin:** Project architecture, Core Research Questions (RQ1 to RQ4), Five-Element (*Wǔ Xíng*) reference strip, interactive clickable *Xiāngshēng/Xiāngkè* SVG pentagram, and 11-organ *Suwen* Five-Phase & Five-Emotion (*Wǔ Zhì*) table, and Guided Demo Tour.
 2. **3-Scale Typology & World Map:** Global CLICS4 macroarea heatmaps, world map, Austronesian odds ratios, and intra-national/intra-family diversity.
 3. **Languages, Humanities & Body Atlas:** Six-language 3-level explorer, 5-lens humanities cards, clickable 11-pin bilingual TCM anatomy plate, and 66-entry dictionary IPA + native pronunciation studio (`gTTS`).
 4. **Knowledge & Literature Graphs:** Clean concentric 3-ring Knowledge Graph (`vis-network`), 4-part Semantic Atlas, Literary Constellation Atlas, and intra-national/intra-family graphs.
 5. **Live Agent & Trap Lab:** Locked zero-credit deterministic neuro-symbolic agent (no external LLM API credits exposed), in-page search with suggestions, and Spot-the-TCM-Myth quiz.
-6. **References & 4-Script Guide:** 4-script Mandarin orthographic reference (Traditional, Simplified, Pinyin, Zhuyin), bibliography, and all 17 publication figures.
+6. **References & 4-Script Guide:** 4-script Mandarin orthographic reference (Traditional, Simplified, Pinyin, Zhuyin), bibliography, and all 18 publication figures.
 
 Visual design features six gemstone palettes (Minh Huong Signature Amethyst & Carnelian plus separate Five-Element themes for Mộc, Hỏa, Thổ, Kim, and Thủy dark mode) powered by a WCAG 2.1 auto-contrast engine over a full-bleed TCM botanical herbs, Five-Element compass, and multilingual calligraphy mural (`figures/somingua_bg_mural.jpg`).
 
@@ -81,7 +81,7 @@ somingua/
 ├── scripts/                            # Reproducible data extraction, analysis & plotting scripts
 ├── data/                               # Tier 1 (CLICS4, ABVD, Concepticon), Tier 2 & Tier 3 data
 ├── eval_outputs/                       # Knowledge Graph (GraphML/JSON) & benchmark outputs
-├── figures/                            # 17 publication PNG figures + anatomy plate & bg mural
+├── figures/                            # 18 publication PNG figures + anatomy plate & bg mural
 └── memory/
     └── episodic_memory.json            # Agent session memory store
 ```

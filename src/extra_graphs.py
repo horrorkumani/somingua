@@ -1040,3 +1040,209 @@ const IPA = {json.dumps(ANATOMY_IPA_LEXICON, ensure_ascii=False)};
 </body>
 </html>
 """
+
+
+def build_wuxing_cycle_html(
+    tcm_list: list[dict],
+    theme: str = "amethyst",
+    custom_colors: dict[str, str] | None = None,
+) -> str:
+    """Interactive clickable SVG Wu Xing (Five Phases) Generating + Controlling cycle diagram."""
+    th = _resolve_theme(theme, custom_colors)
+    wuxing_data = [
+        {
+            "key": "WOOD", "zh": "木", "en": "WOOD", "color": "#2D5A3D", "fill": "#ECFDF5",
+            "x": 225, "y": 78,
+            "zang": "Liver (肝, TCM_02)", "fu": "Gallbladder (膽, TCM_07)",
+            "emotion": "Anger (怒, nù); Gallbladder: Decisiveness (決斷)",
+            "generates": "Fire (火) — Wood feeds Fire",
+            "controls": "Earth (土) — Wood parts Earth",
+            "meta": "Spring · East · Eyes · Wind · Sour",
+            "suwen": "Huangdi Neijing Suwen, Ch. 5 & Ch. 8",
+            "divergence": "Vietnamese (gan dạ) and Indonesian (besar hati) map Liver to courage and broad affect rather than anger alone; Mandarin assigns courage to Gallbladder (膽量)."
+        },
+        {
+            "key": "FIRE", "zh": "火", "en": "FIRE", "color": "#991B1B", "fill": "#FDF2F4",
+            "x": 368, "y": 182,
+            "zang": "Heart (心, TCM_01)", "fu": "Small Intestine (小腸, TCM_08) & Triple Burner (三焦, TCM_11)",
+            "emotion": "Joy (喜, xǐ); Mental Consciousness (神)",
+            "generates": "Earth (土) — Fire creates Ash/Earth",
+            "controls": "Metal (金) — Fire melts Metal",
+            "meta": "Summer · South · Tongue · Heat · Bitter",
+            "suwen": "Huangdi Neijing Suwen, Ch. 5 & Ch. 8",
+            "divergence": "Everyday Mandarin (心), English (heart), and French (cœur) treat Heart as a general seat of sorrow, love, and moral conscience rather than joy specifically."
+        },
+        {
+            "key": "EARTH", "zh": "土", "en": "EARTH", "color": "#B45309", "fill": "#FFFBEB",
+            "x": 313, "y": 348,
+            "zang": "Spleen (脾, TCM_03)", "fu": "Stomach (胃, TCM_06)",
+            "emotion": "Pensiveness / Overthinking (思, sī)",
+            "generates": "Metal (金) — Earth bears Metal",
+            "controls": "Water (水) — Earth dams Water",
+            "meta": "Late Summer · Center · Mouth · Dampness · Sweet",
+            "suwen": "Huangdi Neijing Suwen, Ch. 5 & Ch. 8",
+            "divergence": "Colloquial Mandarin fā píqi (發脾氣) and English vent one's spleen express anger or temper, directly contradicting classical Suwen pensiveness."
+        },
+        {
+            "key": "METAL", "zh": "金", "en": "METAL", "color": "#475569", "fill": "#F1F5F9",
+            "x": 137, "y": 348,
+            "zang": "Lung (肺, TCM_04)", "fu": "Large Intestine (大腸, TCM_09)",
+            "emotion": "Grief / Sadness (憂·悲, yōu / bēi)",
+            "generates": "Water (水) — Metal collects Water",
+            "controls": "Wood (木) — Metal chops Wood",
+            "meta": "Autumn · West · Nose · Dryness · Pungent",
+            "suwen": "Huangdi Neijing Suwen, Ch. 5 & Ch. 8",
+            "divergence": "Everyday Mandarin (斷腸) and Vietnamese (đứt ruột) localize acute grief in the intestines or heart (đau lòng); Turkish ciğeri yanmak links grief to liver/lung."
+        },
+        {
+            "key": "WATER", "zh": "水", "en": "WATER", "color": "#1E3A5F", "fill": "#EFF6FF",
+            "x": 82, "y": 182,
+            "zang": "Kidney (腎, TCM_05)", "fu": "Bladder (膀胱, TCM_10)",
+            "emotion": "Fear / Fright (恐, kǒng); Will (志, zhì)",
+            "generates": "Wood (木) — Water nourishes Wood",
+            "controls": "Fire (火) — Water quenches Fire",
+            "meta": "Winter · North · Ears · Cold · Salty",
+            "suwen": "Huangdi Neijing Suwen, Ch. 5 & Ch. 8",
+            "divergence": "Kidney remains overwhelmingly anatomical or clinical across all six everyday corpora (zero everyday emotional idioms in Vietnamese, English, French, and Indonesian)."
+        },
+    ]
+    import json as _json
+    data_js = _json.dumps(wuxing_data, ensure_ascii=False)
+
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  * {{ box-sizing: border-box; }}
+  body {{ margin: 0; font-family: {FONT_SANS}; background: transparent; color: {th['ink']}; }}
+  .wx-wrap {{
+    display: grid; grid-template-columns: 455px 1fr; gap: 18px; align-items: center;
+    background: {th['card']}; border: 1.5px solid {th['border']}; border-radius: 14px; padding: 14px 18px;
+  }}
+  @media (max-width: 820px) {{ .wx-wrap {{ grid-template-columns: 1fr; }} }}
+  .wx-svg-box {{ display: flex; flex-direction: column; align-items: center; }}
+  .wx-node {{ cursor: pointer; transition: transform 0.16s ease; transform-box: fill-box; transform-origin: center; }}
+  .wx-node:hover {{ transform: scale(1.06); }}
+  .wx-node.active circle.main {{ stroke-width: 4.2; filter: drop-shadow(0 3px 8px rgba(0,0,0,0.18)); }}
+  .wx-legend {{ display: flex; gap: 16px; font-size: 11.5px; color: {th['muted']}; margin-top: 2px; flex-wrap: wrap; justify-content: center; }}
+  .wx-detail {{
+    background: {th['bg']}; border: 1px solid {th['border']}; border-radius: 12px;
+    padding: 16px 18px; min-height: 365px; display: flex; flex-direction: column; justify-content: space-between;
+  }}
+  .wx-badge {{
+    display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 700;
+    color: #fff; margin-bottom: 8px;
+  }}
+  .wx-title {{ font-family: {FONT_SERIF}; font-size: 20px; font-weight: 700; margin: 0 0 10px 0; }}
+  .wx-row {{ margin: 5px 0; font-size: 13px; line-height: 1.48; }}
+  .wx-div {{
+    margin-top: 12px; padding: 10px 12px; border-radius: 8px; border-left: 4px solid #8B2635;
+    background: rgba(139,38,53,0.07); font-size: 12.6px; line-height: 1.5;
+  }}
+  .wx-hint {{ font-size: 11.5px; color: {th['muted']}; margin-top: 8px; }}
+</style>
+</head>
+<body>
+<div class="wx-wrap">
+  <div class="wx-svg-box">
+    <svg viewBox="0 0 450 430" width="440" height="418" aria-label="Interactive Wu Xing Five Phases Diagram">
+      <defs>
+        <marker id="arr-gen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#2D5A3D" />
+        </marker>
+        <marker id="arr-ctl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#64748B" />
+        </marker>
+      </defs>
+      <circle cx="225" cy="225" r="147" fill="none" stroke="{th['border']}" stroke-width="1.2" opacity="0.65" />
+      <text x="225" y="220" text-anchor="middle" font-size="22" font-weight="700" fill="{th['muted']}" opacity="0.55">五行</text>
+      <text x="225" y="241" text-anchor="middle" font-size="11" font-weight="600" fill="{th['muted']}" opacity="0.6">Wǔ Xíng</text>
+
+      <!-- Outer Generating Cycle (Xiangsheng) -->
+      <path d="M 272 93 Q 332 108 352 135" fill="none" stroke="#2D5A3D" stroke-width="2.5" marker-end="url(#arr-gen)" />
+      <path d="M 378 232 Q 372 288 346 312" fill="none" stroke="#991B1B" stroke-width="2.5" marker-end="url(#arr-gen)" />
+      <path d="M 263 365 Q 225 382 187 365" fill="none" stroke="#B45309" stroke-width="2.5" marker-end="url(#arr-gen)" />
+      <path d="M 104 312 Q 78 288 72 232" fill="none" stroke="#475569" stroke-width="2.5" marker-end="url(#arr-gen)" />
+      <path d="M 98 135 Q 118 108 178 93" fill="none" stroke="#1E3A5F" stroke-width="2.5" marker-end="url(#arr-gen)" />
+
+      <!-- Inner Controlling Star (Xiangke) -->
+      <line x1="242" y1="126" x2="296" y2="298" stroke="#64748B" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arr-ctl)" />
+      <line x1="268" y1="322" x2="128" y2="216" stroke="#64748B" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arr-ctl)" />
+      <line x1="134" y1="182" x2="314" y2="182" stroke="#64748B" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arr-ctl)" />
+      <line x1="322" y1="216" x2="182" y2="322" stroke="#64748B" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arr-ctl)" />
+      <line x1="154" y1="298" x2="208" y2="126" stroke="#64748B" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arr-ctl)" />
+
+      <!-- 5 Clickable Element Nodes -->
+      <g id="wx-nodes"></g>
+    </svg>
+    <div class="wx-legend">
+      <span><b style="color:#2D5A3D;">━━▶</b> Generating (相生 Xiāngshēng)</span>
+      <span><b style="color:#64748B;">- - ▶</b> Controlling (相克 Xiāngkè)</span>
+    </div>
+  </div>
+  <div class="wx-detail" id="wx-detail"></div>
+</div>
+<script>
+  const WX = {data_js};
+  const ns = "http://www.w3.org/2000/svg";
+  const gWrap = document.getElementById("wx-nodes");
+
+  function renderDetail(idx) {{
+    const d = WX[idx];
+    document.querySelectorAll(".wx-node").forEach((el, i) => el.classList.toggle("active", i === idx));
+    const box = document.getElementById("wx-detail");
+    box.innerHTML = `
+      <div>
+        <span class="wx-badge" style="background:${{d.color}};">Level 3 · ${{d.suwen}}</span>
+        <h3 class="wx-title" style="color:${{d.color}};">${{d.zh}} ${{d.en}} Phase</h3>
+        <div class="wx-row"><b>Zàng Organ (五臟):</b> ${{d.zang}}</div>
+        <div class="wx-row"><b>Paired Fǔ Organ (六腑):</b> ${{d.fu}}</div>
+        <div class="wx-row"><b>Classical Emotion (五志):</b> <span style="color:${{d.color}};font-weight:700;">${{d.emotion}}</span></div>
+        <div class="wx-row"><b>Generating (相生):</b> ${{d.generates}}</div>
+        <div class="wx-row"><b>Controlling (相克):</b> ${{d.controls}}</div>
+        <div class="wx-row"><b>Correspondences:</b> ${{d.meta}}</div>
+        <div class="wx-div">
+          <b>RQ3 Contrast (Level 1 Everyday Idiom Divergence):</b><br>${{d.divergence}}
+        </div>
+      </div>
+      <div class="wx-hint">Click any of the five phase circles on the left to inspect its Zàng-Fǔ organs, emotion, and cross-linguistic divergence.</div>
+    `;
+  }}
+
+  WX.forEach((d, idx) => {{
+    const g = document.createElementNS(ns, "g");
+    g.setAttribute("class", "wx-node");
+    g.onclick = () => renderDetail(idx);
+
+    const c = document.createElementNS(ns, "circle");
+    c.setAttribute("class", "main");
+    c.setAttribute("cx", d.x); c.setAttribute("cy", d.y); c.setAttribute("r", 48);
+    c.setAttribute("fill", d.fill); c.setAttribute("stroke", d.color); c.setAttribute("stroke-width", "2.6");
+    g.appendChild(c);
+
+    const t1 = document.createElementNS(ns, "text");
+    t1.setAttribute("x", d.x); t1.setAttribute("y", d.y - 10); t1.setAttribute("text-anchor", "middle");
+    t1.setAttribute("font-size", "16"); t1.setAttribute("font-weight", "700"); t1.setAttribute("fill", d.color);
+    t1.textContent = d.zh + " " + d.en;
+    g.appendChild(t1);
+
+    const t2 = document.createElementNS(ns, "text");
+    t2.setAttribute("x", d.x); t2.setAttribute("y", d.y + 10); t2.setAttribute("text-anchor", "middle");
+    t2.setAttribute("font-size", "10.5"); t2.setAttribute("font-weight", "600"); t2.setAttribute("fill", "#0F172A");
+    t2.textContent = d.zang.split(" (")[0] + " / " + d.fu.split(" (")[0];
+    g.appendChild(t2);
+
+    const t3 = document.createElementNS(ns, "text");
+    t3.setAttribute("x", d.x); t3.setAttribute("y", d.y + 26); t3.setAttribute("text-anchor", "middle");
+    t3.setAttribute("font-size", "10"); t3.setAttribute("font-weight", "700"); t3.setAttribute("fill", d.color);
+    t3.textContent = d.emotion.split(";")[0].split(" (")[0];
+    g.appendChild(t3);
+
+    gWrap.appendChild(g);
+  }});
+
+  renderDetail(2); // Start on Earth (Spleen -> Pensiveness vs Mandarin fa piqi anger)
+</script>
+</body>
+</html>"""

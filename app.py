@@ -48,6 +48,7 @@ from src.kg_views import (
 )
 
 from src.extra_graphs import (
+    build_wuxing_cycle_html,
     THEMES,
     derive_accessible_palette,
     build_intra_family_graph_html,
@@ -136,6 +137,7 @@ STANDALONE_FIGURES = [
     ("fig12_concepticon_coverage_audit.png", "Typology", "Fig 12: Concepticon Cross-Resource Coverage Audit (836 Concepts)", "Verified CLICS4 gaps: GALL BLADDER, COURAGE, THINK, THOUGHT."),
     ("fig13_diachronic_attestation_timeline.png", "Cultural & Corpus", "Fig 13: Diachronic First-Attestation Timeline Across Six Languages", "41 primary-verified milestones."),
     ("fig14_moedict_tcm_vs_classical_audit.png", "TCM & Level 3", "Fig 14: Taiwan MoEDict Mandarin Idiom Audit (50 Organ Idioms)", "86% non-TCM; 48% cite classical literature."),
+    ("fig18_tcm_wuxing_organ_emotion_cycle.png", "TCM & Level 3", "Fig 18: Classical TCM Five Phases (Wǔ Xíng) Organ-Emotion Cycles vs. Everyday Idioms", "Generating (相生) and Controlling (相克) cycles paired with Level 1 RQ3 divergences."),
     ("fig15_benchmark_stratification_matrix.png", "Evaluation", "Fig 15: Frozen 72-Item Extrinsic Benchmark Stratification Matrix", "12 dev + 60 held-out test items."),
     ("fig16_offline_pipeline_verification.png", "Evaluation", "Fig 16: Offline Deterministic Pipeline Verification (n=60 Held-Out Test)", "98.3% composite pass, 100% 3-level separation."),
     ("fig17_cultural_organ_seat_matrix.png", "Cultural & Corpus", "Fig 17: Six-Tradition Level 2 Cultural & Philosophical Organ-Seat Matrix", "Primary-text cultural anchors across six traditions."),
@@ -532,19 +534,35 @@ def main() -> None:
                 unsafe_allow_html=True,
             )
 
+        components.html(build_wuxing_cycle_html(tcm_list, theme=theme_key, custom_colors=custom_colors), height=465)
+
         with st.expander("Full 11-Organ Suwen Five-Phase (五行) & Five-Emotion (五志) Reference Table", expanded=True):
-            tcm_rows = [
-                {
-                    "ID": t.get("tcm_id", ""),
-                    "Five Phase (五行)": t.get("five_phase", ""),
+            _WUXING_FALLBACK = {
+                "TCM_01": ("Fire (火, Huǒ)", "SMALL INTESTINE (小腸) / TRIPLE BURNER (三焦)", "Joy (喜, xǐ)", "Huangdi Neijing Suwen, Ch. 5"),
+                "TCM_02": ("Wood (木, Mù)", "GALLBLADDER (膽)", "Anger (怒, nù)", "Huangdi Neijing Suwen, Ch. 5"),
+                "TCM_03": ("Earth (土, Tǔ)", "STOMACH (胃)", "Pensiveness / Overthinking (思, sī)", "Huangdi Neijing Suwen, Ch. 5"),
+                "TCM_04": ("Metal (金, Jīn)", "LARGE INTESTINE (大腸)", "Grief / Sadness (憂·悲, yōu / bēi)", "Huangdi Neijing Suwen, Ch. 5"),
+                "TCM_05": ("Water (水, Shuǐ)", "BLADDER (膀胱)", "Fear / Fright (恐, kǒng)", "Huangdi Neijing Suwen, Ch. 5"),
+                "TCM_06": ("Earth (土, Tǔ)", "SPLEEN (脾)", "Earth-paired Fǔ (Zàng seat: Spleen / pensiveness 思)", "Huangdi Neijing Suwen, Ch. 5 & Ch. 8"),
+                "TCM_07": ("Wood (木, Mù)", "LIVER (肝)", "Decisiveness / Courage (決斷); Wood-paired with Liver (anger 怒)", "Huangdi Neijing Suwen, Ch. 5 & Ch. 8"),
+                "TCM_08": ("Fire (火, Huǒ)", "HEART (心)", "Fire-paired Fǔ (Zàng seat: Heart / joy 喜)", "Huangdi Neijing Suwen, Ch. 5 & Ch. 8"),
+                "TCM_09": ("Metal (金, Jīn)", "LUNG (肺)", "Metal-paired Fǔ (Zàng seat: Lung / grief 憂·悲)", "Huangdi Neijing Suwen, Ch. 5 & Ch. 8"),
+                "TCM_10": ("Water (水, Shuǐ)", "KIDNEY (腎)", "Water-paired Fǔ (Zàng seat: Kidney / fear 恐)", "Huangdi Neijing Suwen, Ch. 5 & Ch. 8"),
+                "TCM_11": ("Fire (火, Huǒ, Ministerial Fire 相火)", "PERICARDIUM / HEART-FIRE SYSTEM (心包)", "Fire-paired Fǔ (waterway and qì passage; no primary Wǔ Zhì seat)", "Huangdi Neijing Suwen, Ch. 8 & Lingshu"),
+            }
+            tcm_rows = []
+            for t in tcm_list:
+                tid = t.get("tcm_id", "")
+                fb = _WUXING_FALLBACK.get(tid, ("", "", "", ""))
+                tcm_rows.append({
+                    "ID": tid,
+                    "Five Phase (五行)": t.get("five_phase") or fb[0],
                     "Organ": f"{t.get('body_concept', '')} ({t.get('chinese_term', '')}, {t.get('pinyin', '')})",
                     "Class": t.get("category", ""),
-                    "Paired Organ": t.get("paired_organ", ""),
-                    "Classical Emotion / Role (五志)": t.get("classical_emotion", ""),
-                    "Suwen Anchor": t.get("suwen_wuxing_source", t.get("source_anchor", "")),
-                }
-                for t in tcm_list
-            ]
+                    "Paired Organ": t.get("paired_organ") or fb[1],
+                    "Classical Emotion / Role (五志)": t.get("classical_emotion") or fb[2],
+                    "Suwen Anchor": t.get("suwen_wuxing_source") or t.get("source_anchor") or fb[3],
+                })
             if tcm_rows:
                 st.dataframe(pd.DataFrame(tcm_rows), use_container_width=True, hide_index=True)
 
@@ -674,7 +692,7 @@ def main() -> None:
                 """
                 <div class="level-card hoa">
                   <h4 style="margin:0 0 6px 0;color:#8B2635;">Level 3: Systematic Traditional Medical Doctrine (TCM Reference)</h4>
-                  <p style="margin:0 0 6px 0;"><b>Evidence Base:</b> Isolated 11-organ <i>Huangdi Neijing Suwen</i> Five-Phase (<i>Wǔ Xíng</i> 五行) and Five-Emotion (<i>Wǔ Zhì</i> 五志) reference (<code>TCM_01</code> to <code>TCM_11</code>, Chapters 5, 8, and 23).</p>
+                  <p style="margin:0 0 6px 0;"><b>Evidence Base:</b> Separate 11-organ <i>Huangdi Neijing Suwen</i> reference (Chapters 5, 8, and 23; TCM_01 to TCM_11), mapping the Five Phases (<i>Wǔ Xíng</i> 五行) and Five Emotions (<i>Wǔ Zhì</i> 五志).</p>
                   <p style="margin:0;"><b>Example:</b> Clinical TCM assigns pensive thought (思) to Spleen (脾) and anger (怒) to Liver (肝). Yet colloquial Mandarin <i>fā píqi</i> (發脾氣, 'to lose one's temper') uses Spleen for anger and carries no TCM tag in Taiwan's MoEDict.</p>
                 </div>
                 """,
