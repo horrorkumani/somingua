@@ -4,7 +4,7 @@ To prevent conflating large-scale background typological indices with hand-curat
 
 ---
 
-## Tier 1 — Global Quantitative Typological Index (Background Baseline)
+## Tier 1: Global Quantitative Typological Index (Background Baseline)
 Used for macroarea independence testing ($\chi^2$), family enrichment/depletion (Fisher's exact tests), and intra-national/intra-family contrasts (India, Taiwan, Vietnam, Indonesia).
 
 | File | Source & License | Verified Size | Scope |
@@ -20,7 +20,7 @@ Used for macroarea independence testing ($\chi^2$), family enrichment/depletion 
 
 ---
 
-## Tier 2 — Verbatim Primary Literary & Dictionary Attestation Corpus (753 Records)
+## Tier 2: Verbatim Primary Literary & Dictionary Attestation Corpus (753 Records)
 Bridges global typology and curated 3-layer analysis with verifiable primary quotes, frequency counts, and first-attestation dates across all 6 deep-dive languages.
 
 | File | Primary Sources | Verified Size |
@@ -31,7 +31,7 @@ Bridges global typology and curated 3-layer analysis with verifiable primary quo
 
 ---
 
-## Tier 3 — Curated Three-Layer Semantic Atlas & TCM Reference Table
+## Tier 3: Curated Three-Layer Semantic Atlas & TCM Reference Table
 Hand-coded under `ANNOTATION_CODEBOOK.md` for structured comparison, Knowledge Graph construction, and retrieval-grounded agent evaluation.
 
 | File | Verified Size | Coverage |

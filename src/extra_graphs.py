@@ -868,18 +868,24 @@ def build_detailed_anatomy_html(
         str(t.get("body_concept", "")).upper(): {
             "term": str(t.get("chinese_term", "")),
             "pinyin": str(t.get("pinyin", "")),
+            "phase": str(t.get("five_phase", "")),
+            "paired": str(t.get("paired_organ", "")),
+            "emotion": str(t.get("classical_emotion", "")),
             "fn": ", ".join(t.get("associated_functions", []) or []),
             "note": str(t.get("tcm_doctrine_note", "")),
         }
         for t in tcm_list
     }
-    # Link INTESTINES pin to both TCM Fu organs: Small Intestine (小腸) & Large Intestine (大腸)
+    # Link INTESTINES pin to both TCM Fu organs: Small Intestine (小腸, Fire) & Large Intestine (大腸, Metal)
     if "INTESTINES" not in tcm_map:
         sm = tcm_map.get("INTESTINES (SMALL)", {})
         lg = tcm_map.get("INTESTINES (LARGE)", {})
         tcm_map["INTESTINES"] = {
             "term": f"{sm.get('term', '小腸')} / {lg.get('term', '大腸')}",
             "pinyin": f"{sm.get('pinyin', 'xiǎocháng')} / {lg.get('pinyin', 'dàcháng')}",
+            "phase": "Fire (火, Small Intestine) & Metal (金, Large Intestine)",
+            "paired": "HEART (心) & LUNG (肺)",
+            "emotion": "Paired Fǔ organs (Heart: joy 喜 / Lung: grief 憂·悲)",
             "fn": "; ".join(x for x in [sm.get("fn", ""), lg.get("fn", "")] if x),
             "note": " ".join(x for x in [sm.get("note", ""), lg.get("note", "")] if x),
         }
@@ -996,6 +1002,12 @@ const IPA = {json.dumps(ANATOMY_IPA_LEXICON, ensure_ascii=False)};
       const tb = document.createElement('div'); tb.className = 'tcm';
       const b = document.createElement('b'); b.textContent = 'Level 3 TCM Suwen (' + TCM[key].term + ' ' + TCM[key].pinyin + '): ';
       tb.appendChild(b);
+      if (TCM[key].phase) {{
+        const wx = document.createElement('div');
+        wx.style.margin = '4px 0'; wx.style.fontWeight = '600'; wx.style.fontSize = '11.5px';
+        wx.textContent = 'Five Phase (五行): ' + TCM[key].phase + (TCM[key].paired ? '  |  Paired Organ: ' + TCM[key].paired : '') + (TCM[key].emotion ? '  |  Classical Emotion (五志): ' + TCM[key].emotion : '');
+        tb.appendChild(wx);
+      }}
       tb.appendChild(document.createTextNode(TCM[key].fn + '. ' + TCM[key].note));
       p.appendChild(tb);
     }}

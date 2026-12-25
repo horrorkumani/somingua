@@ -18,8 +18,8 @@ Every record is assigned one primary `analytical_level` and evaluated explicitly
 
 ## 3. Historical Evidence & Honest Missing-Data Policy (`missing_data_flag`)
 - Set `missing_data_flag = false` **only** when a verbatim quote, corpus count, or dated first attestation is directly retrieved from a primary text or authoritative historical dictionary (ATILF/CNRTL TLFi, Taiwan MoEDict classical citations, Wikisource, Project Gutenberg).
-- Set `missing_data_flag = true` and `historical_evidence = "missing"` whenever an exact diachronic first attestation is not verified in our retrieved primary sources. **Never fabricate dates, etymologies, or quotes.**
+- Set `missing_data_flag = true` and `historical_evidence = "missing"` whenever an exact diachronic first attestation is not verified in the retrieved primary sources. **Never fabricate dates, etymologies, or quotes.**
 
 ## 4. Reliability Protocol (Solo-Authored Study)
 - **Course Milestone (Dec 2026):** Single-author coding anchored to external primary sources (MoEDict, ATILF/TLFi, CLICS⁴, ABVD, *Huangdi Neijing*, and verbatim literary corpora).
-- **Journal Expansion (Feb 2027):** Blind intra-annotator reliability test—randomly sample 20% of curated records ($n = 18$), strip all `analytical_level` and `semantic_domain` labels, re-code blind after a 14-day interval, and report **intra-annotator Cohen's $\kappa$** alongside an automated LLM-codebook disagreement audit (transparently disclosed as a computational consistency check, never as a human annotator).
+- **Planned Reliability Verification:** Blind intra-annotator reliability check: randomly sample 20% of curated records ($n = 18$), strip all `analytical_level` and `semantic_domain` labels, re-code blind after a 14-day interval, and report **intra-annotator Cohen's $\kappa$** alongside an automated LLM-codebook disagreement audit (transparently disclosed as a computational consistency check, never as a human annotator).

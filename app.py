@@ -249,6 +249,15 @@ def inject_custom_css() -> None:
     )
 
 
+@st.cache_data(show_spinner=False)
+def load_bg_mural_b64() -> str:
+    """Load the full-bleed TCM botanical & Five-Element background mural as base64."""
+    p = FIG_DIR / "somingua_bg_mural.jpg"
+    if not p.exists():
+        return ""
+    return base64.b64encode(p.read_bytes()).decode("ascii")
+
+
 def main() -> None:
     st.set_page_config(page_title="SOMINGUA (索明語): Embodied Semantics Atlas & Agent", page_icon="🌿", layout="wide")
     inject_custom_css()
@@ -497,7 +506,7 @@ def main() -> None:
             st.info(f"Found **{len(hits_cur)} curated idioms**, **{len(hits_tcm)} TCM Suwen entries**, and **{len(hits_lit)} literary passages** matching `{safe_q_disp}`.")
             if hits_tcm:
                 for t in hits_tcm[:3]:
-                    st.markdown(f"- **TCM Suwen ({t.get('chinese_term')} / {t.get('body_concept')}):** {', '.join(t.get('associated_functions', []))} ({t.get('source_anchor', '')})")
+                    st.markdown(f"- **TCM Suwen ({t.get('chinese_term')} / {t.get('body_concept')} · {t.get('five_phase', '')}):** Emotion: {t.get('classical_emotion', '')} | Functions: {', '.join(t.get('associated_functions', []))} ({t.get('source_anchor', '')})")
             if hits_cur:
                 st.dataframe(pd.DataFrame(hits_cur)[["language", "body_concept", "lexical_form", "literal_gloss", "extended_meaning", "analytical_level"]].head(10), use_container_width=True, hide_index=True)
             if hits_lit:
@@ -523,7 +532,7 @@ def main() -> None:
                 unsafe_allow_html=True,
             )
 
-        with st.expander("View Full 11-Organ Suwen Five-Phase (五行) & Five-Emotion (五志) Reference Table", expanded=False):
+        with st.expander("Full 11-Organ Suwen Five-Phase (五行) & Five-Emotion (五志) Reference Table", expanded=True):
             tcm_rows = [
                 {
                     "ID": t.get("tcm_id", ""),
