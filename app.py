@@ -469,11 +469,11 @@ def main() -> None:
     with tabs[0]:
         k1, k2, k3, k4, k5 = st.columns(5)
         kpis = [
-            (k1, "CLICS4 Typology", "3,447", "23,083 anatomical forms", ""),
-            (k2, "ABVD Austronesian", "14,308", "763 Taiwan Formosan rows", "hoa"),
-            (k3, "Verbatim Corpus", "750+", "659 literary · 50 MoEDict · 41 hist.", ""),
-            (k4, "Knowledge Graph", "97 / 179", "Modularity Q = 0.6645 (9 modules)", "hoa"),
-            (k5, "Held-Out Agent Pass", "98.3%", "100% 3-level separation (n=60)", ""),
+            (k1, "CLICS4 Typology", '3,447 <span style="font-size:0.86rem;font-weight:600;opacity:0.82;">varieties</span>', "23,083 anatomical forms", ""),
+            (k2, "ABVD Austronesian", '14,308 <span style="font-size:0.86rem;font-weight:600;opacity:0.82;">rows</span>', "763 Taiwan Formosan rows", "hoa"),
+            (k3, "Verbatim Corpus", '750 <span style="font-size:0.86rem;font-weight:600;opacity:0.82;">records</span>', "659 literary · 50 MoEDict · 41 hist.", ""),
+            (k4, "Knowledge Graph", '97 <span style="font-size:0.86rem;font-weight:600;opacity:0.82;">nodes</span> / 179 <span style="font-size:0.86rem;font-weight:600;opacity:0.82;">edges</span>', "Modularity Q = 0.6645 (9 modules)", "hoa"),
+            (k5, "Held-Out Agent Pass", '98.3% <span style="font-size:0.86rem;font-weight:600;opacity:0.82;">pass</span>', "59/60 test · 100% 3-level separation", ""),
         ]
         for col_k, klbl, kval, ksub, kcls in kpis:
             col_k.markdown(
