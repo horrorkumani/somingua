@@ -1048,7 +1048,7 @@ def build_wuxing_cycle_html(
     custom_colors: dict[str, str] | None = None,
 ) -> str:
     """Interactive clickable SVG Wu Xing (Five Phases) Generating + Controlling cycle diagram."""
-    th = _resolve_theme(theme, custom_colors)
+    th = _t(theme, custom_colors)
     wuxing_data = [
         {
             "key": "WOOD", "zh": "木", "en": "WOOD", "color": "#2D5A3D", "fill": "#ECFDF5",
