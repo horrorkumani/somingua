@@ -1877,6 +1877,21 @@ def build_literature_kg_html(classic_records: list[dict[str, Any]]) -> str:
         raw_aw = str(r.get("author_and_work", "")).strip()
         period = str(r.get("period", "")).strip()
         organ = str(r.get("body_concept", "")).strip().upper()
+        if lang == "Mandarin":
+            organ = {
+                "HEART": "HEART (心)",
+                "HEAD": "HEAD (頭)",
+                "HEAD (頭/首)": "HEAD (頭)",
+                "BRAIN": "BRAIN (腦)",
+                "LIVER": "LIVER (肝)",
+                "BELLY": "BELLY (肚/腹)",
+                "GALLBLADDER": "GALLBLADDER (膽)",
+                "LUNG": "LUNG (肺)",
+                "STOMACH": "STOMACH (胃)",
+                "SPLEEN": "SPLEEN (脾)",
+                "KIDNEY": "KIDNEY (腎)",
+                "INTESTINES": "INTESTINES (腸)",
+            }.get(organ, organ)
         if not lang or not organ:
             continue
         grp = _canonicalize_author_group(lang, raw_aw, period)
