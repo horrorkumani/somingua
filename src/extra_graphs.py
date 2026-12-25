@@ -1053,7 +1053,7 @@ def build_wuxing_cycle_html(
         {
             "key": "WOOD", "zh": "木", "en": "WOOD", "color": "#2D5A3D", "fill": "#ECFDF5",
             "x": 225, "y": 78,
-            "zang": "Liver (肝, TCM_02)", "fu": "Gallbladder (膽, TCM_07)",
+            "zang": "Liver (肝, TCM_02)", "fu": "Gallbladder (膽, TCM_07)", "short_org": "Liver · Gallbladder", "short_emo": "Anger (怒)",
             "emotion": "Anger (怒, nù); Gallbladder: Decisiveness (決斷)",
             "generates": "Fire (火) — Wood feeds Fire",
             "controls": "Earth (土) — Wood parts Earth",
@@ -1064,7 +1064,7 @@ def build_wuxing_cycle_html(
         {
             "key": "FIRE", "zh": "火", "en": "FIRE", "color": "#991B1B", "fill": "#FDF2F4",
             "x": 368, "y": 182,
-            "zang": "Heart (心, TCM_01)", "fu": "Small Intestine (小腸, TCM_08) & Triple Burner (三焦, TCM_11)",
+            "zang": "Heart (心, TCM_01)", "fu": "Small Intestine (小腸, TCM_08) & Triple Burner (三焦, TCM_11)", "short_org": "Heart · Sm. Intestine", "short_emo": "Joy (喜)",
             "emotion": "Joy (喜, xǐ); Mental Consciousness (神)",
             "generates": "Earth (土) — Fire creates Ash/Earth",
             "controls": "Metal (金) — Fire melts Metal",
@@ -1075,7 +1075,7 @@ def build_wuxing_cycle_html(
         {
             "key": "EARTH", "zh": "土", "en": "EARTH", "color": "#B45309", "fill": "#FFFBEB",
             "x": 313, "y": 348,
-            "zang": "Spleen (脾, TCM_03)", "fu": "Stomach (胃, TCM_06)",
+            "zang": "Spleen (脾, TCM_03)", "fu": "Stomach (胃, TCM_06)", "short_org": "Spleen · Stomach", "short_emo": "Pensiveness (思)",
             "emotion": "Pensiveness / Overthinking (思, sī)",
             "generates": "Metal (金) — Earth bears Metal",
             "controls": "Water (水) — Earth dams Water",
@@ -1086,7 +1086,7 @@ def build_wuxing_cycle_html(
         {
             "key": "METAL", "zh": "金", "en": "METAL", "color": "#475569", "fill": "#F1F5F9",
             "x": 137, "y": 348,
-            "zang": "Lung (肺, TCM_04)", "fu": "Large Intestine (大腸, TCM_09)",
+            "zang": "Lung (肺, TCM_04)", "fu": "Large Intestine (大腸, TCM_09)", "short_org": "Lung · Lg. Intestine", "short_emo": "Grief (憂·悲)",
             "emotion": "Grief / Sadness (憂·悲, yōu / bēi)",
             "generates": "Water (水) — Metal collects Water",
             "controls": "Wood (木) — Metal chops Wood",
@@ -1097,7 +1097,7 @@ def build_wuxing_cycle_html(
         {
             "key": "WATER", "zh": "水", "en": "WATER", "color": "#1E3A5F", "fill": "#EFF6FF",
             "x": 82, "y": 182,
-            "zang": "Kidney (腎, TCM_05)", "fu": "Bladder (膀胱, TCM_10)",
+            "zang": "Kidney (腎, TCM_05)", "fu": "Bladder (膀胱, TCM_10)", "short_org": "Kidney · Bladder", "short_emo": "Fear (恐)",
             "emotion": "Fear / Fright (恐, kǒng); Will (志, zhì)",
             "generates": "Wood (木) — Water nourishes Wood",
             "controls": "Fire (火) — Water quenches Fire",
@@ -1122,6 +1122,7 @@ def build_wuxing_cycle_html(
   }}
   @media (max-width: 820px) {{ .wx-wrap {{ grid-template-columns: 1fr; }} }}
   .wx-svg-box {{ display: flex; flex-direction: column; align-items: center; }}
+  .wx-svg-box svg text {{ font-style: normal; }}
   .wx-node {{ cursor: pointer; transition: transform 0.16s ease; transform-box: fill-box; transform-origin: center; }}
   .wx-node:hover {{ transform: scale(1.06); }}
   .wx-node.active circle.main {{ stroke-width: 4.2; filter: drop-shadow(0 3px 8px rgba(0,0,0,0.18)); }}
@@ -1217,26 +1218,26 @@ def build_wuxing_cycle_html(
 
     const c = document.createElementNS(ns, "circle");
     c.setAttribute("class", "main");
-    c.setAttribute("cx", d.x); c.setAttribute("cy", d.y); c.setAttribute("r", 48);
+    c.setAttribute("cx", d.x); c.setAttribute("cy", d.y); c.setAttribute("r", 54);
     c.setAttribute("fill", d.fill); c.setAttribute("stroke", d.color); c.setAttribute("stroke-width", "2.6");
     g.appendChild(c);
 
     const t1 = document.createElementNS(ns, "text");
-    t1.setAttribute("x", d.x); t1.setAttribute("y", d.y - 10); t1.setAttribute("text-anchor", "middle");
-    t1.setAttribute("font-size", "16"); t1.setAttribute("font-weight", "700"); t1.setAttribute("fill", d.color);
+    t1.setAttribute("x", d.x); t1.setAttribute("y", d.y - 13); t1.setAttribute("text-anchor", "middle");
+    t1.setAttribute("font-size", "14.5"); t1.setAttribute("font-weight", "700"); t1.setAttribute("fill", d.color);
     t1.textContent = d.zh + " " + d.en;
     g.appendChild(t1);
 
     const t2 = document.createElementNS(ns, "text");
-    t2.setAttribute("x", d.x); t2.setAttribute("y", d.y + 10); t2.setAttribute("text-anchor", "middle");
-    t2.setAttribute("font-size", "10.5"); t2.setAttribute("font-weight", "600"); t2.setAttribute("fill", "#0F172A");
-    t2.textContent = d.zang.split(" (")[0] + " / " + d.fu.split(" (")[0];
+    t2.setAttribute("x", d.x); t2.setAttribute("y", d.y + 7); t2.setAttribute("text-anchor", "middle");
+    t2.setAttribute("font-size", "9.2"); t2.setAttribute("font-weight", "600"); t2.setAttribute("fill", "#0F172A");
+    t2.textContent = d.short_org;
     g.appendChild(t2);
 
     const t3 = document.createElementNS(ns, "text");
-    t3.setAttribute("x", d.x); t3.setAttribute("y", d.y + 26); t3.setAttribute("text-anchor", "middle");
-    t3.setAttribute("font-size", "10"); t3.setAttribute("font-weight", "700"); t3.setAttribute("fill", d.color);
-    t3.textContent = d.emotion.split(";")[0].split(" (")[0];
+    t3.setAttribute("x", d.x); t3.setAttribute("y", d.y + 24); t3.setAttribute("text-anchor", "middle");
+    t3.setAttribute("font-size", "9.2"); t3.setAttribute("font-weight", "700"); t3.setAttribute("fill", d.color);
+    t3.textContent = d.short_emo;
     g.appendChild(t3);
 
     gWrap.appendChild(g);
